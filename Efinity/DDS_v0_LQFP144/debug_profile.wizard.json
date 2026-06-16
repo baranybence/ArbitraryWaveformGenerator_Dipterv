@@ -1,0 +1,1591 @@
+{
+    "debug_cores": [
+        {
+            "name": "la0",
+            "type": "la",
+            "uuid": "8ae464f475774d66b45e0d74d8af3251",
+            "trigin_en": false,
+            "trigout_en": false,
+            "auto_inserted": true,
+            "capture_control": false,
+            "data_depth": 256,
+            "input_pipeline": 2,
+            "probes": [
+                {
+                    "name": "cmdInterPreterController/state",
+                    "width": 3,
+                    "probe_type": 1
+                },
+                {
+                    "name": "cmdInterPreterController/slew_step_posedge_inside",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "cmdInterPreterController/slew_step_posedge",
+                    "width": 14,
+                    "probe_type": 1
+                }
+            ]
+        },
+        {
+            "name": "la1",
+            "type": "la",
+            "uuid": "5498b9bd1e294f3d98fcca367d089833",
+            "trigin_en": false,
+            "trigout_en": false,
+            "auto_inserted": true,
+            "capture_control": false,
+            "data_depth": 256,
+            "input_pipeline": 2,
+            "probes": [
+                {
+                    "name": "ddsB/slew_step_posedge",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "ddsB/slew_step_negedge",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "ddsB/waveGen/slew_step_posedge_reg",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "ddsB/waveGen/slew_step_posedge",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "ddsB/waveGen/slew_step_negedge",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "ddsB/waveGen/slew_step_negedge_reg",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "ddsB/waveGen/squareSample_r",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "ddsB/waveGen/squareSample",
+                    "width": 14,
+                    "probe_type": 1
+                },
+                {
+                    "name": "ddsB/waveGen/slew_r",
+                    "width": 14,
+                    "probe_type": 1
+                }
+            ]
+        }
+    ],
+    "connections": [
+        {
+            "command": "add_ports",
+            "id": 1,
+            "args": {
+                "netlist": "DDS_v0_Top",
+                "ports": [
+                    {
+                        "name": "jtag_inst1_CAPTURE",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_DRCK",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_RESET",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_RUNTEST",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_SEL",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_SHIFT",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_TCK",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_TDI",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_TMS",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_UPDATE",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst1_TDO",
+                        "dir": "out",
+                        "width": 1
+                    }
+                ]
+            }
+        },
+        {
+            "command": "instantiate",
+            "netlist": "edb_top",
+            "id": 2,
+            "instance": "edb_top_inst"
+        },
+        {
+            "command": "connect",
+            "id": 3,
+            "args": {
+                "instance": "edb_top_inst",
+                "ports": [
+                    {
+                        "name": "bscan_CAPTURE",
+                        "net": "jtag_inst1_CAPTURE"
+                    },
+                    {
+                        "name": "bscan_DRCK",
+                        "net": "jtag_inst1_DRCK"
+                    },
+                    {
+                        "name": "bscan_RESET",
+                        "net": "jtag_inst1_RESET"
+                    },
+                    {
+                        "name": "bscan_RUNTEST",
+                        "net": "jtag_inst1_RUNTEST"
+                    },
+                    {
+                        "name": "bscan_SEL",
+                        "net": "jtag_inst1_SEL"
+                    },
+                    {
+                        "name": "bscan_SHIFT",
+                        "net": "jtag_inst1_SHIFT"
+                    },
+                    {
+                        "name": "bscan_TCK",
+                        "net": "jtag_inst1_TCK"
+                    },
+                    {
+                        "name": "bscan_TDI",
+                        "net": "jtag_inst1_TDI"
+                    },
+                    {
+                        "name": "bscan_TMS",
+                        "net": "jtag_inst1_TMS"
+                    },
+                    {
+                        "name": "bscan_UPDATE",
+                        "net": "jtag_inst1_UPDATE"
+                    },
+                    {
+                        "name": "bscan_TDO",
+                        "net": "jtag_inst1_TDO"
+                    },
+                    {
+                        "name": "la0_clk",
+                        "net": "PLL_BR0_CLKOUT1",
+                        "path": []
+                    },
+                    {
+                        "name": "la0_probe0[0]",
+                        "net": "state[0]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe0[1]",
+                        "net": "state[1]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe0[2]",
+                        "net": "state[2]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[0]",
+                        "net": "slew_step_posedge_inside[0]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[1]",
+                        "net": "slew_step_posedge_inside[1]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[2]",
+                        "net": "slew_step_posedge_inside[2]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[3]",
+                        "net": "slew_step_posedge_inside[3]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[4]",
+                        "net": "slew_step_posedge_inside[4]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[5]",
+                        "net": "slew_step_posedge_inside[5]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[6]",
+                        "net": "slew_step_posedge_inside[6]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[7]",
+                        "net": "slew_step_posedge_inside[7]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[8]",
+                        "net": "slew_step_posedge_inside[8]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[9]",
+                        "net": "slew_step_posedge_inside[9]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[10]",
+                        "net": "slew_step_posedge_inside[10]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[11]",
+                        "net": "slew_step_posedge_inside[11]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[12]",
+                        "net": "slew_step_posedge_inside[12]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe1[13]",
+                        "net": "slew_step_posedge_inside[13]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[0]",
+                        "net": "slew_step_posedge[0]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[1]",
+                        "net": "slew_step_posedge[1]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[2]",
+                        "net": "slew_step_posedge[2]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[3]",
+                        "net": "slew_step_posedge[3]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[4]",
+                        "net": "slew_step_posedge[4]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[5]",
+                        "net": "slew_step_posedge[5]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[6]",
+                        "net": "slew_step_posedge[6]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[7]",
+                        "net": "slew_step_posedge[7]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[8]",
+                        "net": "slew_step_posedge[8]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[9]",
+                        "net": "slew_step_posedge[9]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[10]",
+                        "net": "slew_step_posedge[10]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[11]",
+                        "net": "slew_step_posedge[11]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[12]",
+                        "net": "slew_step_posedge[12]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la0_probe2[13]",
+                        "net": "slew_step_posedge[13]",
+                        "path": [
+                            "cmdInterPreterController"
+                        ]
+                    },
+                    {
+                        "name": "la1_clk",
+                        "net": "PLL_BR0_CLKOUT0",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[0]",
+                        "net": "slew_step_posedge[0]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[1]",
+                        "net": "slew_step_posedge[1]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[2]",
+                        "net": "slew_step_posedge[2]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[3]",
+                        "net": "slew_step_posedge[3]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[4]",
+                        "net": "slew_step_posedge[4]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[5]",
+                        "net": "slew_step_posedge[5]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[6]",
+                        "net": "slew_step_posedge[6]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[7]",
+                        "net": "slew_step_posedge[7]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[8]",
+                        "net": "slew_step_posedge[8]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[9]",
+                        "net": "slew_step_posedge[9]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[10]",
+                        "net": "slew_step_posedge[10]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[11]",
+                        "net": "slew_step_posedge[11]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[12]",
+                        "net": "slew_step_posedge[12]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe0[13]",
+                        "net": "slew_step_posedge[13]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[0]",
+                        "net": "slew_step_negedge[0]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[1]",
+                        "net": "slew_step_negedge[1]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[2]",
+                        "net": "slew_step_negedge[2]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[3]",
+                        "net": "slew_step_negedge[3]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[4]",
+                        "net": "slew_step_negedge[4]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[5]",
+                        "net": "slew_step_negedge[5]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[6]",
+                        "net": "slew_step_negedge[6]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[7]",
+                        "net": "slew_step_negedge[7]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[8]",
+                        "net": "slew_step_negedge[8]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[9]",
+                        "net": "slew_step_negedge[9]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[10]",
+                        "net": "slew_step_negedge[10]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[11]",
+                        "net": "slew_step_negedge[11]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[12]",
+                        "net": "slew_step_negedge[12]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe1[13]",
+                        "net": "slew_step_negedge[13]",
+                        "path": [
+                            "ddsB"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[0]",
+                        "net": "slew_step_posedge_reg[0]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[1]",
+                        "net": "slew_step_posedge_reg[1]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[2]",
+                        "net": "slew_step_posedge_reg[2]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[3]",
+                        "net": "slew_step_posedge_reg[3]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[4]",
+                        "net": "slew_step_posedge_reg[4]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[5]",
+                        "net": "slew_step_posedge_reg[5]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[6]",
+                        "net": "slew_step_posedge_reg[6]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[7]",
+                        "net": "slew_step_posedge_reg[7]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[8]",
+                        "net": "slew_step_posedge_reg[8]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[9]",
+                        "net": "slew_step_posedge_reg[9]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[10]",
+                        "net": "slew_step_posedge_reg[10]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[11]",
+                        "net": "slew_step_posedge_reg[11]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[12]",
+                        "net": "slew_step_posedge_reg[12]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe2[13]",
+                        "net": "slew_step_posedge_reg[13]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[0]",
+                        "net": "slew_step_posedge[0]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[1]",
+                        "net": "slew_step_posedge[1]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[2]",
+                        "net": "slew_step_posedge[2]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[3]",
+                        "net": "slew_step_posedge[3]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[4]",
+                        "net": "slew_step_posedge[4]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[5]",
+                        "net": "slew_step_posedge[5]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[6]",
+                        "net": "slew_step_posedge[6]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[7]",
+                        "net": "slew_step_posedge[7]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[8]",
+                        "net": "slew_step_posedge[8]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[9]",
+                        "net": "slew_step_posedge[9]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[10]",
+                        "net": "slew_step_posedge[10]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[11]",
+                        "net": "slew_step_posedge[11]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[12]",
+                        "net": "slew_step_posedge[12]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe3[13]",
+                        "net": "slew_step_posedge[13]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[0]",
+                        "net": "slew_step_negedge[0]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[1]",
+                        "net": "slew_step_negedge[1]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[2]",
+                        "net": "slew_step_negedge[2]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[3]",
+                        "net": "slew_step_negedge[3]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[4]",
+                        "net": "slew_step_negedge[4]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[5]",
+                        "net": "slew_step_negedge[5]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[6]",
+                        "net": "slew_step_negedge[6]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[7]",
+                        "net": "slew_step_negedge[7]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[8]",
+                        "net": "slew_step_negedge[8]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[9]",
+                        "net": "slew_step_negedge[9]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[10]",
+                        "net": "slew_step_negedge[10]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[11]",
+                        "net": "slew_step_negedge[11]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[12]",
+                        "net": "slew_step_negedge[12]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe4[13]",
+                        "net": "slew_step_negedge[13]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[0]",
+                        "net": "slew_step_negedge_reg[0]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[1]",
+                        "net": "slew_step_negedge_reg[1]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[2]",
+                        "net": "slew_step_negedge_reg[2]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[3]",
+                        "net": "slew_step_negedge_reg[3]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[4]",
+                        "net": "slew_step_negedge_reg[4]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[5]",
+                        "net": "slew_step_negedge_reg[5]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[6]",
+                        "net": "slew_step_negedge_reg[6]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[7]",
+                        "net": "slew_step_negedge_reg[7]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[8]",
+                        "net": "slew_step_negedge_reg[8]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[9]",
+                        "net": "slew_step_negedge_reg[9]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[10]",
+                        "net": "slew_step_negedge_reg[10]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[11]",
+                        "net": "slew_step_negedge_reg[11]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[12]",
+                        "net": "slew_step_negedge_reg[12]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe5[13]",
+                        "net": "slew_step_negedge_reg[13]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[0]",
+                        "net": "squareSample_r[0]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[1]",
+                        "net": "squareSample_r[1]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[2]",
+                        "net": "squareSample_r[2]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[3]",
+                        "net": "squareSample_r[3]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[4]",
+                        "net": "squareSample_r[4]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[5]",
+                        "net": "squareSample_r[5]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[6]",
+                        "net": "squareSample_r[6]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[7]",
+                        "net": "squareSample_r[7]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[8]",
+                        "net": "squareSample_r[8]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[9]",
+                        "net": "squareSample_r[9]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[10]",
+                        "net": "squareSample_r[10]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[11]",
+                        "net": "squareSample_r[11]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[12]",
+                        "net": "squareSample_r[12]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe6[13]",
+                        "net": "squareSample_r[13]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[0]",
+                        "net": "squareSample[0]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[1]",
+                        "net": "squareSample[1]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[2]",
+                        "net": "squareSample[2]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[3]",
+                        "net": "squareSample[3]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[4]",
+                        "net": "squareSample[4]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[5]",
+                        "net": "squareSample[5]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[6]",
+                        "net": "squareSample[6]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[7]",
+                        "net": "squareSample[7]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[8]",
+                        "net": "squareSample[8]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[9]",
+                        "net": "squareSample[9]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[10]",
+                        "net": "squareSample[10]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[11]",
+                        "net": "squareSample[11]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[12]",
+                        "net": "squareSample[12]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe7[13]",
+                        "net": "squareSample[13]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[0]",
+                        "net": "slew_r[0]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[1]",
+                        "net": "slew_r[1]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[2]",
+                        "net": "slew_r[2]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[3]",
+                        "net": "slew_r[3]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[4]",
+                        "net": "slew_r[4]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[5]",
+                        "net": "slew_r[5]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[6]",
+                        "net": "slew_r[6]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[7]",
+                        "net": "slew_r[7]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[8]",
+                        "net": "slew_r[8]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[9]",
+                        "net": "slew_r[9]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[10]",
+                        "net": "slew_r[10]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[11]",
+                        "net": "slew_r[11]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[12]",
+                        "net": "slew_r[12]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    },
+                    {
+                        "name": "la1_probe8[13]",
+                        "net": "slew_r[13]",
+                        "path": [
+                            "ddsB",
+                            "waveGen"
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "vdbs": [
+        {
+            "file": "debug_top.post.vdb",
+            "instance": "edb_top_inst"
+        }
+    ],
+    "session": {
+        "wizard": {
+            "data_depth": 256,
+            "capture_control": false,
+            "selected_nets": [
+                {
+                    "name": "state",
+                    "width": 3,
+                    "clk_domain": "PLL_BR0_CLKOUT1",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "cmdInterPreterController"
+                    ],
+                    "net_idx_left": 2,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_step_posedge",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_step_negedge",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_step_posedge_reg",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB",
+                        "waveGen"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_step_posedge",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB",
+                        "waveGen"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_step_negedge",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB",
+                        "waveGen"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_step_negedge_reg",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB",
+                        "waveGen"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "squareSample_r",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB",
+                        "waveGen"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "squareSample",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB",
+                        "waveGen"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_r",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT0",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "ddsB",
+                        "waveGen"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_step_posedge_inside",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT1",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "cmdInterPreterController"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "slew_step_posedge",
+                    "width": 14,
+                    "clk_domain": "PLL_BR0_CLKOUT1",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "cmdInterPreterController"
+                    ],
+                    "net_idx_left": 13,
+                    "net_idx_right": 0
+                }
+            ],
+            "top_module": "DDS_v0_Top",
+            "src": "elaborate",
+            "jtag_user": "USER1",
+            "input_pipeline": 2
+        }
+    }
+}

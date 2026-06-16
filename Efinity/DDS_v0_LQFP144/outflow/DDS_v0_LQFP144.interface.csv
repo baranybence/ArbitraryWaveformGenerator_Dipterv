@@ -1,0 +1,120 @@
+
+# Efinity Interface Configuration
+# Version: 2025.2.288.2.10
+# Date: 2026-06-07 19:00
+
+# Copyright (C) 2013 - 2025 Efinix Inc. All rights reserved.
+
+# [required | optional] (input|output|clkout), x, y, z, __bypass__|[~|!]<clock>, [[~|!]<pin_name>] | __vcc__ | __gnd__
+clkout, 141, 243, -1, CLK0
+clkout, 160, 106, -1, ~PLL_BR0_CLKOUT0
+input, 0, 118, 1, __bypass__, CLK0
+input, 0, 22, 1, __bypass__, CS
+input, 0, 84, 3, __bypass__, CTRL0
+input, 0, 87, 1, __bypass__, CTRL1
+input, 0, 89, 3, __bypass__, CTRL2
+output, 160, 107, 0, __bypass__, DAC_A[0]
+output, 160, 142, 0, __bypass__, DAC_A[1]
+output, 160, 144, 2, __bypass__, DAC_A[2]
+output, 160, 157, 0, __bypass__, DAC_A[3]
+output, 160, 159, 2, __bypass__, DAC_A[4]
+output, 160, 182, 0, __bypass__, DAC_A[5]
+output, 160, 184, 2, __bypass__, DAC_A[6]
+output, 160, 207, 0, __bypass__, DAC_A[7]
+output, 160, 209, 2, __bypass__, DAC_A[8]
+output, 160, 224, 2, __bypass__, DAC_A[9]
+output, 160, 227, 0, __bypass__, DAC_A[10]
+output, 160, 232, 0, __bypass__, DAC_A[11]
+output, 160, 229, 2, __bypass__, DAC_A[12]
+output, 160, 234, 2, __bypass__, DAC_A[13]
+output, 160, 14, 2, __bypass__, DAC_B[0]
+output, 160, 17, 0, __bypass__, DAC_B[1]
+output, 160, 24, 2, __bypass__, DAC_B[2]
+output, 160, 27, 0, __bypass__, DAC_B[3]
+output, 160, 29, 2, __bypass__, DAC_B[4]
+output, 160, 64, 2, __bypass__, DAC_B[5]
+output, 160, 67, 0, __bypass__, DAC_B[6]
+output, 160, 72, 0, __bypass__, DAC_B[7]
+output, 160, 74, 2, __bypass__, DAC_B[8]
+output, 160, 79, 2, __bypass__, DAC_B[9]
+output, 160, 82, 0, __bypass__, DAC_B[10]
+output, 160, 89, 2, __bypass__, DAC_B[11]
+output, 160, 92, 0, __bypass__, DAC_B[12]
+output, 160, 99, 2, __bypass__, DAC_B[13]
+input, 18, 243, 3, __bypass__, Fault_N_A
+input, 5, 0, 1, __bypass__, Fault_N_B
+input, 0, 67, 1, __bypass__, GP0
+input, 0, 227, 1, __bypass__, inPin
+output, 0, 199, 2, __bypass__, LED[0]
+output, 0, 202, 0, __bypass__, LED[1]
+output, 0, 182, 0, __bypass__, LED[2]
+output, 0, 169, 2, __bypass__, LED[3]
+output, 0, 167, 0, __bypass__, LED[4]
+output, 0, 137, 0, __bypass__, LED[5]
+output, 0, 132, 0, __bypass__, LED[6]
+output, 0, 39, 2, __bypass__, MISO
+input, 0, 37, 1, __bypass__, MOSI
+output, 0, 232, 0, __bypass__, outPin[0]
+output, 0, 229, 2, __bypass__, outPin[1]
+output, 13, 243, 2, __bypass__, outputEnableA
+output, 2, 0, 0, __bypass__, outputEnableB
+input, 160, 125, 1, __bypass__, PLL_BR0_CLKOUT0
+input, 160, 119, 1, __bypass__, PLL_BR0_CLKOUT1
+input, 147, 0, 3, __bypass__, PLL_BR0_LOCKED
+required output, 150, 0, 2, __bypass__, PLL_BR0_RSTN
+input, 160, 118, 1, __bypass__, PLL_TR0_CLKOUT0
+input, 158, 243, 3, __bypass__, PLL_TR0_LOCKED
+required output, 158, 243, 2, __bypass__, PLL_TR0_RSTN
+output, 11, 243, 0, __bypass__, RELAY_A_Enable_N
+input, 153, 243, 1, __bypass__, RELAY_A_IN[0]
+input, 155, 243, 3, __bypass__, RELAY_A_IN[1]
+input, 160, 239, 3, __bypass__, RELAY_A_IN[2]
+input, 160, 237, 1, __bypass__, RELAY_A_IN[3]
+input, 150, 243, 3, __bypass__, RELAY_A_IN[4]
+input, 148, 243, 1, __bypass__, RELAY_A_IN[5]
+input, 145, 243, 3, __bypass__, RELAY_A_IN[6]
+input, 143, 243, 1, __bypass__, RELAY_A_IN[7]
+output, 153, 243, 2, __bypass__, RELAY_A_OE[0]
+output, 156, 243, 0, __bypass__, RELAY_A_OE[1]
+output, 160, 240, 0, __bypass__, RELAY_A_OE[2]
+output, 160, 237, 2, __bypass__, RELAY_A_OE[3]
+output, 151, 243, 0, __bypass__, RELAY_A_OE[4]
+output, 148, 243, 2, __bypass__, RELAY_A_OE[5]
+output, 146, 243, 0, __bypass__, RELAY_A_OE[6]
+output, 143, 243, 2, __bypass__, RELAY_A_OE[7]
+output, 153, 243, 0, __bypass__, RELAY_A_OUT[0]
+output, 155, 243, 2, __bypass__, RELAY_A_OUT[1]
+output, 160, 239, 2, __bypass__, RELAY_A_OUT[2]
+output, 160, 237, 0, __bypass__, RELAY_A_OUT[3]
+output, 150, 243, 2, __bypass__, RELAY_A_OUT[4]
+output, 148, 243, 0, __bypass__, RELAY_A_OUT[5]
+output, 145, 243, 2, __bypass__, RELAY_A_OUT[6]
+output, 143, 243, 0, __bypass__, RELAY_A_OUT[7]
+output, 68, 0, 0, __bypass__, RELAY_B_Enable_N
+input, 59, 0, 1, __bypass__, RELAY_B_IN[0]
+input, 58, 0, 1, __bypass__, RELAY_B_IN[1]
+input, 41, 0, 1, __bypass__, RELAY_B_IN[2]
+input, 40, 0, 1, __bypass__, RELAY_B_IN[3]
+input, 16, 0, 1, __bypass__, RELAY_B_IN[4]
+input, 17, 0, 1, __bypass__, RELAY_B_IN[5]
+input, 28, 0, 1, __bypass__, RELAY_B_IN[6]
+input, 29, 0, 1, __bypass__, RELAY_B_IN[7]
+output, 58, 0, 0, __bypass__, RELAY_B_OE[0]
+output, 57, 0, 2, __bypass__, RELAY_B_OE[1]
+output, 40, 0, 0, __bypass__, RELAY_B_OE[2]
+output, 39, 0, 2, __bypass__, RELAY_B_OE[3]
+output, 15, 0, 2, __bypass__, RELAY_B_OE[4]
+output, 16, 0, 0, __bypass__, RELAY_B_OE[5]
+output, 27, 0, 2, __bypass__, RELAY_B_OE[6]
+output, 28, 0, 0, __bypass__, RELAY_B_OE[7]
+output, 57, 0, 0, __bypass__, RELAY_B_OUT[0]
+output, 56, 0, 0, __bypass__, RELAY_B_OUT[1]
+output, 39, 0, 0, __bypass__, RELAY_B_OUT[2]
+output, 38, 0, 0, __bypass__, RELAY_B_OUT[3]
+output, 14, 0, 0, __bypass__, RELAY_B_OUT[4]
+output, 15, 0, 0, __bypass__, RELAY_B_OUT[5]
+output, 26, 0, 0, __bypass__, RELAY_B_OUT[6]
+output, 27, 0, 0, __bypass__, RELAY_B_OUT[7]
+input, 0, 12, 1, __bypass__, SCLK
+input, 0, 9, 3, __bypass__, SS_N
+output, 0, 239, 2, __bypass__, SYNC_OUT

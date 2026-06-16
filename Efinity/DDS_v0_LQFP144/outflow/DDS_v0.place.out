@@ -1,0 +1,473 @@
+           
+           Efinix FPGA Placement and Routing.
+           Version: 2025.2.288.2.10 
+           Compiled: Dec 18 2025.
+           
+           Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+
+           
+           The Tool Is Based on VPR of University of Toronto,
+           a free open source code under MIT license.
+           
+           
+INFO     : Running Placement and Routing for Family "Trion", Device "T20Q100F3" ...
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully read in VDB netlist file C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.vdb [DBMsg::VdbFileRead]
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v(2): Input/inout port global_clk is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v(8): Input/inout port a_modulatingSignal[15] is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v(9): Input/inout port reset is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v(11): Input/inout port PLL_BR0_CLKOUT1 is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v(12): Input/inout port PLL_TR1_CLKOUT0 is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : Found 20 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0466523 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0.03125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 93.436 MB, end = 93.896 MB, delta = 0.46 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 93.904 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 101.176 MB, end = 102.068 MB, delta = 0.892 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 102.072 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Found 0 constant generator nets [DBMsg::NetlistConstGeneratorCount]
+INFO     : Pass 0: Swept away 0 nets with no fanout [DBMsg::NetlistNetsSweptThisPass]
+WARNING  : logical_block 0 #global_clk has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 33 #a_modulatingSignal[15] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 34 #a_modulatingSignal[14] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 35 #a_modulatingSignal[13] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 36 #a_modulatingSignal[12] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 37 #a_modulatingSignal[11] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 38 #a_modulatingSignal[10] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 39 #a_modulatingSignal[9] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 40 #a_modulatingSignal[8] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 41 #a_modulatingSignal[7] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 42 #a_modulatingSignal[6] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 43 #a_modulatingSignal[5] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 44 #a_modulatingSignal[4] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 45 #a_modulatingSignal[3] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 46 #a_modulatingSignal[2] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 47 #a_modulatingSignal[1] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 48 #a_modulatingSignal[0] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 49 #reset has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 51 #PLL_BR0_CLKOUT1 has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 52 #PLL_TR1_CLKOUT0 has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+INFO     : Pass 0: Swept away 20 blocks with no fanout [DBMsg::NetlistBlocksSweptThisPass]
+INFO     : Pass 1: Swept away 0 nets with no fanout [DBMsg::NetlistNetsSweptThisPass]
+INFO     : Pass 1: Swept away 0 blocks with no fanout [DBMsg::NetlistBlocksSweptThisPass]
+INFO     : Swept away 0 nets and 20 blocks in total [DBMsg::NetlistTotalSwept]
+INFO     : Removed 0 LUT buffers [DBMsg::NetlistRemovedLUTBuffers]
+INFO     : Sweept away 20 nodes [DBMsg::NetlistSweptNodes]
+INFO     : Successfully read in VDB netlist file C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.vdb [DBMsg::VdbFileRead]
+INFO     : Netlist pre-processing took 0.1467738 seconds [FlowMsg::StageDuration]
+INFO     :     Netlist pre-processing took 0.109375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Netlist pre-processing virtual memory usage: begin = 93.436 MB, end = 93.896 MB, delta = 0.46 MB [FlowMsg::VMUsage]
+INFO     :     Netlist pre-processing peak virtual memory usage = 93.904 MB [FlowMsg::VMUsage::Peak]
+INFO     : Netlist pre-processing resident set memory usage: begin = 100.74 MB, end = 102.54 MB, delta = 1.8 MB [FlowMsg::RSSUsage]
+INFO     :     Netlist pre-processing peak resident set memory usage = 102.544 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage pre-packing ... *****
+           ***** Ending stage pre-packing *****
+           
+           ***** Beginning stage packing ... *****
+INFO     : Generate proto netlist for file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/work_pnr\DDS_v0.net_proto" took 0.006 seconds
+INFO     : Creating IO constraints file 'C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/work_pnr\DDS_v0.io_place'
+INFO     : Packing took 0.012734 seconds [FlowMsg::StageDuration]
+INFO     :     Packing took 0 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packing virtual memory usage: begin = 93.896 MB, end = 93.896 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packing peak virtual memory usage = 93.904 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packing resident set memory usage: begin = 103.004 MB, end = 103.504 MB, delta = 0.5 MB [FlowMsg::RSSUsage]
+INFO     :     Packing peak resident set memory usage = 103.508 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packing *****
+           
+INFO     : Read proto netlist file C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/work_pnr\DDS_v0.net_proto
+INFO     : Read proto netlist for file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/work_pnr\DDS_v0.net_proto" took 0.022 seconds
+INFO     : Setup net and block data structure took 0.046 seconds
+WARNING  : Found 20 warnings in the post-synthesis netlist.
+INFO     : Reading core interface constraints file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Read proto netlist file C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/work_pnr\DDS_v0.net_proto
+INFO     : Read proto netlist for file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/work_pnr\DDS_v0.net_proto" took 0.004 seconds
+INFO     : Setup net and block data structure took 0.038 seconds
+INFO     : Packed netlist loading took 0.0429457 seconds [FlowMsg::StageDuration]
+INFO     :     Packed netlist loading took 0.046875 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packed netlist loading virtual memory usage: begin = 93.9 MB, end = 93.9 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packed netlist loading peak virtual memory usage = 93.908 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packed netlist loading resident set memory usage: begin = 105.392 MB, end = 105.412 MB, delta = 0.02 MB [FlowMsg::RSSUsage]
+INFO     :     Packed netlist loading peak resident set memory usage = 105.416 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packed netlist loading *****
+           
+           ***** Beginning stage pre-placement ... *****
+           
+           ***** Ending stage pre-placement *****
+           
+WARNING  : No ports matched 'PLL_BR0_CLKOUT1'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:19] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:19] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'PLL_TR1_CLKOUT0'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:20] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:20] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'global_clk'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:24] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_TDO'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:102] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:102] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:102] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_TDO'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:103] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:103] set_output_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:103] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_CAPTURE'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:104] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:104] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:104] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_CAPTURE'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:105] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:105] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:105] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_RESET'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:106] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:106] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:106] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_RESET'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:107] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:107] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:107] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_SEL'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:108] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:108] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:108] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_SEL'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:109] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:109] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:109] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_UPDATE'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:110] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:110] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:110] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_UPDATE'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:111] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:111] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:111] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_SHIFT'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:112] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:112] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:112] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'jtag_inst1_SHIFT'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:113] No clocks matched 'jtag_inst1_TCK'
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:113] set_input_delay: No valid clock found for -clock
+WARNING  : [SDC C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc:113] Unable to run 'set_input_delay' constraint due to warnings found
+INFO     : SDC file 'C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc' parsed successfully.
+           ***** Beginning stage initial placement ... *****
+INFO     : Reading core interface constraints file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Writing IO placement constraints to "C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow\DDS_v0.interface.io" [DBMsg::IOPlacementConstraintsFileWriting]
+INFO     : Reading placement constraints from 'C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow\DDS_v0.interface.io'.
+INFO     : Reading placement constraints from 'C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/work_pnr\DDS_v0.io_place'.
+           ***** Ending stage initial placement *****
+           
+           ***** Beginning stage placement ... *****
+INFO     : Chip::LoadDelayLookupTable
+INFO     : Starting Global Placer with 6 threads ...
+            ----------     -------  --------------     -------
+             Iteration       WHPWL Worst Slack (ps) Convergence
+            ----------     -------  --------------     -------
+INFO     :           1       35247            1343        15.7%
+INFO     :           2       32996            1343        16.3%
+INFO     :           3       31374             961        17.3%
+INFO     :           4       27702             897        19.7%
+INFO     :           5       25412             894        24.7%
+INFO     :           6       23830            1093        32.9%
+INFO     :           7       22366             664        41.3%
+INFO     :           8       22734             703        44.5%
+INFO     :           9       22143             635        47.2%
+INFO     :          10       21708             590        47.2%
+INFO     :          11       20882             545        50.6%
+INFO     :          12       20952              94        52.6%
+INFO     :          13       20578             339        54.9%
+INFO     :          14       20307             323        57.8%
+INFO     :          15       20302             597        59.4%
+INFO     :          16       20057             113        62.4%
+INFO     :          17       20220             333        65.1%
+INFO     :          18       19638             186        67.3%
+INFO     :          19       19181             390        69.6%
+INFO     :          20       19043              94        71.6%
+INFO     :          21       18944             603        72.3%
+INFO     :          22       18966             343        73.5%
+INFO     :          23       18941             342        74.7%
+INFO     :          24       19022             346        75.4%
+INFO     :          25       18910             393        76.6%
+INFO     :          26       18823             393        78.0%
+INFO     :          27       18761             346        79.4%
+INFO     :          28       18755             393        79.9%
+INFO     :          29       18668              98        81.3%
+INFO     :          30       18703             101        83.2%
+INFO     :          31       18752             393        83.3%
+INFO     :          32       18723             346        84.0%
+INFO     :          33       18637             346        85.0%
+INFO     :          34       18649             603        85.4%
+INFO     :          35       18587             568        86.6%
+INFO     :          36       18540             311        88.0%
+INFO     :          37       18571             557        88.2%
+INFO     :          38       18585             299        89.7%
+INFO     :          39       18554             101        89.8%
+INFO     :          40       18568             145        90.1%
+INFO     :          41       18585             343        90.5%
+INFO     :          42       18586             -63        91.4%
+INFO     :          43       18583             101        92.3%
+INFO     :          44       18608             101        92.8%
+INFO     :          45       18465             101        94.0%
+INFO     :          46       18424             113        94.0%
+INFO     :          47       18420             113        95.3%
+INFO     :          48       18463             358        97.2%
+INFO     :          49       18463            -134        97.6%
+INFO     :          50       18470            -134        98.0%
+INFO     :          51       18470            -134        98.6%
+INFO     :          52       18470             113        98.9%
+INFO     :          53       18470            -134        99.8%
+INFO     :          54       18473            -134       100.0%
+INFO     : Starting Annealer
+            ----------     -------  --------------     -------
+             Iteration       WHPWL  Delay Max (ps)     R Limit
+            ----------     -------  --------------     -------
+INFO     :           0        1765            4781        30.0
+INFO     :           1        1795            4360        30.0
+INFO     :           2        1851            4383        30.0
+INFO     :           3        1840            4383        30.0
+INFO     :           4        1828            4383        29.6
+INFO     :           5        1829            4383        29.5
+INFO     :           6        1805            4357        29.3
+INFO     :           7        1818            4357        29.4
+INFO     :           8        1804            4327        29.1
+INFO     :           9        1796            4327        29.0
+INFO     :          10        1767            4327        28.3
+INFO     :          11        1776            4327        27.9
+INFO     :          12        1768            4327        27.3
+INFO     :          13        1754            4276        26.9
+INFO     :          14        1764            4083        26.6
+INFO     :          15        1765            4075        26.6
+INFO     :          16        1758            4043        26.0
+INFO     :          17        1754            3967        25.9
+INFO     :          18        1743            3967        25.4
+INFO     :          19        1757            3967        25.6
+INFO     :          20        1744            3997        25.3
+INFO     :          21        1729            3997        25.2
+INFO     :          22        1718            3997        24.8
+INFO     :          23        1705            3997        24.7
+INFO     :          24        1695            4336        24.4
+INFO     :          25        1700            3983        24.2
+INFO     :          26        1708            4178        24.0
+INFO     :          27        1706            4178        23.8
+INFO     :          28        1693            3983        23.6
+INFO     :          29        1704            3983        23.6
+INFO     :          30        1700            3983        23.3
+INFO     :          31        1693            3983        23.1
+INFO     :          32        1695            3983        22.6
+INFO     :          33        1687            3983        22.8
+INFO     :          34        1686            4062        22.5
+INFO     :          35        1690            4062        22.4
+INFO     :          36        1684            4491        22.2
+INFO     :          37        1689            3898        21.9
+INFO     :          38        1691            3898        21.4
+INFO     :          39        1683            3862        21.4
+INFO     :          40        1681            3780        21.4
+INFO     :          41        1676            3780        21.3
+INFO     :          42        1684            3780        21.1
+INFO     :          43        1686            3780        21.1
+INFO     :          44        1682            4035        21.1
+INFO     :          45        1674            3780        21.2
+INFO     :          46        1664            3924        21.1
+INFO     :          47        1673            3924        21.0
+INFO     :          48        1691            4101        20.6
+INFO     :          49        1712            4101        20.6
+INFO     :          50        1719            4101        20.3
+INFO     :          51        1711            4058        20.2
+INFO     :          52        1706            4058        20.1
+INFO     :          53        1703            4058        19.8
+INFO     :          54        1698            4058        19.7
+INFO     :          55        1692            4058        19.6
+INFO     :          56        1668            4350        19.4
+INFO     :          57        1661            3876        19.5
+INFO     :          58        1648            3752        19.2
+INFO     :          59        1642            3752        19.2
+INFO     :          60        1639            3889        19.0
+INFO     :          61        1631            3923        19.1
+INFO     :          62        1643            3678        18.8
+INFO     :          63        1646            3678        18.7
+INFO     :          64        1625            4116        18.5
+INFO     :          65        1620            4046        18.7
+INFO     :          66        1612            3904        18.6
+INFO     :          67        1615            3904        18.5
+INFO     :          68        1613            3904        18.6
+INFO     :          69        1634            3904        18.4
+INFO     :          70        1632            3904        18.5
+INFO     :          71        1622            3904        18.7
+INFO     :          72        1620            3904        18.6
+INFO     :          73        1606            3904        18.7
+INFO     :          74        1608            3904        18.4
+INFO     :          75        1603            3662        18.6
+INFO     :          76        1607            3662        18.3
+INFO     :          77        1609            3662        18.7
+INFO     :          78        1602            3662        18.4
+INFO     :          79        1604            3662        18.7
+INFO     :          80        1604            3662        18.5
+INFO     :          81        1608            3674        18.6
+INFO     :          82        1600            3674        18.5
+INFO     :          83        1588            3662        18.4
+INFO     :          84        1582            3662        18.5
+INFO     :          85        1587            3788        18.4
+INFO     :          86        1584            3788        18.3
+INFO     :          87        1578            3788        18.4
+INFO     :          88        1576            3662        18.4
+INFO     :          89        1567            3662        18.5
+INFO     :          90        1567            3662        18.4
+INFO     :          91        1569            3662        18.6
+INFO     :          92        1563            3662        18.4
+INFO     :          93        1558            3662        18.5
+INFO     :          94        1550            3662        18.6
+INFO     :          95        1545            3662        18.6
+INFO     :          96        1553            3662        18.3
+INFO     :          97        1548            3662        18.4
+INFO     :          98        1540            3662        18.1
+INFO     :          99        1540            3662        18.0
+INFO     :         100        1539            3662        17.9
+INFO     :         101        1546            3662        17.9
+INFO     :         102        1557            4061        17.8
+INFO     :         103        1565            3662        17.9
+INFO     :         104        1557            3662        17.7
+INFO     :         105        1558            3662        17.8
+INFO     :         106        1556            3662        17.9
+INFO     :         107        1542            3662        17.7
+INFO     :         108        1533            3662        17.6
+INFO     :         109        1545            3662        17.6
+INFO     :         110        1558            3662        17.5
+INFO     :         111        1556            3920        17.6
+INFO     :         112        1550            3920        17.5
+INFO     :         113        1547            3920        17.5
+INFO     :         114        1547            3920        17.4
+INFO     :         115        1539            3663        17.4
+INFO     :         116        1536            3662        17.4
+INFO     :         117        1535            3662        17.5
+INFO     :         118        1529            3675        17.3
+INFO     :         119        1523            3662        17.2
+INFO     :         120        1525            3662        17.1
+INFO     :         121        1523            3662        17.1
+INFO     :         122        1508            3675        16.7
+INFO     :         123        1506            3675        16.5
+INFO     :         124        1506            3662        16.1
+INFO     :         125        1510            3662        15.9
+INFO     :         126        1508            3662        15.6
+INFO     :         127        1507            3662        15.5
+INFO     :         128        1508            3662        15.4
+INFO     :         129        1498            3662        15.4
+INFO     :         130        1483            3788        15.4
+INFO     :         131        1477            3662        15.4
+INFO     :         132        1479            3662        15.3
+INFO     :         133        1477            3662        15.2
+INFO     :         134        1477            3662        14.8
+INFO     :         135        1479            3662        14.8
+INFO     :         136        1472            3662        14.6
+INFO     :         137        1472            3662        14.5
+INFO     :         138        1479            3662        14.4
+INFO     :         139        1478            3662        14.3
+INFO     :         140        1480            3662        14.1
+INFO     :         141        1487            3662        14.0
+INFO     :         142        1508            3662        13.9
+INFO     :         143        1507            3662        13.8
+INFO     :         144        1504            3662        13.9
+INFO     :         145        1505            3662        13.7
+INFO     :         146        1502            3662        13.6
+INFO     :         147        1506            3662        13.5
+INFO     :         148        1503            4293        13.3
+INFO     :         149        1503            4057        13.2
+INFO     :         150        1499            3906        13.0
+INFO     :         151        1500            3906        12.7
+INFO     :         152        1499            4122        12.7
+INFO     :         153        1499            4122        12.6
+INFO     :         154        1497            4079        12.5
+INFO     :         155        1497            4088        12.5
+INFO     :         156        1498            3830        12.5
+INFO     :         157        1502            3830        12.6
+INFO     :         158        1498            3830        12.5
+INFO     :         159        1498            3830        12.4
+INFO     :         160        1495            3793        12.4
+INFO     :         161        1497            3662        12.3
+INFO     :         162        1498            3662        12.2
+INFO     :         163        1494            3662        12.2
+INFO     :         164        1495            3662        12.0
+INFO     :         165        1490            3662        11.9
+INFO     :         166        1491            3662        11.6
+INFO     :         167        1488            3662        11.5
+INFO     :         168        1488            3662        11.3
+INFO     :         169        1488            3662        11.2
+INFO     :         170        1483            3662        11.2
+INFO     :         171        1487            3662        11.1
+INFO     :         172        1483            3662        10.9
+INFO     :         173        1488            3662        10.8
+INFO     :         174        1496            3662        10.7
+INFO     :         175        1477            3662        10.5
+INFO     :         176        1477            3662        10.4
+INFO     :         177        1474            3692        10.3
+INFO     :         178        1474            3662        10.1
+INFO     :         179        1476            3662         9.9
+INFO     :         180        1476            3717         9.8
+INFO     :         181        1477            3662         9.6
+INFO     :         182        1478            3662         9.4
+INFO     :         183        1469            3662         9.3
+INFO     :         184        1454            3662         9.2
+INFO     :         185        1455            3662         9.1
+INFO     :         186        1456            3662         8.9
+INFO     :         187        1451            3662         8.9
+INFO     :         188        1452            3662         8.7
+INFO     :         189        1448            3662         8.6
+INFO     :         190        1443            3662         8.5
+INFO     :         191        1443            3662         8.4
+INFO     :         192        1436            3662         8.3
+INFO     :         193        1436            3662         8.3
+INFO     :         194        1434            3662         8.2
+INFO     :         195        1438            3662         8.1
+INFO     :         196        1438            3675         8.1
+INFO     :         197        1438            3662         8.0
+INFO     :         198        1440            3675         8.0
+INFO     :         199        1441            3662         8.0
+INFO     :         200        1437            3662         7.9
+INFO     : Placement successful: 853 cells are placed
+INFO     : Peak congestion smeared over 4x4 of the chip is 0.177695 at 29,134
+INFO     : Peak congestion smeared over 1/16 of the chip is 0.106362 at 35,132
+INFO     : Peak congestion smeared over 1/4 of the chip is 0.0532673 at 63,145
+INFO     : Congestion-weighted HPWL per net: 12.4651
+INFO     : Reading placement constraints from 'C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.qplace'.
+INFO     : Finished Realigning Types (52 blocks needed type change)
+INFO     : Completed placement consistency check successfully.
+INFO     : Successfully created FPGA place file 'C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/outflow/DDS_v0.place'
+INFO     : Placement took 8.9954885 seconds [FlowMsg::StageDuration]
+INFO     :     Placement took 18.6875 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Placement virtual memory usage: begin = 93.9 MB, end = 126.304 MB, delta = 32.404 MB [FlowMsg::VMUsage]
+INFO     :     Placement peak virtual memory usage = 133.38 MB [FlowMsg::VMUsage::Peak]
+INFO     : Placement resident set memory usage: begin = 106.332 MB, end = 143.236 MB, delta = 36.904 MB [FlowMsg::RSSUsage]
+INFO     :     Placement peak resident set memory usage = 150.02 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage placement *****
+           

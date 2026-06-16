@@ -1,0 +1,1864 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 15, 2026 08:12:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 15, 2026 08:26:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 15, 2026 08:37:48
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '.' (VERI-1137) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:71)
+[EFX-0010 VERI-ERROR] syntax error near '.' (VERI-1137) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:79)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:85)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 15, 2026 08:38:28
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'writeBit' (VERI-1137) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sine_lookup.v.v:89)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sine_lookup.v.v:109)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 15, 2026 08:39:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 15, 2026 08:41:50
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'writeEnableBitReg' (VERI-1137) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sine_lookup.v.v:89)
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sine_lookup.v.v:90)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sine_lookup.v.v:90)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\Users\baran\Desktop\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sine_lookup.v.v:109)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 15, 2026 08:41:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 06, 2026 01:45:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 13, 2026 21:36:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 13, 2026 22:11:55
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe2' (VERI-2607) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:53)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:113)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 13, 2026 22:12:23
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 7 is out of range [6:0] for 'LED' (VERI-1216) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:53)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 13, 2026 22:12:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 7 is out of range [6:0] for 'LED' (VERI-1216) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:55)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 13, 2026 22:13:13
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 7 is out of range [6:0] for 'LED' (VERI-1216) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:55)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 13, 2026 22:13:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 13, 2026 22:13:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:00:56
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] single value range is not allowed in packed dimension (VERI-2079) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:56)
+[EFX-0010 VERI-ERROR] cannot index into non-array type reg for 'outLED' (VERI-1011) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:64)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:135)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:02:58
+///////////////////////////////////
+
+[EFX-0202 ERROR] Net 'LED[6]' has multiple drivers. (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:17)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:03:17
+///////////////////////////////////
+
+[EFX-0202 ERROR] Net 'LED[6]' has multiple drivers. (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:17)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:03:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:14:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:34:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:41:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:43:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:54:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 14, 2026 05:56:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 02:36:45
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ')' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:24)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 02:37:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 02:37:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 02:39:32
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ')' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:24)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 02:40:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 03:06:54
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:88)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:88)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:96)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:96)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:161)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 03:07:19
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:96)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:96)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:161)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 03:07:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 03:55:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 03:56:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 03:58:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 04:00:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 04:06:28
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'counter[31]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:80)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:104)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 04:11:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 04:20:04
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'CTLR0' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:77)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:171)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 04:20:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 04:24:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 04:36:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 04:54:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:04:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:13:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:20:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:22:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:26:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:31:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:33:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:36:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 05:49:41
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] if-condition does not match any sensitivity list edge (VERI-1167) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:89)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 20:39:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 20:44:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 15, 2026 20:47:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 16, 2026 08:01:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 16, 2026 08:10:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 16, 2026 08:23:44
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ')' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:25)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 16, 2026 08:24:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 16, 2026 08:40:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 11:36:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 11:49:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 11:54:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 12:08:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 12:14:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 12:16:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 12:28:45
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'edge' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:102)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'edge' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:102)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:105)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:105)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:201)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 12:34:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 12:44:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 12:47:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 12:58:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 13:27:26
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 3 is out of range [2:0] for 'outLED' (VERI-1216) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:130)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 13:28:08
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'LED[4]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:93)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:149)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 13:28:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 13:44:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 14:33:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 15:16:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 15:21:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 15:26:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 15:28:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 15:48:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 15:51:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 15:57:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 16:00:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 16:04:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 16:22:47
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:154)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:154)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:217)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 16:23:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 16:27:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 16:33:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 16:36:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 16:42:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 17:29:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 17:36:23
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'PLL_BR0_CLKOUT0' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:74)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:215)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 17:37:15
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'PLL_BR0_RSTN' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:92)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:93)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 17:37:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 17:41:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 17:57:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 18:01:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 18:11:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 18:18:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 18:22:06
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:149)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:149)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:220)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 18, 2026 18:22:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 21, 2026 01:41:52
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] concurrent assignment to a non-net 'DAC_OUT_A' is not permitted (VERI-1195) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:199)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 21, 2026 01:43:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 21, 2026 01:56:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 21, 2026 02:17:56
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 21, 2026 02:22:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 13:52:31
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'ss_n' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\SPI_Slave.v:18)
+[EFX-0010 VERI-ERROR] 'ss_n' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\SPI_Slave.v:19)
+[EFX-0010 VERI-ERROR] 'bit_cnt' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\SPI_Slave.v:32)
+[EFX-0010 VERI-ERROR] module 'SPI_Slave' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\SPI_Slave.v:37)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 13:53:32
+///////////////////////////////////
+
+[EFX-0202 ERROR] Net 'LED[6]' has multiple drivers. (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:18)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 13:54:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 13:57:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 14:38:52
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'posedge' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:294)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'posedge' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:294)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:299)
+[EFX-0010 VERI-ERROR] 'spiReceiveReady' is not a constant (VERI-1188) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:298)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:303)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 14:39:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] if-condition does not match any sensitivity list edge (VERI-1167) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:298)
+[EFX-0010 VERI-ERROR] assignment under multiple clock edges is not supported for synthesis (VERI-1466) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:299)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 14:39:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 15:37:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 16:34:24
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'LEDs[5]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:305)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:315)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 16:35:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 16:40:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 17:46:24
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ')' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:29)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 17:46:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 17:59:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 18:10:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 24, 2026 18:23:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 25, 2026 01:37:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 25, 2026 01:46:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 25, 2026 02:30:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 25, 2026 02:34:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 25, 2026 02:39:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 25, 2026 02:41:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 25, 2026 02:44:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 16:02:06
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'FTW_A[63]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:44)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:128)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 16:05:29
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'commandId[7]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:52)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:128)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 16:06:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 18:00:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 18:55:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 20:43:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 20:43:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 20:47:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 20:48:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 21:19:39
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:306)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:306)
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:313)
+[EFX-0010 VERI-ERROR] syntax error near 'always' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:314)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'always' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:314)
+[EFX-0010 VERI-ERROR] syntax error near 'CmdInterPreterController' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:339)
+[EFX-0010 VERI-ERROR] syntax error near 'endmodule' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:354)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'endmodule' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:354)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 21:20:06
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'FTW_A[63]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:110)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:126)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 21:22:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 21:38:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 21:52:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 23:29:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 26, 2026 23:59:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:115)
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:118)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:118)
+[EFX-0010 VERI-ERROR] module 'CmdInterPreterController' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:230)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 27, 2026 00:00:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 27, 2026 00:13:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 27, 2026 00:44:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Apr 27, 2026 01:10:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 05, 2026 11:19:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 05, 2026 11:45:56
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 05, 2026 12:26:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 05, 2026 12:38:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 05, 2026 12:40:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 05, 2026 12:42:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 05, 2026 12:51:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 05, 2026 13:05:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 00:55:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 01:05:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 01:18:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 01:23:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 01:37:49
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'FTW_A[63]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:153)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:170)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 01:38:50
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'FTW_A[63]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:153)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:170)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 01:40:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 02:06:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 02:21:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 02:30:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 02:35:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 02:38:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 02:48:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 02:58:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 03:01:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 03:17:58
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'payloadRemaining[15]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:165)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:193)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 03:20:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 03:37:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 03:47:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 05:02:20
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'quarterSpeedClkEn' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:351)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:385)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 05:03:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 05:09:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 05:23:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 06:03:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 06:23:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 06:43:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 07:16:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 07:33:04
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'endcase' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:85)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'endcase' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:85)
+[EFX-0010 VERI-ERROR] module 'CmdInterPreterController' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:262)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 07:33:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 19:35:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 20:23:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 20:32:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 21:03:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 21:33:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 23:31:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 07, 2026 23:34:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 02:16:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 02:51:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 03:19:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 03:23:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 03:43:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 14:20:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 14:35:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 15:12:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 15:31:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 08, 2026 15:46:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 19:31:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot index into non-array type reg for 'sync' (VERI-1011) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:265)
+[EFX-0010 VERI-ERROR] cannot index into non-array type reg for 'sync' (VERI-1011) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:270)
+[EFX-0010 VERI-ERROR] cannot index into non-array type reg for 'sync' (VERI-1011) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:271)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:363)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 19:32:37
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'commandID' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:230)
+[EFX-0010 VERI-ERROR] module 'CmdInterPreterController' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:279)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 19:33:27
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'output' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v:10)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'output' used in incorrect context (VERI-2344) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v:10)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 19:33:53
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] port 'waveformType_A' is already connected (VERI-1265) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:339)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 19:34:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 19:47:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 20:09:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 20:16:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 20:16:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 20:23:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 10, 2026 20:35:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 11, 2026 11:59:05
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ''d' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:254)
+[EFX-0010 VERI-ERROR] syntax error near ''d' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:256)
+[EFX-0010 VERI-ERROR] 'commandID' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:251)
+[EFX-0010 VERI-ERROR] module 'CmdInterPreterController' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:302)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 11, 2026 12:00:28
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'raw_A_inside[13]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:189)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:269)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 11, 2026 12:01:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 11, 2026 20:24:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 11, 2026 20:49:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 11, 2026 21:02:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 11, 2026 21:07:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 03:10:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 03:27:08
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'DDS_Channel' (VERI-1063) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:177)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 03:28:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'DDS_Channel' (VERI-1063) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:177)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 03:29:28
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'DDS_Channel' (VERI-1063) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:179)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 03:31:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 03:47:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 03:56:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 04:14:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 04:18:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 14, 2026 04:25:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 15, 2026 14:04:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 15, 2026 14:07:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 15, 2026 15:20:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 16, 2026 15:41:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 16, 2026 19:31:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 16, 2026 19:56:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 16, 2026 20:35:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 16, 2026 20:58:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 16, 2026 22:01:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 00:44:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 00:55:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 02:05:08
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '.' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:352)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:388)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 02:06:28
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ';' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:15)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 02:07:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 02:30:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 02:41:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 03:08:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 03:20:02
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 17, 2026 03:35:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 09:22:45
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'waveFormData' on this module (VERI-1010) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v:228)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 09:24:21
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'writeEnableBit' on this module (VERI-1010) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v:41)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 09:48:37
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] port 'writeEvent' is already connected (VERI-1265) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v:43)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 09:49:11
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] part-select direction is opposite from prefix index direction (VERI-1165) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:300)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 09:49:51
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'waveFormWriteEnableA' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:219)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:319)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 10:04:12
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'waveFormWriteToggle' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:223)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:321)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 10:11:06
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'waveFormDataCounter[15]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:222)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:320)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 10:11:36
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'waveFormData[13]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:221)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:319)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 10:11:50
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'waveformBeingUpdatedInternal[1]' is constantly driven from multiple places (VDB-1000) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:220)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:318)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 10:18:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 26, 2026 13:45:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 27, 2026 15:46:19
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:164)
+[EFX-0010 VERI-ERROR] 'relaysEnable' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:130)
+[EFX-0010 VERI-ERROR] 'crcCalc_next' is not a task (VERI-1126) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:164)
+[EFX-0010 VERI-ERROR] 'relaysEnable' is not declared (VERI-1128) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:197)
+[EFX-0010 VERI-ERROR] module 'CmdInterPreterController' is ignored due to previous errors (VERI-1072) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v:366)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 27, 2026 15:47:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 27, 2026 16:06:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 27, 2026 16:40:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 27, 2026 16:53:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 02, 2026 17:53:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 02, 2026 17:59:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 02, 2026 18:11:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 02, 2026 18:14:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 03, 2026 12:40:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 03, 2026 12:49:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 07, 2026 02:38:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 07, 2026 02:46:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 07, 2026 02:57:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 07, 2026 14:23:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 07, 2026 14:55:17
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] concurrent assignment to a non-net 'squareSample' is not permitted (VERI-1195) (D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v:200)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 07, 2026 14:58:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 07, 2026 17:31:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 07, 2026 18:59:45
+///////////////////////////////////
+

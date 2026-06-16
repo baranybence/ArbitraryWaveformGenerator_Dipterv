@@ -1,0 +1,162 @@
+
+# Efinity Pinout Report
+# Version: 2025.2.288.2.10
+# Date: 2026-06-07 19:00
+
+# Copyright (C) 2013 - 2025 Efinix Inc. All rights reserved.
+
+# Device: T20Q144
+# Package status: final
+# Project: DDS_v0_LQFP144
+# Configuration mode: passive (x1)
+
+# NOTE: Similar information is available in DDS_v0_LQFP144.pinout.csv
+
++------------+------------------------------+-----------------------+---------------+----------------------+------------------+-------+---------------+-----------------------+
+| Pin Number |         Signal Name          |        Pin Name       |   Direction   |     I/O Standard     | I/O Bank Voltage |  Bank |   Pull Type   |        Function       |
++------------+------------------------------+-----------------------+---------------+----------------------+------------------+-------+---------------+-----------------------+
+|     1      |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|     2      |           --VCC--            |        VCCA_TL        |     Power     |                      |                  |   TL  |               |    1.2 V PLL Power    |
+|     3      |      --CDI10-- / LED[0]      |     GPIOL_53_CDI10    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 1C_1D |               |        User IO        |
+|     4      |      --CDI11-- / LED[1]      |     GPIOL_54_CDI11    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 1C_1D |               |        User IO        |
+|     5      |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|     6      |            LED[2]            |        GPIOL_46       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 1C_1D |               |        User IO        |
+|     7      |      --CDI9-- / LED[3]       |     GPIOL_41_CDI9     |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 1C_1D |               |        User IO        |
+|     8      |      --CDI8-- / LED[4]       |     GPIOL_40_CDI8     |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 1C_1D |               |        User IO        |
+|     9      |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|     10     |      --CDI7-- / LED[5]       |  GPIOL_32_CTRL4_CDI7  |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 1C_1D |               |     User IO/GCTRL     |
+|     11     |      --CDI6-- / LED[6]       |   GPIOL_31_CLK7_CDI6  |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 1C_1D |               |      User IO/GCLK     |
+|     12     |           --VCC--            |       VCCIO1C_1D      |     Power     |                      |      3.3 V       | 1C_1D |               |      VCCIO Power      |
+|     13     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|     14     |          --UNUSED--          |     GPIOL_25_CLK1     |     Input     |                      |      3.3 V       |   1B  |  weak pullup  |      User IO/GCLK     |
+|     15     |             CLK0             |     GPIOL_24_CLK0     |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1B  |               |      User IO/GCLK     |
+|     16     |            CTRL2             |     GPIOL_22_CTRL2    |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1B  |               |     User IO/GCTRL     |
+|     17     |       --CDI5-- / CTRL1       |  GPIOL_21_CTRL1_CDI5  |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1B  |               |     User IO/GCTRL     |
+|     18     |       --CDI4-- / CTRL0       |  GPIOL_20_CTRL0_CDI4  |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1B  |               |     User IO/GCTRL     |
+|     19     |        --CDI3-- / GP0        |     GPIOL_13_CDI3     |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1B  |               |        User IO        |
+|     20     |           --CDI2--           |     GPIOL_12_CDI2     |     Input     |                      |      3.3 V       |   1B  |  weak pullup  |        User IO        |
+|     21     |           --VCC--            |        VCCIO1B        |     Power     |                      |      3.3 V       |   1B  |               |      VCCIO Power      |
+|     22     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|     23     |           --VCC--            |        VCCIO1A        |     Power     |                      |      3.3 V       |   1A  |               |      VCCIO Power      |
+|     24     |           --TDO--            |          TDO          |     Output    |                      |      3.3 V       |   1A  |               |     Configuration     |
+|     25     |           --TMS--            |          TMS          |     Input     |                      |      3.3 V       |   1A  |               |     Configuration     |
+|     26     |           --TCK--            |          TCK          |     Input     |                      |      3.3 V       |   1A  |               |     Configuration     |
+|     27     |           --TDI--            |          TDI          |     Input     |                      |      3.3 V       |   1A  |               |     Configuration     |
+|     28     |       --CDI1-- / MISO        |     GPIOL_09_CDI1     |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1A  |               | User IO/Configuration |
+|     29     |       --CDI0-- / MOSI        |     GPIOL_08_CDI0     |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1A  |               | User IO/Configuration |
+|     30     |        --CCK-- / SCLK        |      GPIOL_01_CCK     |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1A  |               | User IO/Configuration |
+|     31     |       --SS_N-- / SS_N        |     GPIOL_00_SS_N     |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1A  |               | User IO/Configuration |
+|     32     |         --CSI-- / CS         |      GPIOL_04_CSI     |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1A  |               | User IO/Configuration |
+|     33     |           --CSO--            |      GPIOL_05_CSO     |     Input     |                      |      3.3 V       |   1A  |  weak pullup  | User IO/Configuration |
+|     34     |          --CDONE--           |         CDONE         | Bidirectional |                      |      3.3 V       |   1A  |               |     Configuration     |
+|     35     |         --CRESET_N--         |        CRESET_N       |     Input     |                      |      3.3 V       |   1A  |               |     Configuration     |
+|     36     |          --UNUSED--          |        REF_RES        |     Input     |                      |                  |   4B  |               |                       |
+|     37     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|     38     |      outputEnableB.TXP       |      GPIOB_TXP00      |     Output    | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     39     |        Fault_N_B.TXN         |      GPIOB_TXN00      |     Input     | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     40     |        RELAY_B[4].TXP        |      GPIOB_TXP02      | Bidirectional | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     41     |        RELAY_B[5].TXN        |      GPIOB_TXN02      | Bidirectional | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     42     |        RELAY_B[6].TXP        |      GPIOB_TXP04      | Bidirectional | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     43     |        RELAY_B[7].TXN        |      GPIOB_TXN04      | Bidirectional | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     44     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|     45     |        RELAY_B[3].TXP        |      GPIOB_TXP06      | Bidirectional | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     46     |        RELAY_B[2].TXN        |      GPIOB_TXN06      | Bidirectional | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     47     |        RELAY_B[1].TXP        |      GPIOB_TXP09      | Bidirectional | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     48     |        RELAY_B[0].TXN        |      GPIOB_TXN09      | Bidirectional | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     49     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|     50     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|     51     |           --VCC--            |        VCCIO4B        |     Power     |                      |                  |   4B  |               |      VCCIO Power      |
+|     52     |           --VCC--            |        VCCIO4B        |     Power     |                      |                  |   4B  |               |      VCCIO Power      |
+|     53     |     RELAY_B_Enable_N.TXP     |      GPIOB_TXP11      |     Output    | 3.3 V LVTTL / LVCMOS |                  |   4B  |               |        User IO        |
+|     54     |          --UNUSED--          |      GPIOB_TXN11      |               |                      |                  |   4B  |               |        User IO        |
+|     55     |          --UNUSED--          |      GPIOB_RXP00      |               |                      |                  |   4A  |               |        User IO        |
+|     56     |          --UNUSED--          |      GPIOB_RXN00      |               |                      |                  |   4A  |               |        User IO        |
+|     57     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|     58     |          --UNUSED--          |      GPIOB_RXP02      |               |                      |                  |   4A  |               |        User IO        |
+|     59     |          --UNUSED--          |      GPIOB_RXN02      |               |                      |                  |   4A  |               |        User IO        |
+|     60     |          --UNUSED--          |      GPIOB_RXN03      |               |                      |                  |   4A  |               |        User IO        |
+|     61     |          --UNUSED--          |      GPIOB_RXP03      |               |                      |                  |   4A  |               |        User IO        |
+|     62     |           --VCC--            |        VCCIO4A        |     Power     |                      |                  |   4A  |               |      VCCIO Power      |
+|     63     |           --VCC--            |        VCCIO4A        |     Power     |                      |                  |   4A  |               |      VCCIO Power      |
+|     64     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|     65     |          --UNUSED--          |      GPIOB_RXN07      |               |                      |                  |   4A  |               |        User IO        |
+|     66     |          --UNUSED--          |      GPIOB_RXP07      |               |                      |                  |   4A  |               |        User IO        |
+|     67     |          --UNUSED--          |      GPIOB_RXP10      |               |                      |                  |   4A  |               |        User IO        |
+|     68     |          --UNUSED--          |      GPIOB_RXN10      |               |                      |                  |   4A  |               |        User IO        |
+|     69     |          --UNUSED--          |   GPIOB_RXN12_EXTFB0  |               |                      |                  |   4A  |               |        User IO        |
+|     70     |          --UNUSED--          |   GPIOB_RXP12_EXTFB0  |               |                      |                  |   4A  |               |        User IO        |
+|     71     |      lvds_rx_inst1.RXP       |      GPIOB_CLKP0      |     Input     |                      |                  |   4A  |               |   User IO/PLL_CLKIN   |
+|     72     |      lvds_rx_inst1.RXN       |      GPIOB_CLKN0      |     Input     |                      |                  |   4A  |               |   User IO/PLL_CLKIN   |
+|     73     |           --VCC--            |        VCCA_BR        |     Power     |                      |                  |   BR  |               |    1.2 V PLL Power    |
+|     74     |          --TEST_N--          |    GPIOR_158_TEST_N   |     Input     |                      |      3.3 V       |   3E  |  weak pullup  | User IO/Configuration |
+|     75     |          --UNUSED--          |    GPIOR_157_PLLIN    |     Input     |                      |      3.3 V       |   3E  |  weak pullup  |   User IO/PLL_CLKIN   |
+|     76     |           DAC_B[0]           |       GPIOR_155       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3E  |               |        User IO        |
+|     77     |           DAC_B[1]           |       GPIOR_154       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3E  |               |        User IO        |
+|     78     |     --CBUS0-- / DAC_B[2]     |    GPIOR_151_CBUS0    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3E  |               | User IO/Configuration |
+|     79     |     --CBUS1-- / DAC_B[3]     |    GPIOR_150_CBUS1    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3E  |               | User IO/Configuration |
+|     80     |     --CBUS2-- / DAC_B[4]     |    GPIOR_149_CBUS2    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3E  |               | User IO/Configuration |
+|     81     |           DAC_B[5]           |       GPIOR_139       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |        User IO        |
+|     82     |           DAC_B[6]           |       GPIOR_138       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |        User IO        |
+|     83     |     --CDI16-- / DAC_B[7]     |    GPIOR_136_CDI16    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |        User IO        |
+|     84     |     --CDI17-- / DAC_B[8]     |    GPIOR_135_CDI17    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |        User IO        |
+|     85     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|     86     |     --CDI18-- / DAC_B[9]     |    GPIOR_133_CDI18    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |        User IO        |
+|     87     |    --CDI19-- / DAC_B[10]     |    GPIOR_132_CDI19    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |        User IO        |
+|     88     |           --VCC--            |        VCCIO3E        |     Power     |                      |      3.3 V       |   3E  |               |      VCCIO Power      |
+|     89     |          DAC_B[11]           |    GPIOR_129_CTRL10   |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |     User IO/GCTRL     |
+|     90     |          DAC_B[12]           |    GPIOR_128_CTRL11   |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |     User IO/GCTRL     |
+|     91     |           --VCC--            |        VCCIO3D        |     Power     |                      |      3.3 V       |   3D  |               |      VCCIO Power      |
+|     92     |          DAC_B[13]           |    GPIOR_125_CLK10    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3D  |               |      User IO/GCLK     |
+|     93     |      --CDI20-- / CLK_AB      | GPIOR_123_CLK12_CDI20 |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |      User IO/GCLK     |
+|     94     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|     95     |           --VCC--            |       VCCIO3B_3C      |     Power     |                      |      3.3 V       | 3B_3C |               |      VCCIO Power      |
+|     96     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|     97     |     --CDI21-- / DAC_A[0]     | GPIOR_122_CLK13_CDI21 |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |      User IO/GCLK     |
+|     98     |           DAC_A[1]           |    GPIOR_117_CTRL14   |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |     User IO/GCTRL     |
+|     99     |           DAC_A[2]           |    GPIOR_116_CTRL15   |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |     User IO/GCTRL     |
+|    100     |     --CDI22-- / DAC_A[3]     |    GPIOR_113_CDI22    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |        User IO        |
+|    101     |     --CDI23-- / DAC_A[4]     |    GPIOR_112_CDI23    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |        User IO        |
+|    102     |     --CDI24-- / DAC_A[5]     |    GPIOR_105_CDI24    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |        User IO        |
+|    103     |     --CDI25-- / DAC_A[6]     |    GPIOR_104_CDI25    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |        User IO        |
+|    104     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|    105     |     --CDI26-- / DAC_A[7]     |     GPIOR_95_CDI26    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |        User IO        |
+|    106     |     --CDI27-- / DAC_A[8]     |     GPIOR_94_CDI27    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       | 3B_3C |               |        User IO        |
+|    107     |           --VCC--            |        VCCA_TR        |     Power     |                      |                  |   TR  |               |    1.2 V PLL Power    |
+|    108     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|    109     |     --CDI28-- / DAC_A[9]     |     GPIOR_88_CDI28    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  |               |        User IO        |
+|    110     |    --CDI29-- / DAC_A[10]     |     GPIOR_87_CDI29    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  |               |        User IO        |
+|    111     |          DAC_A[11]           |        GPIOR_85       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  |               |        User IO        |
+|    112     |          DAC_A[12]           |        GPIOR_86       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  |               |        User IO        |
+|    113     |          DAC_A[13]           |        GPIOR_84       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  |               |        User IO        |
+|    114     |          RELAY_A[3]          |        GPIOR_83       | Bidirectional | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  | weak pulldown |        User IO        |
+|    115     |          RELAY_A[2]          |        GPIOR_82       | Bidirectional | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  | weak pulldown |        User IO        |
+|    116     |          RELAY_A[1]          |    GPIOR_81_MREFCLK   | Bidirectional | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  | weak pulldown |        User IO        |
+|    117     |          RELAY_A[0]          |        GPIOR_80       | Bidirectional | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  | weak pulldown |        User IO        |
+|    118     |    --CDI30-- / RELAY_A[4]    | GPIOR_79_EXTFB1_CDI30 | Bidirectional | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  | weak pulldown |        User IO        |
+|    119     |    --CDI31-- / RELAY_A[5]    | GPIOR_78_EXTFB0_CDI31 | Bidirectional | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  | weak pulldown |        User IO        |
+|    120     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|    121     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|    122     |           --VCC--            |        VCCIO3A        |     Power     |                      |      3.3 V       |   3A  |               |      VCCIO Power      |
+|    123     |          RELAY_A[6]          |    GPIOR_77_PLLIN1    | Bidirectional | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  | weak pulldown |   User IO/PLL_CLKIN   |
+|    124     |          RELAY_A[7]          |    GPIOR_76_PLLIN0    | Bidirectional | 3.3 V LVTTL / LVCMOS |      3.3 V       |   3A  | weak pulldown |   User IO/PLL_CLKIN   |
+|    125     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|    126     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|    127     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|    128     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|    129     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|    130     |           --VCC--            |          VCC          |     Power     |                      |                  |       |               |    1.2 V VCC Power    |
+|    131     |          Fault_N_A           |    GPIOL_75_PLLIN1    |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1E  |               |   User IO/PLL_CLKIN   |
+|    132     |          --UNUSED--          |    GPIOL_74_PLLIN0    |     Input     |                      |      3.3 V       |   1E  |  weak pullup  |   User IO/PLL_CLKIN   |
+|    133     |           --GND--            |          GND          |     Power     |                      |                  |       |               |         Ground        |
+|    134     |  --CDI15-- / outputEnableA   | GPIOL_73_EXTFB1_CDI15 |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1E  |               |        User IO        |
+|    135     | --CDI14-- / RELAY_A_Enable_N | GPIOL_72_EXTFB0_CDI14 |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1E  |               |        User IO        |
+|    136     |         --NSTATUS--          |    GPIOL_71_NSTATUS   |     Input     |                      |      3.3 V       |   1E  |  weak pullup  | User IO/Configuration |
+|    137     |          --CBSEL0--          |    GPIOL_70_CBSEL0    |     Input     |                      |      3.3 V       |   1E  |  weak pullup  |        User IO        |
+|    138     |    --CBSEL1-- / SYNC_OUT     |    GPIOL_69_CBSEL1    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1E  |               |        User IO        |
+|    139     |          --UNUSED--          |        GPIOL_68       |     Input     |                      |      3.3 V       |   1E  |  weak pullup  |        User IO        |
+|    140     |          --CDI13--           |     GPIOL_67_CDI13    |     Input     |                      |      3.3 V       |   1E  |  weak pullup  |        User IO        |
+|    141     |          outPin[1]           |        GPIOL_65       |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1E  |               |        User IO        |
+|    142     |    --CDI12-- / outPin[0]     |     GPIOL_66_CDI12    |     Output    | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1E  |               |        User IO        |
+|    143     |           --VCC--            |        VCCIO1E        |     Power     |                      |      3.3 V       |   1E  |               |      VCCIO Power      |
+|    144     |            inPin             |        GPIOL_64       |     Input     | 3.3 V LVTTL / LVCMOS |      3.3 V       |   1E  |  weak pullup  |        User IO        |
++------------+------------------------------+-----------------------+---------------+----------------------+------------------+-------+---------------+-----------------------+

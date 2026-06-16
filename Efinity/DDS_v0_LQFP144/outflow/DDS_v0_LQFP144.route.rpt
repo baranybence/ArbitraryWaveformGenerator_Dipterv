@@ -1,0 +1,12 @@
+
+Efinix FPGA Placement and Routing.
+Version: 2025.2.288.2.10 
+Date: Sun Jun  7 19:01:55 2026
+
+Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+ 
+Family: Trion 
+Device: T20Q144
+Top-level Entity Name: DDS_v0_LQFP144
+Elapsed time for routing: 0 hours 0 minutes 8 seconds
+Elapsed time for Latest PnR Run: 0 hours 1 minutes 26 seconds

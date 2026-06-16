@@ -1,0 +1,35 @@
+sep=\t
+Module Resource Usage Distribution Estimates
+Generated at: Jun 07, 2026 14:23:41
+
+Note: some resources maybe grouped under different hierarchy due to optimization and LUT mapping
+
+Module	        FFs	      ADDs	       LUTs	      RAMs	 DSP/MULTs
+edb_top:edb_top                                             	   2776(0)	   282(0)	   2667(0)	     9(0)	     0(0)	
+ +la0:edb_la_top_1c29a12232e244978f66b40e31da37b4(NUM_PROBES=3,DATA_DEPTH=256,INPUT_PIPE_STAGES=2,UUID=128'b10001010111001000110010011110100011101010111011101001101011001101011010001011110000011010111010011011000101011110011001001010001,PROBE0_WIDTH=3,PROBE1_WIDTH=14,PROBE2_WIDTH=14,PROBE0_TYPE=1,PROBE1_TYPE=1,PROBE2_TYPE=1)	  835(533)	  141(35)	 1004(406)	     2(0)	     0(0)	
+  +axi_crc_i:edb_adbg_crc32_1c29a12232e244978f66b40e31da37b4	    32(32)	     0(0)	    37(37)	     0(0)	     0(0)	
+  +GEN_PROBE[0].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b011,PIPE=1)	      9(9)	     0(0)	    16(16)	     0(0)	     0(0)	
+  +GEN_PROBE[1].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    68(68)	     0(0)	     0(0)	
+  +GEN_PROBE[2].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    67(67)	     0(0)	     0(0)	
+  +trigger_tu:trigger_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=32'b011,PIPE=1)	      1(1)	     0(0)	      5(5)	     0(0)	     0(0)	
+  +trigger_skipper_n:trigger_skipper_1c29a12232e244978f66b40e31da37b4	    65(65)	   63(63)	  208(208)	     0(0)	     0(0)	
+  +la_biu_inst:la_biu_1c29a12232e244978f66b40e31da37b4(CAPTURE_WIDTH=32'b011111,DATA_DEPTH=256)	   133(60)	    43(0)	  197(121)	     2(0)	     0(0)	
+   +fifo_with_read_inst:fifo_with_read_1c29a12232e244978f66b40e31da37b4(DATA_WIDTH=32'b0100000,ADDR_WIDTH=8,PIPE=0)	    73(73)	   43(43)	    76(17)	     2(0)	     0(0)	
+    +simple_dual_port_ram_inst:edb_simple_dual_port_ram_1c29a12232e244978f66b40e31da37b4(DATA_WIDTH=32'b0100000,ADDR_WIDTH=8,RAM_INIT_FILE="")	      0(0)	     0(0)	    59(59)	     2(2)	     0(0)	
+ +la1:edb_la_top_1c29a12232e244978f66b40e31da37b4_renamed_due_excessive_length_1	1854(1216)	  141(35)	 1604(453)	     7(0)	     0(0)	
+  +axi_crc_i:edb_adbg_crc32_1c29a12232e244978f66b40e31da37b4	    32(32)	     0(0)	    38(38)	     0(0)	     0(0)	
+  +GEN_PROBE[0].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    67(67)	     0(0)	     0(0)	
+  +GEN_PROBE[1].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    66(66)	     0(0)	     0(0)	
+  +GEN_PROBE[2].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    67(67)	     0(0)	     0(0)	
+  +GEN_PROBE[3].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    66(66)	     0(0)	     0(0)	
+  +GEN_PROBE[4].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    67(67)	     0(0)	     0(0)	
+  +GEN_PROBE[5].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    67(67)	     0(0)	     0(0)	
+  +GEN_PROBE[6].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    66(66)	     0(0)	     0(0)	
+  +GEN_PROBE[7].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    67(67)	     0(0)	     0(0)	
+  +GEN_PROBE[8].genblk7.genblk3.trigger_cu:compare_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=11'b01110,PIPE=1)	    31(31)	     0(0)	    67(67)	     0(0)	     0(0)	
+  +trigger_tu:trigger_unit_1c29a12232e244978f66b40e31da37b4(WIDTH=32'b01001,PIPE=1)	      1(1)	     0(0)	    16(16)	     0(0)	     0(0)	
+  +trigger_skipper_n:trigger_skipper_1c29a12232e244978f66b40e31da37b4	    65(65)	   63(63)	  223(223)	     0(0)	     0(0)	
+  +la_biu_inst:la_biu_1c29a12232e244978f66b40e31da37b4(CAPTURE_WIDTH=32'b01111110,DATA_DEPTH=256)	   261(93)	    43(0)	  274(201)	     7(0)	     0(0)	
+   +fifo_with_read_inst:fifo_with_read_1c29a12232e244978f66b40e31da37b4(DATA_WIDTH=32'b01111111,ADDR_WIDTH=8,PIPE=0)	  168(168)	   43(43)	    73(13)	     7(0)	     0(0)	
+    +simple_dual_port_ram_inst:edb_simple_dual_port_ram_1c29a12232e244978f66b40e31da37b4(DATA_WIDTH=32'b01111111,ADDR_WIDTH=8,RAM_INIT_FILE="")	      0(0)	     0(0)	    60(60)	     7(7)	     0(0)	
+ +debug_hub_inst:debug_hub_1c29a12232e244978f66b40e31da37b4 	    87(87)	     0(0)	    59(59)	     0(0)	     0(0)	

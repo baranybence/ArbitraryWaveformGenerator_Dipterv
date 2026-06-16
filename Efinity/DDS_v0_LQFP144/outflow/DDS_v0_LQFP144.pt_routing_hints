@@ -1,0 +1,27 @@
+
+# Efinity Interface Routing Info
+# Version: 2025.2.288.2.10
+# Date: 2026-06-07 19:00
+
+# Copyright (C) 2013 - 2025 Efinix Inc. All rights reserved.
+
+path {
+	element {routing_blk: "GPIOL_24" routing_pin: "ALT_OUT" }
+	element {routing_blk: "CLKMUX_L" routing_pin: "IN[0]" }
+	element {routing_blk: "CLKMUX_L" routing_pin: "OUT[0]" }
+}
+path {
+	element {routing_blk: "PLL_TR0" routing_pin: "CLKOUT0" }
+	element {routing_blk: "CLKMUX_R" routing_pin: "IN[8]" }
+	element {routing_blk: "CLKMUX_R" routing_pin: "OUT[0]" }
+}
+path {
+	element {routing_blk: "PLL_BR0" routing_pin: "CLKOUT1" }
+	element {routing_blk: "CLKMUX_R" routing_pin: "IN[15]" }
+	element {routing_blk: "CLKMUX_R" routing_pin: "OUT[1]" }
+}
+path {
+	element {routing_blk: "PLL_BR0" routing_pin: "CLKOUT0" }
+	element {routing_blk: "CLKMUX_R" routing_pin: "IN[14]" }
+	element {routing_blk: "CLKMUX_R" routing_pin: "OUT[7]" }
+}

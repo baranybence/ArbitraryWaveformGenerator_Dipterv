@@ -1,0 +1,553 @@
+INFO     : Efinix FPGA Synthesis.
+INFO     : Version: 2025.2.288.2.10
+INFO     : Compiled: Dec 18 2025.
+INFO     : 
+INFO     : Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+
+INFO     : Reading project database "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.xml" [FlowMsg::ProjectDatabaseReading]
+INFO     : Analyzing Verilog file 'D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v' [VERI-1482]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(8): compiling module 'EFX_IBUF' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(16): compiling module 'EFX_OBUF' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(23): compiling module 'EFX_IO_BUF' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(33): compiling module 'EFX_CLKOUT' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(41): compiling module 'EFX_IREG' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(51): compiling module 'EFX_OREG' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(60): compiling module 'EFX_IOREG' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(75): compiling module 'EFX_IDDIO' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(87): compiling module 'EFX_ODDIO' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(99): compiling module 'EFX_GPIO_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(124): compiling module 'EFX_GPIO_V2' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(149): compiling module 'EFX_GPIO_V3' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(186): compiling module 'EFX_PLL_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(205): compiling module 'EFX_PLL_V2' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(231): compiling module 'EFX_PLL_V3' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(279): compiling module 'EFX_OSC_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(285): compiling module 'EFX_OSC_V3' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(294): compiling module 'EFX_FPLL_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(348): compiling module 'EFX_JTAG_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(357): compiling module 'EFX_JTAG_CTRL' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(364): compiling module 'EFX_LVDS_RX_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(381): compiling module 'EFX_LVDS_TX_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(399): compiling module 'EFX_LVDS_RX_V2' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(426): compiling module 'EFX_LVDS_TX_V2' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(446): compiling module 'EFX_LVDS_BIDIR_V2' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(485): compiling module 'EFX_MIPI_TX_LN_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(508): compiling module 'EFX_MIPI_RX_LN_V1' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v(543): compiling module 'EFX_MIPI_RX_CLK_LN_V1' [VERI-1018]
+INFO     : Reading project database "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.xml" [FlowMsg::ProjectDatabaseReading]
+INFO     : ***** Beginning Analysis ... *****
+INFO     : default VHDL library search path is now "D:/C/Efinity/2025.2/sim_models/vhdl/packages/vhdl_2008" [VHDL-1504]
+INFO     : Analyzing Verilog file 'D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:/C/Efinity/2025.2/sim_models/maplib/efinix_peri_lib.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v' [VERI-1482]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(754): analyzing included file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14/bram_ini.vh' [VERI-1328]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(754): back to file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v' [VERI-2320]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(981): analyzing included file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14/bram_decompose.vh' [VERI-1328]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(981): back to file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v' [VERI-2320]
+INFO     : Analyzing Verilog file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/UART115200\UART115200.v' [VERI-1482]
+WARNING  : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/UART115200\UART115200.v(132): parameter 'BAUD_GEN_ACC_WIDTH' becomes localparam in 'baud_generator_0b434147cddd4ebd90693a08e3dbfba7' with formal parameter declaration list [VERI-1199]
+INFO     : Analyzing Verilog file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam13_14\SinglePortRam13_14.v' [VERI-1482]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam13_14\SinglePortRam13_14.v(754): analyzing included file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/ip/SinglePortRam14_14/bram_ini.vh' [VERI-1328]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam13_14\SinglePortRam13_14.v(754): back to file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam13_14\SinglePortRam13_14.v' [VERI-2320]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam13_14\SinglePortRam13_14.v(981): analyzing included file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/ip/SinglePortRam14_14/bram_decompose.vh' [VERI-1328]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam13_14\SinglePortRam13_14.v(981): back to file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam13_14\SinglePortRam13_14.v' [VERI-2320]
+INFO     : Analyzing Verilog file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/pllModule\pllModule.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/FIFO_8x64\FIFO_8x64.sv' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sine_lookup.v.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\SPI_Slave.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sinc_filter_11tap.v' [VERI-1482]
+INFO     : Analyzing Verilog file 'D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v' [VERI-1482]
+INFO     : Analysis took 0.519982 seconds [FlowMsg::StageDuration]
+INFO     :     Analysis took 0.234375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Analysis virtual memory usage: begin = 53.792 MB, end = 56.932 MB, delta = 3.14 MB [FlowMsg::VMUsage]
+INFO     :     Analysis peak virtual memory usage = 56.932 MB [FlowMsg::VMUsage::Peak]
+INFO     : Analysis resident set memory usage: begin = 57.056 MB, end = 62.776 MB, delta = 5.72 MB [FlowMsg::RSSUsage]
+INFO     :     Analysis peak resident set memory usage = 62.78 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Analysis ... *****
+INFO     : ***** Beginning Elaboration ... *****
+INFO     : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(1): compiling module 'DDS_v0_Top' [VERI-1018]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(95): expression size 9 truncated to fit in target size 8 [VERI-1209]
+INFO     : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS.v(1): compiling module 'DDS_Channel' [VERI-1018]
+INFO     : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v(1): compiling module 'WaveformGenerator' [VERI-1018]
+INFO     : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v(1): compiling module 'Lut' [VERI-1018]
+WARNING  : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(136): port 'wdata_b' is not connected on this instance [VERI-2435]
+WARNING  : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(136): port 'rdata_b' remains unconnected for this instance [VERI-1927]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(49): compiling module 'SinglePortRam14_14' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(139): compiling module 'efx_bram_379c45d45b8e4a4fa464df12ffcbcb8b_renamed_due_excessive_length_1' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(1607): compiling module 'efx_single_port_ram_379c45d45b8e4a4fa464df12ffcbcb8b_renamed_due_excessive_length_2' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(925): compiling module 'bram_wrapper_mwm_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,BYTEEN_POLARITY=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,DATA_WIDTH_A=14,DATA_WIDTH_B=14,ADDR_WIDTH_A=14,ADDR_WIDTH_B=14,BYTEEN_WIDTH=1)' [VERI-1018]
+WARNING  : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(1127): expression size 32 truncated to fit in target size 1 [VERI-1209]
+WARNING  : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(1178): expression size 32 truncated to fit in target size 1 [VERI-1209]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_3' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=1)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_4' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=2)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_5' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=3)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_6' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=4)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_7' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=5)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_8' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=6)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_9' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=7)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_10' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=8)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_11' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=9)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_12' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=10)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_13' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=11)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_14' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=12)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K(WCLK_POLARITY=1,WCLKE_POLARITY=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,WRITE_MODE="READ_UNKNOWN")' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=13)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_15' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=14)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_16' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=15)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_17' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=16)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_18' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=17)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_19' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=18)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_20' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=19)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_21' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=20)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_22' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=21)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_23' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=22)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_24' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=23)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_25' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=24)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_26' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=25)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_27' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=26)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_28' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=27)' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=28)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_29' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=29)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_30' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=30)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_31' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=31)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_32' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=32)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_33' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=33)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_34' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=34)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_35' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=35)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_36' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=36)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_37' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=37)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_38' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=38)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_39' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=39)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_40' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=40)' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=41)' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=42)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_41' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=43)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_42' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=44)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_43' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=45)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_44' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=46)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_45' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=47)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_46' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=48)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_47' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=49)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_48' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=50)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_49' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=51)' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K_renamed_due_excessive_length_50' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=52)' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=53)' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=54)' [VERI-1018]
+INFO     : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(649): compiling module 'bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=55)' [VERI-1018]
+WARNING  : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(129): input port 'wdata_b[13]' is not connected on this instance [VDB-1013]
+WARNING  : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v(129): input port 'wclke' remains unconnected for this instance [VDB-1053]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v(73): expression size 15 truncated to fit in target size 14 [VERI-1209]
+INFO     : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v(1): compiling module 'slew_rate_square_gen' [VERI-1018]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(229): actual bit length 16 differs from formal bit length 14 for port 'writeAddress' [VERI-1330]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(257): actual bit length 16 differs from formal bit length 14 for port 'writeAddress' [VERI-1330]
+INFO     : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\SPI_Slave.v(1): compiling module 'SPI_Slave' [VERI-1018]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\SPI_Slave.v(39): expression size 4 truncated to fit in target size 3 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(356): expression size 6 truncated to fit in target size 5 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(386): expression size 3 truncated to fit in target size 2 [VERI-1209]
+INFO     : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(1): compiling module 'CmdInterPreterController' [VERI-1018]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(163): expression size 17 truncated to fit in target size 16 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(168): expression size 17 truncated to fit in target size 16 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(171): expression size 4 truncated to fit in target size 3 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(179): expression size 4 truncated to fit in target size 3 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(274): expression size 8 truncated to fit in target size 1 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(276): expression size 8 truncated to fit in target size 6 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(278): expression size 8 truncated to fit in target size 6 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v(320): expression size 17 truncated to fit in target size 16 [VERI-1209]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(272): net 'fifoResetBusy_W' does not have a driver [VDB-1002]
+INFO     : Elaboration took 0.6307393 seconds [FlowMsg::StageDuration]
+INFO     :     Elaboration took 0.59375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Elaboration virtual memory usage: begin = 56.932 MB, end = 78.488 MB, delta = 21.556 MB [FlowMsg::VMUsage]
+INFO     :     Elaboration peak virtual memory usage = 78.488 MB [FlowMsg::VMUsage::Peak]
+INFO     : Elaboration resident set memory usage: begin = 62.816 MB, end = 85.976 MB, delta = 23.16 MB [FlowMsg::RSSUsage]
+INFO     :     Elaboration peak resident set memory usage = 85.98 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Elaboration ... *****
+INFO     : ... Setting Synthesis Option: mode=speed
+INFO     : ***** Beginning Reading Mapping Library ... *****
+INFO     : Analyzing Verilog file 'D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v' [VERI-1482]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(8): compiling module 'EFX_ADD' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(21): compiling module 'EFX_FF' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(38): compiling module 'EFX_COMB4' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(48): compiling module 'EFX_GBUFCE' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(57): compiling module 'EFX_LUT4' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(65): compiling module 'EFX_MULT' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(100): compiling module 'EFX_DSP48' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(156): compiling module 'EFX_DSP24' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(209): compiling module 'EFX_DSP12' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(262): compiling module 'EFX_RAM_4K' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(322): compiling module 'EFX_RAM_5K' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(394): compiling module 'EFX_DPRAM_5K' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(499): compiling module 'RAMB5' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(561): compiling module 'EFX_RAM_10K' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(653): compiling module 'EFX_RAM10' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(754): compiling module 'EFX_DPRAM10' [VERI-1018]
+INFO     : D:/C/Efinity/2025.2/sim_models/maplib/efinix_maplib.v(884): compiling module 'EFX_SRL8' [VERI-1018]
+INFO     : Reading Mapping Library took 0.0183859 seconds [FlowMsg::StageDuration]
+INFO     :     Reading Mapping Library took 0.015625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Reading Mapping Library virtual memory usage: begin = 86.696 MB, end = 86.696 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Reading Mapping Library peak virtual memory usage = 86.696 MB [FlowMsg::VMUsage::Peak]
+INFO     : Reading Mapping Library resident set memory usage: begin = 93.54 MB, end = 93.544 MB, delta = 0.004 MB [FlowMsg::RSSUsage]
+INFO     :     Reading Mapping Library peak resident set memory usage = 93.548 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending Reading Mapping Library ... *****
+INFO     : ... Pre-synthesis checks begin
+WARNING  : The primary output port 'outPin2' wire 'outPin2' is not driven. [EFX-0256]
+WARNING  : The primary output port 'outPin[1]' wire 'outPin[1]' is not driven. [EFX-0256]
+WARNING  : The primary output port 'outPin[0]' wire 'outPin[0]' is not driven. [EFX-0256]
+WARNING  : The primary output port 'CLK_AB' wire 'CLK_AB' is not driven. [EFX-0256]
+WARNING  : Removing redundant signal : address_map[31]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[30]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[29]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[28]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[27]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[26]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[25]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[24]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[23]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[22]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[21]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[20]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[19]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[18]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[17]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[16]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[15]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[14]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[13]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : Removing redundant signal : address_map[12]. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:701) [EFX-0200]
+WARNING  : (The above message was generated too many times, subsequent similar messages will be muted.) [EFX-0200]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[13]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[12]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[11]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[10]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[9]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[8]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[7]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[6]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[5]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : Re-wiring to GND non-driven net 'u_efx_bram.wdata_b[4]'. (D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v:129) [EFX-0201]
+WARNING  : (The above message was generated too many times, subsequent similar messages will be muted.) [EFX-0201]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[0]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[1]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[2]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[3]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[4]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[5]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[6]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[7]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[8]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[9]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[10]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[11]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[12]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[13]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[14]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'amplitude[15]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[0]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[1]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[2]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[3]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[4]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[5]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[6]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[7]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[8]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[9]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[10]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[11]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[12]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[13]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[14]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsA' input pin 'dcOffset[15]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[0]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[1]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[2]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[3]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[4]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[5]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[6]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[7]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[8]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[9]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[10]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[11]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[12]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[13]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[14]' is tied to constant (=1). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'amplitude[15]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[0]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[1]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[2]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[3]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[4]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[5]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[6]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[7]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[8]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[9]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[10]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[11]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[12]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[13]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[14]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'ddsB' input pin 'dcOffset[15]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'dataToBeSent[0]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'dataToBeSent[1]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'dataToBeSent[2]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'dataToBeSent[3]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'dataToBeSent[4]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'dataToBeSent[5]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'dataToBeSent[6]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'dataToBeSent[7]' is tied to constant (=0). [EFX-0266]
+INFO     : Module Instance 'spiSlave' input pin 'fifo_full' is tied to constant (=1). [EFX-0266]
+INFO     : ... Pre-synthesis checks end (Real time : 0s)
+INFO     : ... NameSpace init begin
+INFO     : ... NameSpace init end (Real time : 0s)
+INFO     : ... Mapping design "DDS_v0_Top"
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=1)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=1)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=2)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=2)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=3)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=3)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=4)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=4)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=5)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=5)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=6)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=6)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=7)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=7)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=8)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=8)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=9)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=9)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=10)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=10)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=11)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=11)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=12)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=12)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=13)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=13)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=14)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=14)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=15)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=15)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=16)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=16)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=17)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=17)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=18)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=18)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=19)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=19)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=20)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=20)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=21)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=21)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=22)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=22)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=23)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=23)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=24)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=24)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=25)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=25)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=26)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=26)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=27)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=27)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=28)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=28)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=29)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=29)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=30)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=30)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=31)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=31)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=32)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=32)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=33)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=33)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=34)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=34)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=35)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=35)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=36)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=36)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=37)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=37)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=38)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=38)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=39)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=39)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=40)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=40)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=41)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=41)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=42)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=42)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=43)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=43)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=44)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=44)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=45)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=45)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=46)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=46)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=47)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=47)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=48)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=48)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=49)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=49)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=50)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=50)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=51)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=51)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=52)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=52)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=53)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=53)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=54)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=54)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=55)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_primitive_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WRITE_WIDTH=1,WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",READ_WIDTH=1,RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,ini_index=55)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "bram_wrapper_mwm_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,BYTEEN_POLARITY=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,DATA_WIDTH_A=14,DATA_WIDTH_B=14,ADDR_WIDTH_A=14,ADDR_WIDTH_B=14,BYTEEN_WIDTH=1)" begin
+INFO     : ... Hierarchical pre-synthesis "bram_wrapper_mwm_379c45d45b8e4a4fa464df12ffcbcb8b(FAMILY="TRION",WCLK_POLARITY=1,WCLKE_POLARITY=1,WE_POLARITY=1,WRITE_MODE="READ_UNKNOWN",RCLK_POLARITY=1,RE_POLARITY=1,OUTPUT_REG=1,BYTEEN_POLARITY=1,RST_POLARITY=1,WADDREN_POLARITY=1,RADDREN_POLARITY=1,DATA_WIDTH_A=14,DATA_WIDTH_B=14,ADDR_WIDTH_A=14,ADDR_WIDTH_B=14,BYTEEN_WIDTH=1)" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "efx_single_port_ram_379c45d45b8e4a4fa464df12ffcbcb8b_renamed_due_excessive_length_2" begin
+INFO     : ... Hierarchical pre-synthesis "efx_single_port_ram_379c45d45b8e4a4fa464df12ffcbcb8b_renamed_due_excessive_length_2" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "efx_bram_379c45d45b8e4a4fa464df12ffcbcb8b_renamed_due_excessive_length_1" begin
+INFO     : ... Hierarchical pre-synthesis "efx_bram_379c45d45b8e4a4fa464df12ffcbcb8b_renamed_due_excessive_length_1" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "SinglePortRam14_14" begin
+INFO     : ... Hierarchical pre-synthesis "SinglePortRam14_14" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "Lut" begin
+INFO     : ... Hierarchical pre-synthesis "Lut" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "slew_rate_square_gen" begin
+INFO     : ... Hierarchical pre-synthesis "slew_rate_square_gen" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "WaveformGenerator" begin
+INFO     : ... Hierarchical pre-synthesis "WaveformGenerator" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "DDS_Channel" begin
+INFO     : ... Hierarchical pre-synthesis "DDS_Channel" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "SPI_Slave" begin
+INFO     : ... Hierarchical pre-synthesis "SPI_Slave" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "CmdInterPreterController" begin
+INFO     : ... Hierarchical pre-synthesis "CmdInterPreterController" end (Real time : 0s)
+INFO     : ... Hierarchical pre-synthesis "DDS_v0_Top" begin
+INFO     : ... Clock Enable Synthesis Performed on 112 flops.
+INFO     : ... Hierarchical pre-synthesis "DDS_v0_Top" end (Real time : 0s)
+INFO     : ... Flat optimizations begin
+INFO     : ... Flat optimizations end (Real time : 0s)
+INFO     : ... Flat synthesis begin
+INFO     : ... Flat synthesis end (Real time : 0s)
+INFO     : ... Flat optimizations begin
+INFO     : ... Flat optimizations end (Real time : 0s)
+INFO     : ... Check and break combinational loops begin
+INFO     : ... Check and break combinational loops end (Real time : 0s)
+INFO     : ... Sequential Optimization begin
+INFO     : ... Clock Network 'PLL_BR0_CLKOUT0' with 1289 loads will be considered for sequential optimization.
+INFO     : ... Clock Network 'PLL_BR0_CLKOUT1' with 856 loads will be considered for sequential optimization.
+INFO     : ... Clock Network 'SCLK' with 19 loads will be considered for sequential optimization.
+INFO     : ... Sequential Optimization deduced 104 equivalent points.
+INFO     : ... Sequential Optimization end (Real time : 1s)
+INFO     : ... Setup for logic synthesis begin
+INFO     : ... Setup for logic synthesis end (Real time : 0s)
+INFO     : ... LUT mapping begin
+INFO     : ... LS, strategy: 3, nd: 788, ed: 2499, lv: 5, pw: 2443.37
+INFO     : ... LUT mapping end (Real time : 4s)
+INFO     : ... Post-synthesis Verific netlist creation begin
+INFO     : ... Post-synthesis Verific netlist creation end (Real time : 0s)
+INFO     : ... Postmap Retiming Optimization begin
+INFO     : ... Clock Network 'PLL_BR0_CLKOUT0~PLL_BR0_CLKOUT0' with 1289 loads will be considered for retiming optimization.
+INFO     : ... Clock Network 'PLL_BR0_CLKOUT1~PLL_BR0_CLKOUT1' with 855 loads will be considered for retiming optimization.
+INFO     : ... Clock Network 'SCLK~SCLK' with 19 loads will be considered for retiming optimization.
+INFO     : ... Clock Network 'CLK0~CLK0' with 2 loads will be considered for retiming optimization.
+INFO     : ... Performed 0 retime moves.
+INFO     : ... Postmap Retiming Optimization end (Real time : 1s)
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(7): Input/inout port a_modulatingSignal[15] is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(8): Input/inout port PLL_BR0_LOCKED is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(12): Input/inout port PLL_TR0_CLKOUT0 is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(14): Input/inout port PLL_TR0_LOCKED is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : Found 19 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0449397 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0.0625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 95.356 MB, end = 95.436 MB, delta = 0.08 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 145.492 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 109.672 MB, end = 109.808 MB, delta = 0.136 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 149.74 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Resource Summary 
+INFO     : =============================== 
+INFO     : EFX_ADD         : 	376
+INFO     : EFX_LUT4        : 	789
+INFO     : EFX_FF          : 	2163
+INFO     : EFX_RAM_5K      : 	112
+INFO     : EFX_GBUFCE      : 	4
+INFO     : =============================== 
+INFO     : ... Post-Map Verilog Writer begin
+INFO     : Writing netlist 'DDS_v0_Top' to Verilog file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.map.v' [VDB-1030]
+INFO     : ... Post-Map Verilog Writer end (Real time : 0s)
+INFO     : The entire flow of EFX_MAP took 10.0484634 seconds [FlowMsg::StageDuration]
+INFO     :     The entire flow of EFX_MAP took 9.40625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : The entire flow of EFX_MAP virtual memory usage: begin = 18.336 MB, end = 105.156 MB, delta = 86.82 MB [FlowMsg::VMUsage]
+INFO     :     The entire flow of EFX_MAP peak virtual memory usage = 145.492 MB [FlowMsg::VMUsage::Peak]
+INFO     : The entire flow of EFX_MAP resident set memory usage: begin = 16.604 MB, end = 119.076 MB, delta = 102.472 MB [FlowMsg::RSSUsage]
+INFO     :     The entire flow of EFX_MAP peak resident set memory usage = 149.74 MB [FlowMsg::RSSUsage::Peak]

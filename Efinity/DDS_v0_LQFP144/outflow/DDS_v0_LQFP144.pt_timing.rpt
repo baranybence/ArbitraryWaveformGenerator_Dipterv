@@ -1,0 +1,176 @@
+
+Efinity Interface Designer Timing Report
+Version: 2025.2.288.2.10
+Date: 2026-06-07 19:00
+
+Copyright (C) 2013 - 2025 Efinix Inc. All rights reserved.
+
+Device: T20Q144
+Project: DDS_v0_LQFP144
+Timing Model: I4 (final)
+
+---------- 1. PLL Timing Report (begin) ----------
+
++--------------+----------+-----------------+--------------------------+----------+-------------------+---------------------------------+---------------------------------+
+| PLL Instance | Resource | Reference Clock | Core Clock Reference Pin | FB Mode  | Core Feedback Pin | PLL Compensation Delay Max (ns) | PLL Compensation Delay Min (ns) |
++--------------+----------+-----------------+--------------------------+----------+-------------------+---------------------------------+---------------------------------+
+|   PLL_BR0    | PLL_BR0  |     external    |                          | internal |                   |               N/A               |               N/A               |
+|   PLL_TR0    | PLL_TR0  |       core      |   CLK0~CLKOUT~141~242    | internal |                   |               N/A               |               N/A               |
++--------------+----------+-----------------+--------------------------+----------+-------------------+---------------------------------+---------------------------------+
+
++-----------------+-------------+-----------------------+
+|      Clock      | Period (ns) | Phase Shift (degrees) |
++-----------------+-------------+-----------------------+
+| PLL_BR0_CLKOUT0 |    5.000    |           0           |
+| PLL_BR0_CLKOUT1 |    20.000   |           0           |
+| PLL_TR0_CLKOUT0 |    45.455   |           0           |
++-----------------+-------------+-----------------------+
+
+---------- PLL Timing Report (end) ----------
+
+---------- 2. GPIO Timing Report (begin) ----------
+
+Clkout GPIO Configuration:
+===========================
+
++---------------+------------------+--------------+----------+----------+--------------------------------+
+| Instance Name |    Clock Pin     |  Parameter   | Max (ns) | Min (ns) |       Reference Pin Name       |
++---------------+------------------+--------------+----------+----------+--------------------------------+
+|     CLK_AB    | ~PLL_BR0_CLKOUT0 | GPIO_CLK_OUT |  3.829   |  1.915   | PLL_BR0_CLKOUT0~CLKOUT~159~106 |
++---------------+------------------+--------------+----------+----------+--------------------------------+
+
+Non-registered GPIO Configuration:
+===================================
+
++------------------+------------------+-------------+----------+----------+
+|  Instance Name   |     Pin Name     |  Parameter  | Max (ns) | Min (ns) |
++------------------+------------------+-------------+----------+----------+
+|       CLK0       |       CLK0       | GPIO_CLK_IN |  1.275   |  0.638   |
+|        CS        |        CS        |   GPIO_IN   |  1.396   |  0.698   |
+|      CTRL0       |      CTRL0       |   GPIO_IN   |  1.396   |  0.698   |
+|      CTRL1       |      CTRL1       |   GPIO_IN   |  1.396   |  0.698   |
+|      CTRL2       |      CTRL2       |   GPIO_IN   |  1.396   |  0.698   |
+|    Fault_N_A     |    Fault_N_A     |   GPIO_IN   |  1.796   |  0.898   |
+|       GP0        |       GP0        |   GPIO_IN   |  1.396   |  0.698   |
+|      inPin       |      inPin       |   GPIO_IN   |  1.696   |  0.848   |
+|       MOSI       |       MOSI       |   GPIO_IN   |  1.396   |  0.698   |
+|       SCLK       |       SCLK       |   GPIO_IN   |  1.396   |  0.698   |
+|       SS_N       |       SS_N       |   GPIO_IN   |  1.396   |  0.698   |
+|     DAC_A[0]     |     DAC_A[0]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[1]     |     DAC_A[1]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[2]     |     DAC_A[2]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[3]     |     DAC_A[3]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[4]     |     DAC_A[4]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[5]     |     DAC_A[5]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[6]     |     DAC_A[6]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[7]     |     DAC_A[7]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[8]     |     DAC_A[8]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_A[9]     |     DAC_A[9]     |   GPIO_OUT  |  3.866   |  1.933   |
+|    DAC_A[10]     |    DAC_A[10]     |   GPIO_OUT  |  3.866   |  1.933   |
+|    DAC_A[11]     |    DAC_A[11]     |   GPIO_OUT  |  3.866   |  1.933   |
+|    DAC_A[12]     |    DAC_A[12]     |   GPIO_OUT  |  3.866   |  1.933   |
+|    DAC_A[13]     |    DAC_A[13]     |   GPIO_OUT  |  3.866   |  1.933   |
+|     DAC_B[0]     |     DAC_B[0]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[1]     |     DAC_B[1]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[2]     |     DAC_B[2]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[3]     |     DAC_B[3]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[4]     |     DAC_B[4]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[5]     |     DAC_B[5]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[6]     |     DAC_B[6]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[7]     |     DAC_B[7]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[8]     |     DAC_B[8]     |   GPIO_OUT  |  3.566   |  1.783   |
+|     DAC_B[9]     |     DAC_B[9]     |   GPIO_OUT  |  3.566   |  1.783   |
+|    DAC_B[10]     |    DAC_B[10]     |   GPIO_OUT  |  3.566   |  1.783   |
+|    DAC_B[11]     |    DAC_B[11]     |   GPIO_OUT  |  3.566   |  1.783   |
+|    DAC_B[12]     |    DAC_B[12]     |   GPIO_OUT  |  3.566   |  1.783   |
+|    DAC_B[13]     |    DAC_B[13]     |   GPIO_OUT  |  3.566   |  1.783   |
+|      LED[0]      |      LED[0]      |   GPIO_OUT  |  3.829   |  1.915   |
+|      LED[1]      |      LED[1]      |   GPIO_OUT  |  3.829   |  1.915   |
+|      LED[2]      |      LED[2]      |   GPIO_OUT  |  3.829   |  1.915   |
+|      LED[3]      |      LED[3]      |   GPIO_OUT  |  3.829   |  1.915   |
+|      LED[4]      |      LED[4]      |   GPIO_OUT  |  3.829   |  1.915   |
+|      LED[5]      |      LED[5]      |   GPIO_OUT  |  3.829   |  1.915   |
+|      LED[6]      |      LED[6]      |   GPIO_OUT  |  3.829   |  1.915   |
+|       MISO       |       MISO       |   GPIO_OUT  |  3.829   |  1.915   |
+|    outPin[0]     |    outPin[0]     |   GPIO_OUT  |  4.129   |  2.065   |
+|    outPin[1]     |    outPin[1]     |   GPIO_OUT  |  4.129   |  2.065   |
+|  outputEnableA   |  outputEnableA   |   GPIO_OUT  |  4.229   |  2.115   |
+| RELAY_A_Enable_N | RELAY_A_Enable_N |   GPIO_OUT  |  4.229   |  2.115   |
+|     SYNC_OUT     |     SYNC_OUT     |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[0]    |  RELAY_A_IN[0]   |   GPIO_IN   |  1.796   |  0.898   |
+|    RELAY_A[0]    |  RELAY_A_OUT[0]  |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[0]    |  RELAY_A_OE[0]   |   GPIO_OUT  |  4.271   |  2.136   |
+|    RELAY_A[1]    |  RELAY_A_IN[1]   |   GPIO_IN   |  1.796   |  0.898   |
+|    RELAY_A[1]    |  RELAY_A_OUT[1]  |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[1]    |  RELAY_A_OE[1]   |   GPIO_OUT  |  4.271   |  2.136   |
+|    RELAY_A[2]    |  RELAY_A_IN[2]   |   GPIO_IN   |  1.796   |  0.898   |
+|    RELAY_A[2]    |  RELAY_A_OUT[2]  |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[2]    |  RELAY_A_OE[2]   |   GPIO_OUT  |  4.271   |  2.136   |
+|    RELAY_A[3]    |  RELAY_A_IN[3]   |   GPIO_IN   |  1.796   |  0.898   |
+|    RELAY_A[3]    |  RELAY_A_OUT[3]  |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[3]    |  RELAY_A_OE[3]   |   GPIO_OUT  |  4.271   |  2.136   |
+|    RELAY_A[4]    |  RELAY_A_IN[4]   |   GPIO_IN   |  1.796   |  0.898   |
+|    RELAY_A[4]    |  RELAY_A_OUT[4]  |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[4]    |  RELAY_A_OE[4]   |   GPIO_OUT  |  4.271   |  2.136   |
+|    RELAY_A[5]    |  RELAY_A_IN[5]   |   GPIO_IN   |  1.796   |  0.898   |
+|    RELAY_A[5]    |  RELAY_A_OUT[5]  |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[5]    |  RELAY_A_OE[5]   |   GPIO_OUT  |  4.271   |  2.136   |
+|    RELAY_A[6]    |  RELAY_A_IN[6]   |   GPIO_IN   |  1.796   |  0.898   |
+|    RELAY_A[6]    |  RELAY_A_OUT[6]  |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[6]    |  RELAY_A_OE[6]   |   GPIO_OUT  |  4.271   |  2.136   |
+|    RELAY_A[7]    |  RELAY_A_IN[7]   |   GPIO_IN   |  1.796   |  0.898   |
+|    RELAY_A[7]    |  RELAY_A_OUT[7]  |   GPIO_OUT  |  4.229   |  2.115   |
+|    RELAY_A[7]    |  RELAY_A_OE[7]   |   GPIO_OUT  |  4.271   |  2.136   |
++------------------+------------------+-------------+----------+----------+
+
+---------- GPIO Timing Report (end) ----------
+
+---------- 3. LVDS Tx Timing Report (begin) ----------
+
+Non-registered LVDS GPIO Configuration:
+========================================
+
++------------------+------------------+-----------+----------+----------+
+|  Instance Name   |     Pin Name     | Parameter | Max (ns) | Min (ns) |
++------------------+------------------+-----------+----------+----------+
+|    Fault_N_B     |    Fault_N_B     |  GPIO_IN  |  1.467   |  0.734   |
+|  outputEnableB   |  outputEnableB   |  GPIO_OUT |  2.328   |  1.164   |
+| RELAY_B_Enable_N | RELAY_B_Enable_N |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[0]    |  RELAY_B_IN[0]   |  GPIO_IN  |  1.467   |  0.734   |
+|    RELAY_B[0]    |  RELAY_B_OUT[0]  |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[0]    |  RELAY_B_OE[0]   |  GPIO_OUT |  2.300   |  1.150   |
+|    RELAY_B[1]    |  RELAY_B_IN[1]   |  GPIO_IN  |  1.467   |  0.734   |
+|    RELAY_B[1]    |  RELAY_B_OUT[1]  |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[1]    |  RELAY_B_OE[1]   |  GPIO_OUT |  2.300   |  1.150   |
+|    RELAY_B[2]    |  RELAY_B_IN[2]   |  GPIO_IN  |  1.467   |  0.734   |
+|    RELAY_B[2]    |  RELAY_B_OUT[2]  |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[2]    |  RELAY_B_OE[2]   |  GPIO_OUT |  2.300   |  1.150   |
+|    RELAY_B[3]    |  RELAY_B_IN[3]   |  GPIO_IN  |  1.467   |  0.734   |
+|    RELAY_B[3]    |  RELAY_B_OUT[3]  |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[3]    |  RELAY_B_OE[3]   |  GPIO_OUT |  2.300   |  1.150   |
+|    RELAY_B[4]    |  RELAY_B_IN[4]   |  GPIO_IN  |  1.467   |  0.734   |
+|    RELAY_B[4]    |  RELAY_B_OUT[4]  |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[4]    |  RELAY_B_OE[4]   |  GPIO_OUT |  2.300   |  1.150   |
+|    RELAY_B[5]    |  RELAY_B_IN[5]   |  GPIO_IN  |  1.467   |  0.734   |
+|    RELAY_B[5]    |  RELAY_B_OUT[5]  |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[5]    |  RELAY_B_OE[5]   |  GPIO_OUT |  2.300   |  1.150   |
+|    RELAY_B[6]    |  RELAY_B_IN[6]   |  GPIO_IN  |  1.467   |  0.734   |
+|    RELAY_B[6]    |  RELAY_B_OUT[6]  |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[6]    |  RELAY_B_OE[6]   |  GPIO_OUT |  2.300   |  1.150   |
+|    RELAY_B[7]    |  RELAY_B_IN[7]   |  GPIO_IN  |  1.467   |  0.734   |
+|    RELAY_B[7]    |  RELAY_B_OUT[7]  |  GPIO_OUT |  2.328   |  1.164   |
+|    RELAY_B[7]    |  RELAY_B_OE[7]   |  GPIO_OUT |  2.300   |  1.150   |
++------------------+------------------+-----------+----------+----------+
+
+---------- LVDS Tx Timing Report (end) ----------
+
+---------- 4. Clock Network Delay Report (begin) ----------
+
++-----------------+----------+----------+
+|    Clock Pin    | Max (ns) | Min (ns) |
++-----------------+----------+----------+
+|       CLK0      |  4.110   |  2.055   |
+| PLL_BR0_CLKOUT0 |  4.110   |  2.055   |
++-----------------+----------+----------+
+
+---------- Clock Network Delay Report (end) ----------

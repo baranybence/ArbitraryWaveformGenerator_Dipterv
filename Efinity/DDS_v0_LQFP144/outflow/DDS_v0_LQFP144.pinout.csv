@@ -1,0 +1,157 @@
+
+# Efinity Pinout Report
+# Version: 2025.2.288.2.10
+# Date: 2026-06-07 19:00
+
+# Copyright (C) 2013 - 2025 Efinix Inc. All rights reserved.
+
+# Device: T20Q144
+# Package status: final
+# Project: DDS_v0_LQFP144
+# Configuration mode: passive (x1)
+
+Pin Number,Pin Name,Signal Name,Direction,Bank,I/O Bank Voltage,I/O Standard,Pull Type,Function
+1,GND,,Power,,,,,Ground
+2,VCCA_TL,,Power,TL,,,,1.2 V PLL Power
+3,GPIOL_53_CDI10,LED[0],Output,1C_1D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+4,GPIOL_54_CDI11,LED[1],Output,1C_1D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+5,GND,,Power,,,,,Ground
+6,GPIOL_46,LED[2],Output,1C_1D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+7,GPIOL_41_CDI9,LED[3],Output,1C_1D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+8,GPIOL_40_CDI8,LED[4],Output,1C_1D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+9,GND,,Power,,,,,Ground
+10,GPIOL_32_CTRL4_CDI7,LED[5],Output,1C_1D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCTRL
+11,GPIOL_31_CLK7_CDI6,LED[6],Output,1C_1D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCLK
+12,VCCIO1C_1D,,Power,1C_1D,3.3 V,,,VCCIO Power
+13,VCC,,Power,,,,,1.2 V VCC Power
+14,GPIOL_25_CLK1,,Input,1B,3.3 V,,weak pullup,User IO/GCLK
+15,GPIOL_24_CLK0,CLK0,Input,1B,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCLK
+16,GPIOL_22_CTRL2,CTRL2,Input,1B,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCTRL
+17,GPIOL_21_CTRL1_CDI5,CTRL1,Input,1B,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCTRL
+18,GPIOL_20_CTRL0_CDI4,CTRL0,Input,1B,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCTRL
+19,GPIOL_13_CDI3,GP0,Input,1B,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+20,GPIOL_12_CDI2,,Input,1B,3.3 V,,weak pullup,User IO
+21,VCCIO1B,,Power,1B,3.3 V,,,VCCIO Power
+22,VCC,,Power,,,,,1.2 V VCC Power
+23,VCCIO1A,,Power,1A,3.3 V,,,VCCIO Power
+24,TDO,,Output,1A,3.3 V,,,Configuration
+25,TMS,,Input,1A,3.3 V,,,Configuration
+26,TCK,,Input,1A,3.3 V,,,Configuration
+27,TDI,,Input,1A,3.3 V,,,Configuration
+28,GPIOL_09_CDI1,MISO,Output,1A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/Configuration
+29,GPIOL_08_CDI0,MOSI,Input,1A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/Configuration
+30,GPIOL_01_CCK,SCLK,Input,1A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/Configuration
+31,GPIOL_00_SS_N,SS_N,Input,1A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/Configuration
+32,GPIOL_04_CSI,CS,Input,1A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/Configuration
+33,GPIOL_05_CSO,,Input,1A,3.3 V,,weak pullup,User IO/Configuration
+34,CDONE,,Bidirectional,1A,3.3 V,,,Configuration
+35,CRESET_N,,Input,1A,3.3 V,,,Configuration
+36,REF_RES,,Input,4B,,,,
+37,GND,,Power,,,,,Ground
+38,GPIOB_TXP00,outputEnableB.TXP,Output,4B,,3.3 V LVTTL / LVCMOS,,User IO
+39,GPIOB_TXN00,Fault_N_B.TXN,Input,4B,,3.3 V LVTTL / LVCMOS,,User IO
+40,GPIOB_TXP02,RELAY_B[4].TXP,Bidirectional,4B,,3.3 V LVTTL / LVCMOS,,User IO
+41,GPIOB_TXN02,RELAY_B[5].TXN,Bidirectional,4B,,3.3 V LVTTL / LVCMOS,,User IO
+42,GPIOB_TXP04,RELAY_B[6].TXP,Bidirectional,4B,,3.3 V LVTTL / LVCMOS,,User IO
+43,GPIOB_TXN04,RELAY_B[7].TXN,Bidirectional,4B,,3.3 V LVTTL / LVCMOS,,User IO
+44,GND,,Power,,,,,Ground
+45,GPIOB_TXP06,RELAY_B[3].TXP,Bidirectional,4B,,3.3 V LVTTL / LVCMOS,,User IO
+46,GPIOB_TXN06,RELAY_B[2].TXN,Bidirectional,4B,,3.3 V LVTTL / LVCMOS,,User IO
+47,GPIOB_TXP09,RELAY_B[1].TXP,Bidirectional,4B,,3.3 V LVTTL / LVCMOS,,User IO
+48,GPIOB_TXN09,RELAY_B[0].TXN,Bidirectional,4B,,3.3 V LVTTL / LVCMOS,,User IO
+49,VCC,,Power,,,,,1.2 V VCC Power
+50,GND,,Power,,,,,Ground
+51,VCCIO4B,,Power,4B,,,,VCCIO Power
+52,VCCIO4B,,Power,4B,,,,VCCIO Power
+53,GPIOB_TXP11,RELAY_B_Enable_N.TXP,Output,4B,,3.3 V LVTTL / LVCMOS,,User IO
+54,GPIOB_TXN11,,,4B,,,,User IO
+55,GPIOB_RXP00,,,4A,,,,User IO
+56,GPIOB_RXN00,,,4A,,,,User IO
+57,VCC,,Power,,,,,1.2 V VCC Power
+58,GPIOB_RXP02,,,4A,,,,User IO
+59,GPIOB_RXN02,,,4A,,,,User IO
+60,GPIOB_RXN03,,,4A,,,,User IO
+61,GPIOB_RXP03,,,4A,,,,User IO
+62,VCCIO4A,,Power,4A,,,,VCCIO Power
+63,VCCIO4A,,Power,4A,,,,VCCIO Power
+64,GND,,Power,,,,,Ground
+65,GPIOB_RXN07,,,4A,,,,User IO
+66,GPIOB_RXP07,,,4A,,,,User IO
+67,GPIOB_RXP10,,,4A,,,,User IO
+68,GPIOB_RXN10,,,4A,,,,User IO
+69,GPIOB_RXN12_EXTFB0,,,4A,,,,User IO
+70,GPIOB_RXP12_EXTFB0,,,4A,,,,User IO
+71,GPIOB_CLKP0,lvds_rx_inst1.RXP,Input,4A,,,,User IO/PLL_CLKIN
+72,GPIOB_CLKN0,lvds_rx_inst1.RXN,Input,4A,,,,User IO/PLL_CLKIN
+73,VCCA_BR,,Power,BR,,,,1.2 V PLL Power
+74,GPIOR_158_TEST_N,,Input,3E,3.3 V,,weak pullup,User IO/Configuration
+75,GPIOR_157_PLLIN,,Input,3E,3.3 V,,weak pullup,User IO/PLL_CLKIN
+76,GPIOR_155,DAC_B[0],Output,3E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+77,GPIOR_154,DAC_B[1],Output,3E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+78,GPIOR_151_CBUS0,DAC_B[2],Output,3E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/Configuration
+79,GPIOR_150_CBUS1,DAC_B[3],Output,3E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/Configuration
+80,GPIOR_149_CBUS2,DAC_B[4],Output,3E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/Configuration
+81,GPIOR_139,DAC_B[5],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+82,GPIOR_138,DAC_B[6],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+83,GPIOR_136_CDI16,DAC_B[7],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+84,GPIOR_135_CDI17,DAC_B[8],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+85,VCC,,Power,,,,,1.2 V VCC Power
+86,GPIOR_133_CDI18,DAC_B[9],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+87,GPIOR_132_CDI19,DAC_B[10],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+88,VCCIO3E,,Power,3E,3.3 V,,,VCCIO Power
+89,GPIOR_129_CTRL10,DAC_B[11],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCTRL
+90,GPIOR_128_CTRL11,DAC_B[12],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCTRL
+91,VCCIO3D,,Power,3D,3.3 V,,,VCCIO Power
+92,GPIOR_125_CLK10,DAC_B[13],Output,3D,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCLK
+93,GPIOR_123_CLK12_CDI20,CLK_AB,Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCLK
+94,GND,,Power,,,,,Ground
+95,VCCIO3B_3C,,Power,3B_3C,3.3 V,,,VCCIO Power
+96,VCC,,Power,,,,,1.2 V VCC Power
+97,GPIOR_122_CLK13_CDI21,DAC_A[0],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCLK
+98,GPIOR_117_CTRL14,DAC_A[1],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCTRL
+99,GPIOR_116_CTRL15,DAC_A[2],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/GCTRL
+100,GPIOR_113_CDI22,DAC_A[3],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+101,GPIOR_112_CDI23,DAC_A[4],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+102,GPIOR_105_CDI24,DAC_A[5],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+103,GPIOR_104_CDI25,DAC_A[6],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+104,GND,,Power,,,,,Ground
+105,GPIOR_95_CDI26,DAC_A[7],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+106,GPIOR_94_CDI27,DAC_A[8],Output,3B_3C,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+107,VCCA_TR,,Power,TR,,,,1.2 V PLL Power
+108,GND,,Power,,,,,Ground
+109,GPIOR_88_CDI28,DAC_A[9],Output,3A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+110,GPIOR_87_CDI29,DAC_A[10],Output,3A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+111,GPIOR_85,DAC_A[11],Output,3A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+112,GPIOR_86,DAC_A[12],Output,3A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+113,GPIOR_84,DAC_A[13],Output,3A,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+114,GPIOR_83,RELAY_A[3],Bidirectional,3A,3.3 V,3.3 V LVTTL / LVCMOS,weak pulldown,User IO
+115,GPIOR_82,RELAY_A[2],Bidirectional,3A,3.3 V,3.3 V LVTTL / LVCMOS,weak pulldown,User IO
+116,GPIOR_81_MREFCLK,RELAY_A[1],Bidirectional,3A,3.3 V,3.3 V LVTTL / LVCMOS,weak pulldown,User IO
+117,GPIOR_80,RELAY_A[0],Bidirectional,3A,3.3 V,3.3 V LVTTL / LVCMOS,weak pulldown,User IO
+118,GPIOR_79_EXTFB1_CDI30,RELAY_A[4],Bidirectional,3A,3.3 V,3.3 V LVTTL / LVCMOS,weak pulldown,User IO
+119,GPIOR_78_EXTFB0_CDI31,RELAY_A[5],Bidirectional,3A,3.3 V,3.3 V LVTTL / LVCMOS,weak pulldown,User IO
+120,GND,,Power,,,,,Ground
+121,GND,,Power,,,,,Ground
+122,VCCIO3A,,Power,3A,3.3 V,,,VCCIO Power
+123,GPIOR_77_PLLIN1,RELAY_A[6],Bidirectional,3A,3.3 V,3.3 V LVTTL / LVCMOS,weak pulldown,User IO/PLL_CLKIN
+124,GPIOR_76_PLLIN0,RELAY_A[7],Bidirectional,3A,3.3 V,3.3 V LVTTL / LVCMOS,weak pulldown,User IO/PLL_CLKIN
+125,VCC,,Power,,,,,1.2 V VCC Power
+126,GND,,Power,,,,,Ground
+127,GND,,Power,,,,,Ground
+128,VCC,,Power,,,,,1.2 V VCC Power
+129,GND,,Power,,,,,Ground
+130,VCC,,Power,,,,,1.2 V VCC Power
+131,GPIOL_75_PLLIN1,Fault_N_A,Input,1E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO/PLL_CLKIN
+132,GPIOL_74_PLLIN0,,Input,1E,3.3 V,,weak pullup,User IO/PLL_CLKIN
+133,GND,,Power,,,,,Ground
+134,GPIOL_73_EXTFB1_CDI15,outputEnableA,Output,1E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+135,GPIOL_72_EXTFB0_CDI14,RELAY_A_Enable_N,Output,1E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+136,GPIOL_71_NSTATUS,,Input,1E,3.3 V,,weak pullup,User IO/Configuration
+137,GPIOL_70_CBSEL0,,Input,1E,3.3 V,,weak pullup,User IO
+138,GPIOL_69_CBSEL1,SYNC_OUT,Output,1E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+139,GPIOL_68,,Input,1E,3.3 V,,weak pullup,User IO
+140,GPIOL_67_CDI13,,Input,1E,3.3 V,,weak pullup,User IO
+141,GPIOL_65,outPin[1],Output,1E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+142,GPIOL_66_CDI12,outPin[0],Output,1E,3.3 V,3.3 V LVTTL / LVCMOS,,User IO
+143,VCCIO1E,,Power,1E,3.3 V,,,VCCIO Power
+144,GPIOL_64,inPin,Input,1E,3.3 V,3.3 V LVTTL / LVCMOS,weak pullup,User IO

@@ -1,0 +1,16 @@
+STM32/AWG_v1/.settings/
+STM32/AWG_v1/Debug/
+STM32/AWG_v1/Debug*/
+STM32/AWG_v1/Drivers/lvgl/demos
+STM32/AWG_v1/Drivers/lvgl/docs
+STM32/AWG_v1/Drivers/lvgl/examples
+STM32/AWG_v1/Drivers/lvgl/tests
+
+
+FPGA/DDS_v0_LQFP144/outflow/*
+FPGA/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.hex.bin
+FPGA/DDS_v0_LQFP144/work_pnr/
+FPGA/DDS_v0_LQFP144/.lock
+~*
+.$*
+

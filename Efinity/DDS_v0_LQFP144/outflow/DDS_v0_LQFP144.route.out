@@ -1,0 +1,127 @@
+           
+           Efinix FPGA Placement and Routing.
+           Version: 2025.2.288.2.10 
+           Compiled: Dec 18 2025.
+           
+           Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+
+           
+           The Tool Is Based on VPR of University of Toronto,
+           a free open source code under MIT license.
+           
+           
+INFO     : Running Placement and Routing for Family "Trion", Device "T20Q144" ...
+           
+           ***** Beginning stage Routing graph generation ... *****
+INFO     : Read ipin pattern from D:/C/Efinity/2025.2/arch/./routing/ipin_oph.xml
+INFO     : Finished parsing ipin pattern file 'D:/C/Efinity/2025.2/arch/./routing/ipin_oph.xdb'.
+INFO     : Finished parsing switch_block file 'D:/C/Efinity/2025.2/arch/.\routing\sb_connectivity_subset.xdb'.
+INFO     : BuildGraph process took 3.2513821 seconds [FlowMsg::StageDuration]
+INFO     :     BuildGraph process took 3.125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : BuildGraph process virtual memory usage: begin = 101.036 MB, end = 354.02 MB, delta = 252.984 MB [FlowMsg::VMUsage]
+INFO     :     BuildGraph process peak virtual memory usage = 354.02 MB [FlowMsg::VMUsage::Peak]
+INFO     : BuildGraph process resident set memory usage: begin = 113.724 MB, end = 370.328 MB, delta = 256.604 MB [FlowMsg::RSSUsage]
+INFO     :     BuildGraph process peak resident set memory usage = 370.332 MB [FlowMsg::RSSUsage::Peak]
+INFO     : check rr_graph process took 0.1035574 seconds [FlowMsg::StageDuration]
+INFO     :     check rr_graph process took 0.09375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : check rr_graph process virtual memory usage: begin = 354.02 MB, end = 354.02 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     check rr_graph process peak virtual memory usage = 354.02 MB [FlowMsg::VMUsage::Peak]
+INFO     : check rr_graph process resident set memory usage: begin = 370.348 MB, end = 370.404 MB, delta = 0.056 MB [FlowMsg::RSSUsage]
+INFO     :     check rr_graph process peak resident set memory usage = 370.408 MB [FlowMsg::RSSUsage::Peak]
+INFO     : Generated 1177774 RR nodes and 4461829 RR edges [DBMsg::DatabaseRoutingGraphStats]
+INFO     : This design has 0 global control net(s). See D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow\DDS_v0_LQFP144.route.rpt for details.
+INFO     : Routing graph took 3.4403601 seconds [FlowMsg::StageDuration]
+INFO     :     Routing graph took 3.3125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Routing graph virtual memory usage: begin = 101.036 MB, end = 354.02 MB, delta = 252.984 MB [FlowMsg::VMUsage]
+INFO     :     Routing graph peak virtual memory usage = 354.02 MB [FlowMsg::VMUsage::Peak]
+INFO     : Routing graph resident set memory usage: begin = 113.592 MB, end = 370.488 MB, delta = 256.896 MB [FlowMsg::RSSUsage]
+INFO     :     Routing graph peak resident set memory usage = 370.492 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage Routing graph generation *****
+           
+           ***** Beginning stage routing ... *****
+WARNING  : No ports matched 'PLL_TR0_CLKOUT0'
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:20] No valid pin(s) found for clock
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:20] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:24] Missing value for option -period, please type 'create_clock -help' for usage info
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+INFO     : SDC file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc' parsed successfully.
+INFO     :  ---------      -------     --------------      -------------
+INFO     :  Iteration      Overuse     Crit Path (ns)      Calc Time (s)
+INFO     :  ---------      -------     --------------      -------------
+INFO     :          1        10184              4.509               4.52
+INFO     :          2         1057              4.775               1.83
+INFO     :          3          457              4.775               0.85
+INFO     :          4           74               4.64              0.505
+INFO     :          5           23              4.597               0.14
+INFO     :          6           10              4.745              0.101
+INFO     :          7            3               4.64             0.0958
+INFO     :          8            1               4.64             0.0961
+INFO     :          9            0               4.64             0.0954
+           
+INFO     : Successfully routed netlist after 9 routing iterations and 29358698 heapops
+INFO     : Completed net delay value cross check successfully.
+           ***** Beginning stage routing check ... *****
+           ***** Ending stage routing check *****
+           
+INFO     : Serial number (magic cookie) for the routing is: 811911522
+INFO     : Netlist fully routed.
+INFO     : Successfully created FPGA route file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.route'
+INFO     : Routing took 8.9675471 seconds [FlowMsg::StageDuration]
+INFO     :     Routing took 9 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Routing virtual memory usage: begin = 354.02 MB, end = 383.776 MB, delta = 29.756 MB [FlowMsg::VMUsage]
+INFO     :     Routing peak virtual memory usage = 383.776 MB [FlowMsg::VMUsage::Peak]
+INFO     : Routing resident set memory usage: begin = 370.488 MB, end = 399.424 MB, delta = 28.936 MB [FlowMsg::RSSUsage]
+INFO     :     Routing peak resident set memory usage = 399.428 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage routing *****
+           
+           ***** Beginning stage final timing analysis ... *****
+WARNING  : No ports matched 'PLL_TR0_CLKOUT0'
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:20] No valid pin(s) found for clock
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:20] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:24] Missing value for option -period, please type 'create_clock -help' for usage info
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+INFO     : SDC file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc' parsed successfully.
+Maximum possible analyzed clocks frequency
+  Clock Name    Period (ns)  Frequency (MHz)     Edge
+PLL_BR0_CLKOUT0     4.760       210.084         (R-R)
+PLL_BR0_CLKOUT1    12.282        81.420         (R-R)
+
+Geomean max period: 7.646
+
+Setup (Max) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+PLL_BR0_CLKOUT0  PLL_BR0_CLKOUT0        5.000           0.240            (R-R)
+PLL_BR0_CLKOUT1  PLL_BR0_CLKOUT0        5.000           0.446            (R-R)
+PLL_BR0_CLKOUT1  PLL_BR0_CLKOUT1       20.000           7.718            (R-R)
+
+Hold (Min) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+PLL_BR0_CLKOUT0  PLL_BR0_CLKOUT0       0.000            0.184            (R-R)
+PLL_BR0_CLKOUT1  PLL_BR0_CLKOUT0       0.000            0.307            (R-R)
+PLL_BR0_CLKOUT1  PLL_BR0_CLKOUT1       0.000            0.307            (R-R)
+
+INFO     : Write Timing Report to "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow\DDS_v0_LQFP144.timing.rpt" ...
+INFO     : final timing analysis took 0.5211384 seconds [FlowMsg::StageDuration]
+INFO     :     final timing analysis took 0.4375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : final timing analysis virtual memory usage: begin = 383.776 MB, end = 383.776 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     final timing analysis peak virtual memory usage = 383.776 MB [FlowMsg::VMUsage::Peak]
+INFO     : final timing analysis resident set memory usage: begin = 399.448 MB, end = 399.964 MB, delta = 0.516 MB [FlowMsg::RSSUsage]
+INFO     :     final timing analysis peak resident set memory usage = 399.968 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage final timing analysis *****
+           
+           ***** Beginning stage bitstream generation ... *****
+INFO     : Reading core interface constraints file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Finished writing bitstream file D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr\DDS_v0_LQFP144.lbf.
+INFO     : Bitstream generation took 0.6109235 seconds [FlowMsg::StageDuration]
+INFO     :     Bitstream generation took 0.53125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Bitstream generation virtual memory usage: begin = 383.776 MB, end = 383.776 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Bitstream generation peak virtual memory usage = 383.776 MB [FlowMsg::VMUsage::Peak]
+INFO     : Bitstream generation resident set memory usage: begin = 400.012 MB, end = 400.652 MB, delta = 0.64 MB [FlowMsg::RSSUsage]
+INFO     :     Bitstream generation peak resident set memory usage = 400.656 MB [FlowMsg::RSSUsage::Peak]
+INFO     : The entire flow of EFX_PNR took 86.9487684 seconds [FlowMsg::StageDuration]
+INFO     :     The entire flow of EFX_PNR took 107.328125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : The entire flow of EFX_PNR virtual memory usage: begin = 20.04 MB, end = 383.776 MB, delta = 363.736 MB [FlowMsg::VMUsage]
+INFO     :     The entire flow of EFX_PNR peak virtual memory usage = 383.776 MB [FlowMsg::VMUsage::Peak]
+INFO     : The entire flow of EFX_PNR resident set memory usage: begin = 20.916 MB, end = 400.732 MB, delta = 379.816 MB [FlowMsg::RSSUsage]
+INFO     :     The entire flow of EFX_PNR peak resident set memory usage = 400.736 MB [FlowMsg::RSSUsage::Peak]

@@ -1,0 +1,696 @@
+Efinity Synthesis report for project DDS_v0_LQFP144
+Version: 2025.2.288.2.10
+Generated at: Jun 07, 2026 18:59:47
+Copyright (C) 2013 - 2025  All rights reserved.
+
+Top-level Entity Name : DDS_v0_Top
+
+family : Trion
+device : T20Q144
+project : DDS_v0_LQFP144
+root : DDS_v0_Top
+I,include : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144
+I,include : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/ip/SinglePortRam13_14
+I,include : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/ip/SinglePortRam14_14
+I,include : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/ip/UART115200
+I,include : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/ip/pllModule
+I,include : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/ip/FIFO_8x64
+I,include : ip/FIFO_8x64
+binary-db : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.vdb
+insert-ios : 0
+max-carry-cascade : 240
+max_mult : -1
+max_ram : -1
+mode : speed
+mult-decomp-retime : 0
+output-dir : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow
+project : DDS_v0_LQFP144
+project-xml : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.xml
+root : DDS_v0_Top
+work-dir : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_syn
+write-efx-verilog : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.map.v
+write-premap-module : D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.elab.vdb
+
+File List:
+
+D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam14_14\SinglePortRam14_14.v
+D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/UART115200\UART115200.v
+D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/SinglePortRam13_14\SinglePortRam13_14.v
+D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/pllModule\pllModule.v
+D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144\ip/FIFO_8x64\FIFO_8x64.sv
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sine_lookup.v.v
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\SPI_Slave.v
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\cmdInterpreterController.v
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS.v
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\sinc_filter_11tap.v
+D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v
+
+### ### Report Section Start ### ###
+
+
+### ### EFX_FF CE enables (begin) ### ### ###
+Total number of enable signals: 75
+Total number of FFs with enable signals: 1087
+CE signal <cmdInterPreterController/n8091>, number of controlling flip flops: 17
+CE signal <globalReset>, number of controlling flip flops: 6
+CE signal <byte_event>, number of controlling flip flops: 13
+CE signal <ceg_net29>, number of controlling flip flops: 48
+CE signal <ceg_net74>, number of controlling flip flops: 3
+CE signal <cmdInterPreterController/n8082>, number of controlling flip flops: 284
+CE signal <cmdInterPreterController/n8769>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8086>, number of controlling flip flops: 1
+CE signal <cmdInterPreterController/n8770>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8094>, number of controlling flip flops: 16
+CE signal <cmdInterPreterController/n8092>, number of controlling flip flops: 2
+CE signal <cmdInterPreterController/n8096>, number of controlling flip flops: 28
+CE signal <ceg_net34>, number of controlling flip flops: 2
+CE signal <cmdInterPreterController/n7993>, number of controlling flip flops: 2
+CE signal <cmdInterPreterController/n8777>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8779>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9487>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n7990>, number of controlling flip flops: 8
+CE signal <ceg_net77>, number of controlling flip flops: 3
+CE signal <cmdInterPreterController/n8781>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8782>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8783>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8319>, number of controlling flip flops: 1
+CE signal <cmdInterPreterController/n8784>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8773>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8780>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8771>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8329>, number of controlling flip flops: 1
+CE signal <cmdInterPreterController/n8331>, number of controlling flip flops: 1
+CE signal <cmdInterPreterController/n8333>, number of controlling flip flops: 1
+CE signal <cmdInterPreterController/n8778>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8776>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8772>, number of controlling flip flops: 8
+CE signal <ceg_net42>, number of controlling flip flops: 14
+CE signal <cmdInterPreterController/n9489>, number of controlling flip flops: 7
+CE signal <cmdInterPreterController/n8792>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8800>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8808>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8816>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8824>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8832>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8840>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8855>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8863>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8871>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8879>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8887>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8895>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8903>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8918>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8926>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8934>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8942>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8950>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8958>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8966>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8981>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8989>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n8997>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9005>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9013>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9021>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9029>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9044>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9052>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9060>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9473>, number of controlling flip flops: 8
+CE signal <cmdInterPreterController/n9131>, number of controlling flip flops: 6
+CE signal <cmdInterPreterController/n9144>, number of controlling flip flops: 6
+CE signal <cmdInterPreterController/n9105>, number of controlling flip flops: 6
+CE signal <cmdInterPreterController/n9118>, number of controlling flip flops: 6
+CE signal <phaseSyncEvent>, number of controlling flip flops: 216
+CE signal <ddsA/waveGen/lutInstance/n5>, number of controlling flip flops: 2
+CE signal <ddsB/waveGen/lutInstance/n5>, number of controlling flip flops: 2
+CE signal <~spiSlave/equal_7/n5>, number of controlling flip flops: 9
+### ### EFX_FF CE enables (end) ### ### ###
+
+### ### EFX_FF SR set/reset (begin) ### ### ###
+Total number of set/reset signals: 7
+Total number of FFs with set/reset signals: 1026
+SR signal <globalReset>, number of controlling flip flops: 882
+SR signal <cmdInterPreterController/n8100>, number of controlling flip flops: 1
+SR signal <cmdInterPreterController/n8101>, number of controlling flip flops: 1
+SR signal <ddsA/n1051>, number of controlling flip flops: 128
+SR signal <ddsA/waveGen/lutInstance/n331>, number of controlling flip flops: 2
+SR signal <ddsB/waveGen/lutInstance/n331>, number of controlling flip flops: 2
+SR signal <spiSlave/n6>, number of controlling flip flops: 10
+### ### EFX_FF SR set/reset (end) ### ### ###
+
+### ### Sequential Elements Trimming Report (begin) ### ### ### 
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i14
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i13
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i13
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i12
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i12
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i8
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i8
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i9
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i9
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i10
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i10
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsA/waveGen/squareGenerator/dff_8/i11
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i11
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsA/waveGen/squareGenerator/dff_17/i1
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsA/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i1
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i1
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i2
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i2
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i3
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i3
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i4
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i4
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i5
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i5
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i6
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i6
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i7
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i7
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i8
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i8
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i9
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i9
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i9
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i9
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i10
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i10
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i10
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i10
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i11
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i11
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i11
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i11
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i12
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i12
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i12
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i12
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i13
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i13
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i13
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i13
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_16/i14
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_16/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_17/i14
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" representative instance : ddsA/waveGen/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i13
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i13
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i12
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i12
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i8
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i8
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i9
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i9
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i10
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i10
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i11
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i11
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" removed instance : ddsB/waveGen/squareGenerator/dff_8/i1
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" removed instance : ddsB/waveGen/squareGenerator/dff_17/i1
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (60)" representative instance : ddsB/waveGen/squareGenerator/dff_17/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i1
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i1
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/i14
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/i15
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/i15
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i2
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i2
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i3
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i3
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i4
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i4
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i5
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i5
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i6
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i6
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i7
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i7
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i8
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i8
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i9
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i9
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i9
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i9
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i10
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i10
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i10
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i10
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i11
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i11
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i11
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i11
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i12
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i12
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i12
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i12
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i13
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i13
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i13
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i13
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_15/i14
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_15/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" removed instance : ddsB/waveGen/lutInstance/dff_16/i14
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\lut.v (48)" representative instance : ddsA/waveGen/lutInstance/dff_16/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsA/waveGen/dff_14/i14
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsA/waveGen/squareGenerator/dff_8/i1
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\waveformGenerator.v (77)" removed instance : ddsB/waveGen/dff_14/i14
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\square_slew.v (41)" representative instance : ddsB/waveGen/squareGenerator/dff_8/i14
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : dff_105/i7
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : dff_105/i6
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : dff_105/i5
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : dff_105/i4
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : dff_105/i3
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : dff_105/i2
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : dff_105/i1
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : i104
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF|OPT : Flip-flop optimization by equivalence checking
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" removed instance : i105
+@ "D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v (455)" representative instance : dff_105/i8
+FF Output: spiSlave/first_edge(=0)
+FF instance: dff_83/i1(unreachable)
+FF instance: dff_17/i1(unreachable)
+FF instance: dff_17/i2(unreachable)
+FF instance: dff_17/i3(unreachable)
+FF instance: dff_17/i4(unreachable)
+FF instance: dff_17/i5(unreachable)
+FF instance: dff_17/i6(unreachable)
+FF instance: dff_17/i7(unreachable)
+FF instance: dff_17/i8(unreachable)
+FF instance: dff_83/i2(unreachable)
+FF instance: waveFormDataCounter[14]~FF(unreachable)
+FF instance: waveFormDataCounter[15]~FF(unreachable)
+### ### Sequential Elements Trimming Report (end) ### ### ### 
+
+### ### Module Resource Usage Distribution Estimates (begin) ### ###
+
+**Note: some resources maybe grouped under different hierarchy due to optimization and LUT mapping
+
+Module                                                              FFs      ADDs      LUTs      RAMs DSP/MULTs
+------------------------------------------------------------        ---      ----      ----      ---- ---------
+DDS_v0_Top:DDS_v0_Top                                         2163(569)    376(0)    789(5)    112(0)      0(0)
+ +ddsA:DDS_Channel                                             397(172)  174(128)    239(1)     56(0)      0(0)
+  +waveGen:WaveformGenerator                                    225(83)     46(0)   238(82)     56(0)      0(0)
+   +lutInstance:Lut                                              96(92)    15(15)    88(56)     56(0)      0(0)
+    +LUT1:SinglePortRam14_14                                       4(0)      0(0)     32(0)     56(0)      0(0)
+     +u_efx_bram:efx_bram_379c45d45b8e4a4fa464df12ffcbcb8...       4(0)      0(0)     32(0)     56(0)      0(0)
+      +genblk1.spram_inst:efx_single_port_ram_379c45d45b8...       4(0)      0(0)     32(0)     56(0)      0(0)
+       +brams:bram_wrapper_mwm_379c45d45b8e4a4fa464df12ff...       4(4)      0(0)    32(28)     56(0)      0(0)
+        +scan_row.row[0].column[0].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[1].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[2].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[3].bram:bram_primitive_37...       0(0)      0(0)      1(1)      1(1)      0(0)
+        +scan_row.row[0].column[4].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[5].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[6].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[7].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[8].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[9].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[10].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[11].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[12].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[13].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[0].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[1].bram:bram_primitive_37...       0(0)      0(0)      1(1)      1(1)      0(0)
+        +scan_row.row[1].column[2].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[3].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[4].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[5].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[6].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[7].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[8].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[9].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[10].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[11].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[12].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[13].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[0].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[1].bram:bram_primitive_37...       0(0)      0(0)      1(1)      1(1)      0(0)
+        +scan_row.row[2].column[2].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[3].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[4].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[5].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[6].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[7].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[8].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[9].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[10].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[11].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[12].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[13].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[0].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[1].bram:bram_primitive_37...       0(0)      0(0)      1(1)      1(1)      0(0)
+        +scan_row.row[3].column[2].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[3].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[4].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[5].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[6].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[7].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[8].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[9].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[10].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[11].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[12].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[13].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+   +squareGenerator:slew_rate_square_gen                         46(46)    31(31)    68(68)      0(0)      0(0)
+ +ddsB:DDS_Channel                                             339(172)  174(128)    238(0)     56(0)      0(0)
+  +waveGen:WaveformGenerator                                    167(55)     46(0)   238(82)     56(0)      0(0)
+   +lutInstance:Lut                                              66(62)    15(15)    88(56)     56(0)      0(0)
+    +LUT1:SinglePortRam14_14                                       4(0)      0(0)     32(0)     56(0)      0(0)
+     +u_efx_bram:efx_bram_379c45d45b8e4a4fa464df12ffcbcb8...       4(0)      0(0)     32(0)     56(0)      0(0)
+      +genblk1.spram_inst:efx_single_port_ram_379c45d45b8...       4(0)      0(0)     32(0)     56(0)      0(0)
+       +brams:bram_wrapper_mwm_379c45d45b8e4a4fa464df12ff...       4(4)      0(0)    32(28)     56(0)      0(0)
+        +scan_row.row[0].column[0].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[1].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[2].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[3].bram:bram_primitive_37...       0(0)      0(0)      1(1)      1(1)      0(0)
+        +scan_row.row[0].column[4].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[5].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[6].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[7].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[8].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[9].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[10].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[11].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[12].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[0].column[13].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[0].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[1].bram:bram_primitive_37...       0(0)      0(0)      1(1)      1(1)      0(0)
+        +scan_row.row[1].column[2].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[3].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[4].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[5].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[6].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[7].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[8].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[9].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[10].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[11].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[12].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[1].column[13].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[0].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[1].bram:bram_primitive_37...       0(0)      0(0)      1(1)      1(1)      0(0)
+        +scan_row.row[2].column[2].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[3].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[4].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[5].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[6].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[7].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[8].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[9].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[10].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[11].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[12].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[2].column[13].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[0].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[1].bram:bram_primitive_37...       0(0)      0(0)      1(1)      1(1)      0(0)
+        +scan_row.row[3].column[2].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[3].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[4].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[5].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[6].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[7].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[8].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[9].bram:bram_primitive_37...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[10].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[11].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[12].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+        +scan_row.row[3].column[13].bram:bram_primitive_3...       0(0)      0(0)      0(0)      1(1)      0(0)
+   +squareGenerator:slew_rate_square_gen                         46(46)    31(31)    68(68)      0(0)      0(0)
+ +spiSlave:SPI_Slave                                             19(19)      0(0)      4(4)      0(0)      0(0)
+ +cmdInterPreterController:CmdInterPreterController            839(839)    28(28)  303(303)      0(0)      0(0)
+
+### ### Module Resource Usage Distribution Estimates (end) ### ###
+
+
+### ### Clock Load Distribution Report (begin) ### ###
+
+           Clock      Flip-Flops    Memory PortsMultipliers/DSPs
+           -----      ----------    ----------------------------
+ PLL_BR0_CLKOUT1             853               0               0
+            CLK0               2               0               0
+ PLL_BR0_CLKOUT0            1289             224               0
+            SCLK              19               0               0
+
+### ### Clock Load Distribution Report (end) ### ###
+
+### ### Memory Mapping Report (begin) ### ### ###
+
+### ### Memory Mapping Report (end) ### ### ###
+
+### ### Resource Summary (begin) ### ### ### 
+INPUT  PORTS    : 	26
+OUTPUT PORTS    : 	78
+
+EFX_ADD         : 	376
+EFX_LUT4        : 	789
+   1-2  Inputs  : 	169
+   3    Inputs  : 	317
+   4    Inputs  : 	303
+EFX_FF          : 	2163
+EFX_RAM_5K      : 	112
+EFX_GBUFCE      : 	4
+### ### Resource Summary (end) ### ### ###
+
+Plain synthesis (without verilog dump and post-map checks) time : 7s
+Elapsed synthesis time : 9s

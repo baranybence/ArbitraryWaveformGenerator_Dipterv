@@ -1,0 +1,195 @@
+
+Efinix FPGA Placement and Routing.
+Version: 2025.2.288.2.10 
+Date: Sun Jun  7 19:00:44 2026
+
+Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+ 
+Family: Trion 
+Device: T20Q144
+Top-level Entity Name: DDS_v0_LQFP144
+Elapsed time for packing: 0 hours 0 minutes 0 seconds
+
+---------- Resource Summary (begin) ----------
+Inputs: 7 / 224 (3.12%)
+Outputs: 80 / 501 (15.97%)
+Clocks: 4 / 16 (25.00%)
+Logic Elements: 2870 / 19728 (14.55%)
+	LE: LUTs/Adders: 1167 / 19728 (5.92%)
+	LE: Registers: 2163 / 13920 (15.54%)
+Memory Blocks: 112 / 204 (54.90%)
+Multipliers: 0 / 36 (0.00%)
+---------- Resource Summary (end) ----------
+
+
+---------- Memory Block Information (begin) ----------
+
++-----------------------------------------------------------------------------------------------------------------+------+------------+-------------+--------------+------------+
+|                                                      NAME                                                       | MODE | READ_WIDTH | WRITE_WIDTH |  WRITE_MODE  | OUTPUT_REG |
++-----------------------------------------------------------------------------------------------------------------+------+------------+-------------+--------------+------------+
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[2].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[3].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[4].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[5].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[6].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[7].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[8].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[9].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[0].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[11].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[12].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[13].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[0].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[1].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[2].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[3].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[4].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[5].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[6].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[7].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[8].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[9].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[10].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[11].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[12].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[13].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[0].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[1].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[2].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[3].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[4].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[5].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[6].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[7].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[8].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[9].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[10].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[11].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[12].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[13].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[0].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[1].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[2].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[3].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[4].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[5].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[6].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[7].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[8].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[9].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[10].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[11].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[12].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[13].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[10].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsA/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[1].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[2].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[3].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[4].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[5].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[6].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[7].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[8].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[9].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[0].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[11].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[12].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[13].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[0].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[1].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[2].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[3].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[4].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[5].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[6].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[7].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[8].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[9].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[10].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[11].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[12].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[13].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[0].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[1].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[2].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[3].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[4].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[5].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[6].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[7].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[8].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[9].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[10].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[11].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[12].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[2].column[13].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[0].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[1].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[2].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[3].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[4].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[5].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[6].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[7].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[8].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[9].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[10].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[11].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[12].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[13].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[10].bram/genblk1.ram5k | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
+| ddsB/waveGen/lutInstance/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[0].column[1].bram/genblk1.ram5k  | SDP  |     1      |      1      | READ_UNKNOWN |    true    |
++-----------------------------------------------------------------------------------------------------------------+------+------------+-------------+--------------+------------+
+
+----------- Memory Block Information (end) ----------
+
+
+---------- IO Interface Summary (begin) ----------
+
++------------------------+--------------+
+| Missing Interface Pins | Input/Output |
++------------------------+--------------+
+|           CS           |    Input     |
+|          GP0           |    Input     |
+|         CTRL1          |    Input     |
+|         CTRL2          |    Input     |
+|         inPin          |    Input     |
+|        SYNC_OUT        |    Output    |
+|       Fault_N_B        |    Input     |
+|     RELAY_B_IN[4]      |    Input     |
+|     RELAY_B_IN[5]      |    Input     |
+|       Fault_N_A        |    Input     |
+|     RELAY_B_IN[6]      |    Input     |
+|     RELAY_B_IN[7]      |    Input     |
+|     RELAY_B_IN[3]      |    Input     |
+|     RELAY_B_IN[2]      |    Input     |
+|     RELAY_B_IN[1]      |    Input     |
+|     RELAY_B_IN[0]      |    Input     |
+|     RELAY_A_IN[7]      |    Input     |
+|     RELAY_A_IN[6]      |    Input     |
+|     PLL_BR0_LOCKED     |    Input     |
+|     RELAY_A_IN[5]      |    Input     |
+|     RELAY_A_IN[4]      |    Input     |
+|     RELAY_A_IN[0]      |    Input     |
+|     RELAY_A_IN[1]      |    Input     |
+|     PLL_TR0_LOCKED     |    Input     |
+|    PLL_TR0_CLKOUT0     |    Input     |
+|     RELAY_A_IN[3]      |    Input     |
+|     RELAY_A_IN[2]      |    Input     |
++------------------------+--------------+
+
+----------- IO Interface Summary (end) ----------
+
+
+---------- IO Placement Summary (begin) ----------
+
++----------------------+--------------+
+| Unassigned Core Pins | Input/Output |
++----------------------+--------------+
+|       outPin2        |    Output    |
+|        CLK_AB        |    Output    |
++----------------------+--------------+
+
+----------- IO Placement Summary (end) ----------
+
+Elapsed time for placement: 0 hours 1 minutes 10 seconds

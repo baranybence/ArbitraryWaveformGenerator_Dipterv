@@ -1,0 +1,22 @@
+INFO     : Efinix FPGA Bitstream Generator.
+INFO     : Version: 2025.2.288.2.10 
+INFO     : Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+INFO     : Compiled: Dec 18 2025.
+INFO     : Using source file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr/DDS_v0_LQFP144.lbf"
+INFO     : Generating HEX programming file for device "T20Q144", family "Trion"
+INFO     : Using periphery source file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.lpf"
+INFO     : Generating bit file: "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.bit"
+INFO     : HEX Generation Options Summary:
+INFO     : 	Listing options specified to bitstream generation:
+INFO     : 	spi_low_power_mode                       = on
+INFO     : 	oscillator_clock_divider                 = DIV4
+INFO     : 	io_weak_pullup                           = on
+INFO     : 	enable_remote_update                     = off
+INFO     : 	release_tri_then_reset                   = on
+INFO     : Finished generating "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.hex"
+INFO     : Efinix Bitstream Generator took 2.032462 seconds [FlowMsg::StageDuration]
+INFO     :     Efinix Bitstream Generator took 1.421875 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Efinix Bitstream Generator virtual memory usage: begin = 2.516 MB, end = 9.708 MB, delta = 7.192 MB [FlowMsg::VMUsage]
+INFO     :     Efinix Bitstream Generator peak virtual memory usage = 56.544 MB [FlowMsg::VMUsage::Peak]
+INFO     : Efinix Bitstream Generator resident set memory usage: begin = 7.848 MB, end = 18.296 MB, delta = 10.448 MB [FlowMsg::RSSUsage]
+INFO     :     Efinix Bitstream Generator peak resident set memory usage = 63.456 MB [FlowMsg::RSSUsage::Peak]

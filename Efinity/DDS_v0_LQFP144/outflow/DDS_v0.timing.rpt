@@ -1,0 +1,1566 @@
+
+Efinix Static Timing Analysis Report
+Version: 2025.2.288.2.10
+Date: Sun Mar 15 07:44:23 2026
+
+Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+
+Top-level Entity Name: DDS_v0
+
+SDC Filename: C:/Users/baran/Desktop/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0/DDS_v0.pt.sdc
+
+Timing Model: I4
+	temperature : -40C to 100C
+	voltage : 1.2V +/-50mV
+	speedgrade : 4
+	technology : s40ll
+	status : final
+
+---------- Table of Contents (begin) ----------
+   1. Clock Frequency Summary
+   2. Clock Relationship Summary
+   3. Path Details for Max Critical Paths
+   4. Path Details for Min Critical Paths
+---------- Table of Contents (end) ------------
+
+---------- 1. Clock Frequency Summary (begin) ----------
+
+User target constrained clocks
+  Clock Name    Period (ns)  Frequency (MHz)   Waveform         Targets
+PLL_BR0_CLKOUT0    5.000         200.000     {0.000 2.500} {PLL_BR0_CLKOUT0}
+
+Maximum possible analyzed clocks frequency
+  Clock Name    Period (ns)  Frequency (MHz)     Edge
+PLL_BR0_CLKOUT0    4.318        231.589         (R-R)
+
+Geomean max period: 4.318
+
+---------- Clock Frequency Summary (end) ---------------
+
+---------- 2. Clock Relationship Summary (begin) ----------
+
+Setup (Max) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+PLL_BR0_CLKOUT0  PLL_BR0_CLKOUT0       5.000            0.682            (R-R)
+
+Hold (Min) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+PLL_BR0_CLKOUT0  PLL_BR0_CLKOUT0       0.000            0.214            (R-R)
+
+NOTE: Values are in nanoseconds.
+
+---------- Clock Relationship Summary (end) ---------------
+
+---------- 3. Path Details for Max Critical Paths (begin) ----------
+
+################################################################################
+Path Detail Report (PLL_BR0_CLKOUT0 vs PLL_BR0_CLKOUT0)
+################################################################################
+
+
+++++ Path 1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[23]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.682 (required time - arrival time)
+Delay         : 3.519                               
+
+Logic Level             : 7
+Non-global nets on path : 7
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.198
+--------------------------------------
+End-of-path arrival time       : 8.308
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[1]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[18]_q  net            1.731             2.292              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:33
+sineA/n42_ps_3/i2|I1    adder          0.220             2.512              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.512              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.512              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.560              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.560              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.560              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.189             2.749              2         (22,151)
+sineA/n42_ps_3/i4|O     adder          0.000             2.749              2         (22,151)
+sineA/n58               net            0.818             3.567              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i21|I0      adder          0.223             3.790              2         (25,151)
+sineA/add_8/i21|CO      adder          0.000             3.790              2         (25,151)
+sineA/add_8/n42         net            0.000             3.790              2         (25,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i22|CI      adder          0.050             3.840              2         (25,152)
+sineA/add_8/i22|CO      adder          0.000             3.840              2         (25,152)
+sineA/add_8/n44         net            0.000             3.840              2         (25,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i23|CI      adder          0.050             3.890              2         (25,153)
+sineA/add_8/i23|CO      adder          0.000             3.890              2         (25,153)
+sineA/add_8/n46         net            0.000             3.890              2         (25,153)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i24|CI      adder          0.190             4.080              2         (25,154)
+sineA/add_8/i24|O       adder          0.000             4.080              2         (25,154)
+sineA/sum_mid[23]~FF|D  ff             0.118             4.198              2         (25,154)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[23]~FF|CLK    ff           0.000             4.110             742       (25,154) 
+
+++++ Path 2 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[23]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.686 (required time - arrival time)
+Delay         : 3.515                               
+
+Logic Level             : 7
+Non-global nets on path : 7
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.194
+--------------------------------------
+End-of-path arrival time       : 8.304
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[1]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[18]_q  net            1.731             2.292              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:33
+sineA/n42_ps_3/i2|I1    adder          0.220             2.512              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.512              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.512              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.560              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.560              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.560              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.048             2.608              2         (22,151)
+sineA/n42_ps_3/i4|CO    adder          0.000             2.608              2         (22,151)
+sineA/n42_ps_3/n8       net            0.000             2.608              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i5|CI    adder          0.048             2.656              2         (22,152)
+sineA/n42_ps_3/i5|CO    adder          0.000             2.656              2         (22,152)
+sineA/n42_ps_3/n10      net            0.000             2.656              2         (22,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i6|CI    adder          0.189             2.845              2         (22,153)
+sineA/n42_ps_3/i6|O     adder          0.000             2.845              2         (22,153)
+sineA/n56               net            0.818             3.663              2         (22,153)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i23|I0      adder          0.223             3.886              2         (25,153)
+sineA/add_8/i23|CO      adder          0.000             3.886              2         (25,153)
+sineA/add_8/n46         net            0.000             3.886              2         (25,153)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i24|CI      adder          0.190             4.076              2         (25,154)
+sineA/add_8/i24|O       adder          0.000             4.076              2         (25,154)
+sineA/sum_mid[23]~FF|D  ff             0.118             4.194              2         (25,154)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[23]~FF|CLK    ff           0.000             4.110             742       (25,154) 
+
+++++ Path 3 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[23]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.694 (required time - arrival time)
+Delay         : 3.507                               
+
+Logic Level             : 7
+Non-global nets on path : 7
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.186
+--------------------------------------
+End-of-path arrival time       : 8.296
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[1]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[18]_q  net            1.731             2.292              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:33
+sineA/n42_ps_3/i2|I1    adder          0.220             2.512              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.512              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.512              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.560              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.560              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.560              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.048             2.608              2         (22,151)
+sineA/n42_ps_3/i4|CO    adder          0.000             2.608              2         (22,151)
+sineA/n42_ps_3/n8       net            0.000             2.608              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i5|CI    adder          0.189             2.797              2         (22,152)
+sineA/n42_ps_3/i5|O     adder          0.000             2.797              2         (22,152)
+sineA/n57               net            0.808             3.605              2         (22,152)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i22|I0      adder          0.223             3.828              2         (25,152)
+sineA/add_8/i22|CO      adder          0.000             3.828              2         (25,152)
+sineA/add_8/n44         net            0.000             3.828              2         (25,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i23|CI      adder          0.050             3.878              2         (25,153)
+sineA/add_8/i23|CO      adder          0.000             3.878              2         (25,153)
+sineA/add_8/n46         net            0.000             3.878              2         (25,153)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i24|CI      adder          0.190             4.068              2         (25,154)
+sineA/add_8/i24|O       adder          0.000             4.068              2         (25,154)
+sineA/sum_mid[23]~FF|D  ff             0.118             4.186              2         (25,154)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[23]~FF|CLK    ff           0.000             4.110             742       (25,154) 
+
+++++ Path 4 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[22]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.732 (required time - arrival time)
+Delay         : 3.469                               
+
+Logic Level             : 6
+Non-global nets on path : 6
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.148
+--------------------------------------
+End-of-path arrival time       : 8.258
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[1]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[18]_q  net            1.731             2.292              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:33
+sineA/n42_ps_3/i2|I1    adder          0.220             2.512              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.512              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.512              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.560              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.560              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.560              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.189             2.749              2         (22,151)
+sineA/n42_ps_3/i4|O     adder          0.000             2.749              2         (22,151)
+sineA/n58               net            0.818             3.567              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i21|I0      adder          0.223             3.790              2         (25,151)
+sineA/add_8/i21|CO      adder          0.000             3.790              2         (25,151)
+sineA/add_8/n42         net            0.000             3.790              2         (25,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i22|CI      adder          0.050             3.840              2         (25,152)
+sineA/add_8/i22|CO      adder          0.000             3.840              2         (25,152)
+sineA/add_8/n44         net            0.000             3.840              2         (25,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i23|CI      adder          0.190             4.030              2         (25,153)
+sineA/add_8/i23|O       adder          0.000             4.030              2         (25,153)
+sineA/sum_mid[22]~FF|D  ff             0.118             4.148              2         (25,153)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[22]~FF|CLK    ff           0.000             4.110             742       (25,153) 
+
+++++ Path 5 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[22]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.744 (required time - arrival time)
+Delay         : 3.457                               
+
+Logic Level             : 6
+Non-global nets on path : 6
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.136
+--------------------------------------
+End-of-path arrival time       : 8.246
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[1]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[18]_q  net            1.731             2.292              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:33
+sineA/n42_ps_3/i2|I1    adder          0.220             2.512              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.512              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.512              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.560              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.560              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.560              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.048             2.608              2         (22,151)
+sineA/n42_ps_3/i4|CO    adder          0.000             2.608              2         (22,151)
+sineA/n42_ps_3/n8       net            0.000             2.608              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i5|CI    adder          0.189             2.797              2         (22,152)
+sineA/n42_ps_3/i5|O     adder          0.000             2.797              2         (22,152)
+sineA/n57               net            0.808             3.605              2         (22,152)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i22|I0      adder          0.223             3.828              2         (25,152)
+sineA/add_8/i22|CO      adder          0.000             3.828              2         (25,152)
+sineA/add_8/n44         net            0.000             3.828              2         (25,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i23|CI      adder          0.190             4.018              2         (25,153)
+sineA/add_8/i23|O       adder          0.000             4.018              2         (25,153)
+sineA/sum_mid[22]~FF|D  ff             0.118             4.136              2         (25,153)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[22]~FF|CLK    ff           0.000             4.110             742       (25,153) 
+
+++++ Path 6 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[23]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.774 (required time - arrival time)
+Delay         : 3.427                               
+
+Logic Level             : 8
+Non-global nets on path : 8
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.106
+--------------------------------------
+End-of-path arrival time       : 8.216
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[0]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[17]_q  net            1.591             2.152              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:34
+sineA/n42_ps_3/i1|I1    adder          0.220             2.372              2         (22,148)
+sineA/n42_ps_3/i1|CO    adder          0.000             2.372              2         (22,148)
+sineA/n42_ps_3/n2       net            0.000             2.372              2         (22,148)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i2|CI    adder          0.048             2.420              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.420              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.420              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.468              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.468              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.468              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.189             2.657              2         (22,151)
+sineA/n42_ps_3/i4|O     adder          0.000             2.657              2         (22,151)
+sineA/n58               net            0.818             3.475              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i21|I0      adder          0.223             3.698              2         (25,151)
+sineA/add_8/i21|CO      adder          0.000             3.698              2         (25,151)
+sineA/add_8/n42         net            0.000             3.698              2         (25,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i22|CI      adder          0.050             3.748              2         (25,152)
+sineA/add_8/i22|CO      adder          0.000             3.748              2         (25,152)
+sineA/add_8/n44         net            0.000             3.748              2         (25,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i23|CI      adder          0.050             3.798              2         (25,153)
+sineA/add_8/i23|CO      adder          0.000             3.798              2         (25,153)
+sineA/add_8/n46         net            0.000             3.798              2         (25,153)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i24|CI      adder          0.190             3.988              2         (25,154)
+sineA/add_8/i24|O       adder          0.000             3.988              2         (25,154)
+sineA/sum_mid[23]~FF|D  ff             0.118             4.106              2         (25,154)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[23]~FF|CLK    ff           0.000             4.110             742       (25,154) 
+
+++++ Path 7 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[23]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.778 (required time - arrival time)
+Delay         : 3.423                               
+
+Logic Level             : 8
+Non-global nets on path : 8
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.102
+--------------------------------------
+End-of-path arrival time       : 8.212
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[0]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[17]_q  net            1.591             2.152              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:34
+sineA/n42_ps_3/i1|I1    adder          0.220             2.372              2         (22,148)
+sineA/n42_ps_3/i1|CO    adder          0.000             2.372              2         (22,148)
+sineA/n42_ps_3/n2       net            0.000             2.372              2         (22,148)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i2|CI    adder          0.048             2.420              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.420              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.420              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.468              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.468              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.468              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.048             2.516              2         (22,151)
+sineA/n42_ps_3/i4|CO    adder          0.000             2.516              2         (22,151)
+sineA/n42_ps_3/n8       net            0.000             2.516              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i5|CI    adder          0.048             2.564              2         (22,152)
+sineA/n42_ps_3/i5|CO    adder          0.000             2.564              2         (22,152)
+sineA/n42_ps_3/n10      net            0.000             2.564              2         (22,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i6|CI    adder          0.189             2.753              2         (22,153)
+sineA/n42_ps_3/i6|O     adder          0.000             2.753              2         (22,153)
+sineA/n56               net            0.818             3.571              2         (22,153)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i23|I0      adder          0.223             3.794              2         (25,153)
+sineA/add_8/i23|CO      adder          0.000             3.794              2         (25,153)
+sineA/add_8/n46         net            0.000             3.794              2         (25,153)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i24|CI      adder          0.190             3.984              2         (25,154)
+sineA/add_8/i24|O       adder          0.000             3.984              2         (25,154)
+sineA/sum_mid[23]~FF|D  ff             0.118             4.102              2         (25,154)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[23]~FF|CLK    ff           0.000             4.110             742       (25,154) 
+
+++++ Path 8 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[21]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.782 (required time - arrival time)
+Delay         : 3.419                               
+
+Logic Level             : 5
+Non-global nets on path : 5
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.098
+--------------------------------------
+End-of-path arrival time       : 8.208
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[1]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[18]_q  net            1.731             2.292              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:33
+sineA/n42_ps_3/i2|I1    adder          0.220             2.512              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.512              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.512              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.560              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.560              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.560              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.189             2.749              2         (22,151)
+sineA/n42_ps_3/i4|O     adder          0.000             2.749              2         (22,151)
+sineA/n58               net            0.818             3.567              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i21|I0      adder          0.223             3.790              2         (25,151)
+sineA/add_8/i21|CO      adder          0.000             3.790              2         (25,151)
+sineA/add_8/n42         net            0.000             3.790              2         (25,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i22|CI      adder          0.190             3.980              2         (25,152)
+sineA/add_8/i22|O       adder          0.000             3.980              2         (25,152)
+sineA/sum_mid[21]~FF|D  ff             0.118             4.098              2         (25,152)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[21]~FF|CLK    ff           0.000             4.110             742       (25,152) 
+
+++++ Path 9 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[23]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.786 (required time - arrival time)
+Delay         : 3.415                               
+
+Logic Level             : 8
+Non-global nets on path : 8
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.094
+--------------------------------------
+End-of-path arrival time       : 8.204
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[0]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[17]_q  net            1.591             2.152              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:34
+sineA/n42_ps_3/i1|I1    adder          0.220             2.372              2         (22,148)
+sineA/n42_ps_3/i1|CO    adder          0.000             2.372              2         (22,148)
+sineA/n42_ps_3/n2       net            0.000             2.372              2         (22,148)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i2|CI    adder          0.048             2.420              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.420              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.420              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.468              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.468              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.468              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.048             2.516              2         (22,151)
+sineA/n42_ps_3/i4|CO    adder          0.000             2.516              2         (22,151)
+sineA/n42_ps_3/n8       net            0.000             2.516              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i5|CI    adder          0.189             2.705              2         (22,152)
+sineA/n42_ps_3/i5|O     adder          0.000             2.705              2         (22,152)
+sineA/n57               net            0.808             3.513              2         (22,152)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i22|I0      adder          0.223             3.736              2         (25,152)
+sineA/add_8/i22|CO      adder          0.000             3.736              2         (25,152)
+sineA/add_8/n44         net            0.000             3.736              2         (25,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i23|CI      adder          0.050             3.786              2         (25,153)
+sineA/add_8/i23|CO      adder          0.000             3.786              2         (25,153)
+sineA/add_8/n46         net            0.000             3.786              2         (25,153)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i24|CI      adder          0.190             3.976              2         (25,154)
+sineA/add_8/i24|O       adder          0.000             3.976              2         (25,154)
+sineA/sum_mid[23]~FF|D  ff             0.118             4.094              2         (25,154)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[23]~FF|CLK    ff           0.000             4.110             742       (25,154) 
+
+++++ Path 10 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/n42_pp_1x0|CLK                
+Path End      : sineA/sum_mid[22]~FF|D              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.824 (required time - arrival time)
+Delay         : 3.377                               
+
+Logic Level             : 7
+Non-global nets on path : 7
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 4.110
++ Clock To Q + Data Path Delay : 4.056
+--------------------------------------
+End-of-path arrival time       : 8.166
+
+Constraint                     : 5.000
++ Capture Clock Path Delay     : 4.110
+- Clock Uncertainty            : 0.120
+--------------------------------------
+End-of-path required time      : 8.990
+
+Launch Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           3.590             4.110               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             4.110             742       (159,118)
+sineA/n42_pp_1x0|CLK  mult_18x18     0.000             4.110             742       (27,182) 
+
+Data Path
+         name           model name   delay (ns)  cumulative delay (ns) pins on net    location
+================================================================================================
+sineA/n42_pp_1x0|O[0]   mult_18x18     0.561             0.561              2         (27,182)
+sineA/n42_pp_1x0[17]_q  net            1.591             2.152              2         (27,182)
+   Routing elements:
+      Manhattan distance of X:5, Y:34
+sineA/n42_ps_3/i1|I1    adder          0.220             2.372              2         (22,148)
+sineA/n42_ps_3/i1|CO    adder          0.000             2.372              2         (22,148)
+sineA/n42_ps_3/n2       net            0.000             2.372              2         (22,148)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i2|CI    adder          0.048             2.420              2         (22,149)
+sineA/n42_ps_3/i2|CO    adder          0.000             2.420              2         (22,149)
+sineA/n42_ps_3/n4       net            0.000             2.420              2         (22,149)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i3|CI    adder          0.048             2.468              2         (22,150)
+sineA/n42_ps_3/i3|CO    adder          0.000             2.468              2         (22,150)
+sineA/n42_ps_3/n6       net            0.000             2.468              2         (22,150)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/n42_ps_3/i4|CI    adder          0.189             2.657              2         (22,151)
+sineA/n42_ps_3/i4|O     adder          0.000             2.657              2         (22,151)
+sineA/n58               net            0.818             3.475              2         (22,151)
+   Routing elements:
+      Manhattan distance of X:3, Y:0
+sineA/add_8/i21|I0      adder          0.223             3.698              2         (25,151)
+sineA/add_8/i21|CO      adder          0.000             3.698              2         (25,151)
+sineA/add_8/n42         net            0.000             3.698              2         (25,151)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i22|CI      adder          0.050             3.748              2         (25,152)
+sineA/add_8/i22|CO      adder          0.000             3.748              2         (25,152)
+sineA/add_8/n44         net            0.000             3.748              2         (25,152)
+   Routing elements:
+      Manhattan distance of X:0, Y:1
+sineA/add_8/i23|CI      adder          0.190             3.938              2         (25,153)
+sineA/add_8/i23|O       adder          0.000             3.938              2         (25,153)
+sineA/sum_mid[22]~FF|D  ff             0.118             4.056              2         (25,153)
+
+Capture Clock Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+PLL_BR0_CLKOUT0             inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0             inpad        0.200             0.200               2       (160,118)
+PLL_BR0_CLKOUT0             net          0.320             0.520               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                 gbuf         3.590             4.110               2       (159,118)
+CLKBUF__0|O                 gbuf         0.000             4.110             742       (159,118)
+PLL_BR0_CLKOUT0~O           net          0.000             4.110             742       (159,118)
+sineA/sum_mid[22]~FF|CLK    ff           0.000             4.110             742       (25,153) 
+
+---------- Path Details for Max Critical Paths (end) ---------------
+
+---------- 4. Path Details for Min Critical Paths (begin) ----------
+
+################################################################################
+Path Detail Report (PLL_BR0_CLKOUT0 vs PLL_BR0_CLKOUT0)
+################################################################################
+
+
+++++ Path 1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/memReadAddress[7]~FF|CLK                                                                      
+Path End      : sineA/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[9].bram/genblk1.ram5k|RADDR[3]
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)                                                                              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)                                                                              
+Slack         : 0.214 (arrival time - required time)                                                                
+Delay         : 0.268                                                                                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.274
+--------------------------------------
+End-of-path arrival time       : 2.329
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+             name               model name   delay (ns)  cumulative delay (ns) pins on net    location
+========================================================================================================
+PLL_BR0_CLKOUT0                   inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0                   inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0                   net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                       gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                       gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O                 net          0.000             2.055             742       (159,118)
+sineA/memReadAddress[7]~FF|CLK    ff           0.000             2.055             742       (39,145) 
+
+Data Path
+                                                name                                                  model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================================================================================================
+sineA/memReadAddress[7]~FF|Q                                                                         ff               0.141            0.141              57        (39,145)
+sineA/memReadAddress[7]                                                                              net              0.268            0.409              57        (39,145)
+   Routing elements:
+      Manhattan distance of X:2, Y:3
+sineA/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[9].bram/genblk1.ram5k|RADDR[3] ram_4096x20     -0.135            0.274              57        (37,142)
+
+Capture Clock Path
+                                              name                                                model name   delay (ns)  cumulative delay (ns) pins on net    location
+==========================================================================================================================================================================
+PLL_BR0_CLKOUT0                                                                                  inpad           0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0                                                                                  inpad           0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0                                                                                  net             0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                                                                                      gbuf            1.795             2.055               2       (159,118)
+CLKBUF__0|O                                                                                      gbuf            0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O                                                                                net             0.000             2.055             742       (159,118)
+sineA/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[1].column[9].bram/genblk1.ram5k|RCLK ram_4096x20     0.000             2.055             742       (37,142) 
+
+++++ Path 2 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/memReadAddress[7]~FF|CLK                                                                      
+Path End      : sineA/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[2].bram/genblk1.ram5k|RADDR[3]
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)                                                                              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)                                                                              
+Slack         : 0.214 (arrival time - required time)                                                                
+Delay         : 0.268                                                                                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.274
+--------------------------------------
+End-of-path arrival time       : 2.329
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+             name               model name   delay (ns)  cumulative delay (ns) pins on net    location
+========================================================================================================
+PLL_BR0_CLKOUT0                   inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0                   inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0                   net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                       gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                       gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O                 net          0.000             2.055             742       (159,118)
+sineA/memReadAddress[7]~FF|CLK    ff           0.000             2.055             742       (39,145) 
+
+Data Path
+                                                name                                                  model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================================================================================================
+sineA/memReadAddress[7]~FF|Q                                                                         ff               0.141            0.141              57        (39,145)
+sineA/memReadAddress[7]                                                                              net              0.268            0.409              57        (39,145)
+   Routing elements:
+      Manhattan distance of X:18, Y:3
+sineA/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[2].bram/genblk1.ram5k|RADDR[3] ram_4096x20     -0.135            0.274              57        (21,142)
+
+Capture Clock Path
+                                              name                                                model name   delay (ns)  cumulative delay (ns) pins on net    location
+==========================================================================================================================================================================
+PLL_BR0_CLKOUT0                                                                                  inpad           0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0                                                                                  inpad           0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0                                                                                  net             0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                                                                                      gbuf            1.795             2.055               2       (159,118)
+CLKBUF__0|O                                                                                      gbuf            0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O                                                                                net             0.000             2.055             742       (159,118)
+sineA/LUT1/u_efx_bram/genblk1.spram_inst/brams/scan_row.row[3].column[2].bram/genblk1.ram5k|RCLK ram_4096x20     0.000             2.055             742       (21,142) 
+
+++++ Path 3 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/frequency[5]~FF|CLK           
+Path End      : sineA/n42_pp_0x0|A[5]               
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.268 (arrival time - required time)
+Delay         : 0.268                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.328
+--------------------------------------
+End-of-path arrival time       : 2.383
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+          name             model name   delay (ns)  cumulative delay (ns) pins on net    location
+===================================================================================================
+PLL_BR0_CLKOUT0              inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0              inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0              net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                  gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                  gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O            net          0.000             2.055             742       (159,118)
+sineA/frequency[5]~FF|CLK    ff           0.000             2.055             742       (41,127) 
+
+Data Path
+         name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+=================================================================================================
+sineA/frequency[5]~FF|Q  ff              0.141            0.141              2         (41,127)
+sineA/frequency[5]       net             0.268            0.409              2         (41,127)
+   Routing elements:
+      Manhattan distance of X:14, Y:5
+sineA/n42_pp_0x0|A[5]    mult_18x18     -0.081            0.328              2         (27,122)
+
+Capture Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           1.795             2.055               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             2.055             742       (159,118)
+sineA/n42_pp_0x0|CLK  mult_18x18     0.000             2.055             742       (27,122) 
+
+++++ Path 4 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/frequency[6]~FF|CLK           
+Path End      : sineA/n42_pp_0x0|A[6]               
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.268 (arrival time - required time)
+Delay         : 0.268                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.328
+--------------------------------------
+End-of-path arrival time       : 2.383
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+          name             model name   delay (ns)  cumulative delay (ns) pins on net    location
+===================================================================================================
+PLL_BR0_CLKOUT0              inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0              inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0              net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                  gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                  gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O            net          0.000             2.055             742       (159,118)
+sineA/frequency[6]~FF|CLK    ff           0.000             2.055             742       (45,128) 
+
+Data Path
+         name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+=================================================================================================
+sineA/frequency[6]~FF|Q  ff              0.141            0.141              2         (45,128)
+sineA/frequency[6]       net             0.268            0.409              2         (45,128)
+   Routing elements:
+      Manhattan distance of X:18, Y:6
+sineA/n42_pp_0x0|A[6]    mult_18x18     -0.081            0.328              2         (27,122)
+
+Capture Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           1.795             2.055               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             2.055             742       (159,118)
+sineA/n42_pp_0x0|CLK  mult_18x18     0.000             2.055             742       (27,122) 
+
+++++ Path 5 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/frequency[8]~FF|CLK           
+Path End      : sineA/n42_pp_0x0|A[8]               
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.268 (arrival time - required time)
+Delay         : 0.268                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.328
+--------------------------------------
+End-of-path arrival time       : 2.383
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+          name             model name   delay (ns)  cumulative delay (ns) pins on net    location
+===================================================================================================
+PLL_BR0_CLKOUT0              inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0              inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0              net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                  gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                  gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O            net          0.000             2.055             742       (159,118)
+sineA/frequency[8]~FF|CLK    ff           0.000             2.055             742       (45,130) 
+
+Data Path
+         name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+=================================================================================================
+sineA/frequency[8]~FF|Q  ff              0.141            0.141              2         (45,130)
+sineA/frequency[8]       net             0.268            0.409              2         (45,130)
+   Routing elements:
+      Manhattan distance of X:18, Y:8
+sineA/n42_pp_0x0|A[8]    mult_18x18     -0.081            0.328              2         (27,122)
+
+Capture Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           1.795             2.055               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             2.055             742       (159,118)
+sineA/n42_pp_0x0|CLK  mult_18x18     0.000             2.055             742       (27,122) 
+
+++++ Path 6 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/frequency[14]~FF|CLK          
+Path End      : sineA/n42_pp_0x0|A[14]              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.268 (arrival time - required time)
+Delay         : 0.268                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.328
+--------------------------------------
+End-of-path arrival time       : 2.383
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+           name             model name   delay (ns)  cumulative delay (ns) pins on net    location
+====================================================================================================
+PLL_BR0_CLKOUT0               inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0               inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0               net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                   gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                   gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O             net          0.000             2.055             742       (159,118)
+sineA/frequency[14]~FF|CLK    ff           0.000             2.055             742       (45,136) 
+
+Data Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+sineA/frequency[14]~FF|Q  ff              0.141            0.141              2         (45,136)
+sineA/frequency[14]       net             0.268            0.409              2         (45,136)
+   Routing elements:
+      Manhattan distance of X:18, Y:14
+sineA/n42_pp_0x0|A[14]    mult_18x18     -0.081            0.328              2         (27,122)
+
+Capture Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           1.795             2.055               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             2.055             742       (159,118)
+sineA/n42_pp_0x0|CLK  mult_18x18     0.000             2.055             742       (27,122) 
+
+++++ Path 7 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineA/frequency[9]~FF|CLK           
+Path End      : sineA/n42_pp_0x0|A[9]               
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.268 (arrival time - required time)
+Delay         : 0.268                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.328
+--------------------------------------
+End-of-path arrival time       : 2.383
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+          name             model name   delay (ns)  cumulative delay (ns) pins on net    location
+===================================================================================================
+PLL_BR0_CLKOUT0              inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0              inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0              net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                  gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                  gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O            net          0.000             2.055             742       (159,118)
+sineA/frequency[9]~FF|CLK    ff           0.000             2.055             742       (41,131) 
+
+Data Path
+         name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+=================================================================================================
+sineA/frequency[9]~FF|Q  ff              0.141            0.141              2         (41,131)
+sineA/frequency[9]       net             0.268            0.409              2         (41,131)
+   Routing elements:
+      Manhattan distance of X:14, Y:9
+sineA/n42_pp_0x0|A[9]    mult_18x18     -0.081            0.328              2         (27,122)
+
+Capture Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           1.795             2.055               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             2.055             742       (159,118)
+sineA/n42_pp_0x0|CLK  mult_18x18     0.000             2.055             742       (27,122) 
+
+++++ Path 8 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineB/frequency[14]~FF|CLK          
+Path End      : sineB/n42_pp_0x0|A[14]              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.272 (arrival time - required time)
+Delay         : 0.272                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.332
+--------------------------------------
+End-of-path arrival time       : 2.387
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+           name             model name   delay (ns)  cumulative delay (ns) pins on net    location
+====================================================================================================
+PLL_BR0_CLKOUT0               inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0               inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0               net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                   gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                   gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O             net          0.000             2.055             742       (159,118)
+sineB/frequency[14]~FF|CLK    ff           0.000             2.055             742       (115,136)
+
+Data Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+sineB/frequency[14]~FF|Q  ff              0.141            0.141              2        (115,136)
+sineB/frequency[14]       net             0.272            0.413              2        (115,136)
+   Routing elements:
+      Manhattan distance of X:8, Y:14
+sineB/n42_pp_0x0|A[14]    mult_18x18     -0.081            0.332              2        (123,122)
+
+Capture Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           1.795             2.055               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             2.055             742       (159,118)
+sineB/n42_pp_0x0|CLK  mult_18x18     0.000             2.055             742       (123,122)
+
+++++ Path 9 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineB/frequency[11]~FF|CLK          
+Path End      : sineB/n42_pp_0x0|A[11]              
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.272 (arrival time - required time)
+Delay         : 0.272                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.332
+--------------------------------------
+End-of-path arrival time       : 2.387
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+           name             model name   delay (ns)  cumulative delay (ns) pins on net    location
+====================================================================================================
+PLL_BR0_CLKOUT0               inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0               inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0               net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                   gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                   gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O             net          0.000             2.055             742       (159,118)
+sineB/frequency[11]~FF|CLK    ff           0.000             2.055             742       (111,133)
+
+Data Path
+          name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+==================================================================================================
+sineB/frequency[11]~FF|Q  ff              0.141            0.141              2        (111,133)
+sineB/frequency[11]       net             0.272            0.413              2        (111,133)
+   Routing elements:
+      Manhattan distance of X:12, Y:11
+sineB/n42_pp_0x0|A[11]    mult_18x18     -0.081            0.332              2        (123,122)
+
+Capture Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           1.795             2.055               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             2.055             742       (159,118)
+sineB/n42_pp_0x0|CLK  mult_18x18     0.000             2.055             742       (123,122)
+
+++++ Path 10 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Path Begin    : sineB/frequency[6]~FF|CLK           
+Path End      : sineB/n42_pp_0x0|A[6]               
+Launch Clock  : PLL_BR0_CLKOUT0 (RISE)              
+Capture Clock : PLL_BR0_CLKOUT0 (RISE)              
+Slack         : 0.272 (arrival time - required time)
+Delay         : 0.272                               
+
+Logic Level             : 0
+Non-global nets on path : 1
+Global nets on path     : 0
+
+Launch Clock Path Delay        : 2.055
++ Clock To Q + Data Path Delay : 0.332
+--------------------------------------
+End-of-path arrival time       : 2.387
+
+Constraint                     : 0.000
++ Capture Clock Path Delay     : 2.055
++ Clock Uncertainty            : 0.060
+--------------------------------------
+End-of-path required time      : 2.115
+
+Launch Clock Path
+          name             model name   delay (ns)  cumulative delay (ns) pins on net    location
+===================================================================================================
+PLL_BR0_CLKOUT0              inpad        0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0              inpad        0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0              net          0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I                  gbuf         1.795             2.055               2       (159,118)
+CLKBUF__0|O                  gbuf         0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O            net          0.000             2.055             742       (159,118)
+sineB/frequency[6]~FF|CLK    ff           0.000             2.055             742       (111,128)
+
+Data Path
+         name            model name   delay (ns)  cumulative delay (ns) pins on net    location
+=================================================================================================
+sineB/frequency[6]~FF|Q  ff              0.141            0.141              2        (111,128)
+sineB/frequency[6]       net             0.272            0.413              2        (111,128)
+   Routing elements:
+      Manhattan distance of X:12, Y:6
+sineB/n42_pp_0x0|A[6]    mult_18x18     -0.081            0.332              2        (123,122)
+
+Capture Clock Path
+        name          model name   delay (ns)  cumulative delay (ns) pins on net    location
+==============================================================================================
+PLL_BR0_CLKOUT0       inpad          0.000             0.000               0       (160,118)
+PLL_BR0_CLKOUT0       inpad          0.100             0.100               2       (160,118)
+PLL_BR0_CLKOUT0       net            0.160             0.260               2       (160,118)
+   Routing elements:
+      Manhattan distance of X:1, Y:0
+CLKBUF__0|I           gbuf           1.795             2.055               2       (159,118)
+CLKBUF__0|O           gbuf           0.000             2.055             742       (159,118)
+PLL_BR0_CLKOUT0~O     net            0.000             2.055             742       (159,118)
+sineB/n42_pp_0x0|CLK  mult_18x18     0.000             2.055             742       (123,122)
+
+---------- Path Details for Min Critical Paths (end) ---------------
+

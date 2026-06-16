@@ -1,0 +1,6 @@
+Efinity Interface Designer Device Migration Log
+Version: 2025.2.288.2.10
+Date: 2026-03-15 07:49
+Device Change: T20Q100F3 to T20Q144
+Migration Type: default
+Block Type Change: SPI_FLASH V1 is not supported

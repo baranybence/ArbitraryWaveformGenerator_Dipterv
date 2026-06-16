@@ -1,0 +1,1 @@
+"D:/C/Efinity/2025.2/bin/python.exe"  "D:/C/Efinity/2025.2/scripts/efx_run_pt_unified.py"  "DDS_v0_LQFP144"  "Trion"  "T20Q144"

@@ -1,0 +1,955 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:00:01
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ''' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:1)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:05:23
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] assignment to input 'inPin' (VERI-1214) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:6)
+[EFX-0010 VERI-ERROR] 'outPin' is not declared (VERI-1128) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:6)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:9)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:06:12
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] Post-synthesis netlist has only vcc and gnd nets because all logic is eliminated. Legal, but will cause router to crash. (VDB-9009) 
+[EFX-0010 VERI-ERROR] Found 1 errors in the post-synthesis netlist. 
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:08:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:21:18
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'input' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:3)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'input' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:3)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:21:35
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:13)
+[EFX-0010 VERI-ERROR] syntax error near ';' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:15)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:20)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:22:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'outPin2' is not permitted (VERI-1100) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:15)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:20)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:22:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:31:34
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] Post-synthesis netlist has only vcc and gnd nets because all logic is eliminated. Legal, but will cause router to crash. (VDB-9009) 
+[EFX-0010 VERI-ERROR] Found 1 errors in the post-synthesis netlist. 
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:34:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:56:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:56:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 10:59:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:13:29
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near ',' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:33)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:39)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:13:44
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] concurrent assignment to a non-net 'ramOut' is not permitted (VERI-1195) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:33)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:14:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:15:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:17:03
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:25)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:25)
+[EFX-0010 VERI-ERROR] 'temp2' is not declared (VERI-1128) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:19)
+[EFX-0010 VERI-ERROR] 'temp2' is not declared (VERI-1128) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:38)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:40)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:17:18
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'temp2' is not declared (VERI-1128) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:19)
+[EFX-0010 VERI-ERROR] 'temp2' is not declared (VERI-1128) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:38)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:40)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:17:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:20:33
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'output' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:5)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'output' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\DDS_v0\DDS_v0_Top.v:5)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:20:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:23:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:25:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:30:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:30:50
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'output' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_Top.v:6)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'output' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_Top.v:6)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:31:02
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:47:16
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_Top.v:31)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_Top.v:31)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_Top.v:48)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:47:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:54:10
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_Top.v:26)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_Top.v:49)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 12:54:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 14:59:03
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '=' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:22)
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:30)
+[EFX-0010 VERI-ERROR] 'cntr' is not a constant (VERI-1188) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:29)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:52)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 14:59:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:08:13
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'input' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:4)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'input' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:4)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:08:23
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:12)
+[EFX-0010 VERI-ERROR] unexpected EOF (VERI-1138) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:31)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:08:57
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected EOF (VERI-1138) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:32)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:09:04
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] unexpected EOF (VERI-1138) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:32)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:09:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:11:00
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '10000' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:51)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:58)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:11:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '10000' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:51)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:58)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:12:27
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '10' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:51)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:58)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:13:01
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '10' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:51)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:58)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:13:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'dacIn[13]' is constantly driven from multiple places (VDB-1000) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:48)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:56)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:13:56
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'dacIn[13]' is constantly driven from multiple places (VDB-1000) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:48)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:56)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:14:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:14:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 16:17:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 17:27:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 22:46:30
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'b0' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:9)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:35)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 13, 2025 22:46:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 00:27:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 00:30:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 01:54:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 01:56:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 01:57:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 01:59:12
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'sine_lookup' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:52)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:61)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 01:59:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:00:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:03:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:10:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:32:19
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'wire' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:9)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'wire' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:9)
+[EFX-0010 VERI-ERROR] 'CLK_FREQUENCY' is not declared (VERI-1128) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:16)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:37)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:32:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:33:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:41:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:50:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 02:59:31
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] decimal constant 17592186044416 should be smaller than 2147483648; using 0 instead (VERI-1401) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:8)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:39)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:00:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:04:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:05:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:11:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:24:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:26:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:27:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:32:03
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] concurrent assignment to a non-net 'dacIn' is not permitted (VERI-1195) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:49)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:33:16
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'posedge' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:55)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'posedge' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:55)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:60)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:33:34
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] concurrent assignment to a non-net 'dacIn' is not permitted (VERI-1195) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:51)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:33:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:35:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:37:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 03:39:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 23:40:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 23:49:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 14, 2025 23:56:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 00:01:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:25)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:25)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:51)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 00:01:23
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'readADdress' is not declared (VERI-1128) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:24)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:51)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 00:01:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 00:02:41
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 00:09:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 00:11:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 00:33:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 00:35:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 01:02:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 01:44:13
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'reg' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:13)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'reg' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:13)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:52)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 15, 2025 01:44:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 18, 2025 02:49:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 22, 2025 00:17:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 22, 2025 01:00:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 22, 2025 01:01:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 22, 2025 01:07:56
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 22, 2025 01:15:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 22, 2025 01:43:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 12:57:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 13:01:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 13:33:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 13:42:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 13:56:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 13:59:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 14:02:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 14:04:03
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'sine' is already declared (VERI-1116) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:66)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:71)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 15, 2025 14:04:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 13:03:35
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'if' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:41)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'if' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:41)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:73)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 13:03:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:46:40
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'input' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:5)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'input' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:5)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:46:57
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'modulatingSignal[11]' is constantly driven from multiple places (VDB-1000) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:33)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:46)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:47:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:50:58
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:53:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 17:54:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 20:44:34
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'else' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:50)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'else' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:50)
+[EFX-0010 VERI-ERROR] module 'DDS_v0_Top' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\DDS_v0_Top.v:85)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 20:44:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 23:31:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 23:34:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 23:39:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 16, 2025 23:51:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 00:40:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 00:55:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] non-net port 'frequency' cannot be of mode input (VERI-1325) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:5)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:63)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 00:57:14
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'dPhase' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:31)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:65)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 00:57:36
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'dPhase' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:31)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:65)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 00:58:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 01:08:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 01:42:56
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'b' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:42)
+[EFX-0010 VERI-ERROR] syntax error near 'b' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:44)
+[EFX-0010 VERI-ERROR] syntax error near 'dPhase' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:53)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:89)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 01:43:26
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'dPhase' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:53)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:89)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 01:43:47
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] index 31 is out of range [30:0] for 'MULTIPLIER' (VERI-1216) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:44)
+[EFX-0021 ERROR] Elaboration of module 'DDS_v0_Top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 01:45:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 01:48:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 01:53:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 02:08:20
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'end' (VERI-1137) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:66)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'end' used in incorrect context (VERI-2344) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:66)
+[EFX-0010 VERI-ERROR] module 'sine_lookup' is ignored due to previous errors (VERI-1072) (C:\WD\0Sync\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0\sine_lookup.v.v:100)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 02:08:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 17, 2025 02:40:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 15, 2026 07:41:52
+///////////////////////////////////
+

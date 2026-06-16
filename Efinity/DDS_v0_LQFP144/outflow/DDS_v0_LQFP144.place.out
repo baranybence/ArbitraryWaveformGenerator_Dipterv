@@ -1,0 +1,397 @@
+           
+           Efinix FPGA Placement and Routing.
+           Version: 2025.2.288.2.10 
+           Compiled: Dec 18 2025.
+           
+           Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+
+           
+           The Tool Is Based on VPR of University of Toronto,
+           a free open source code under MIT license.
+           
+           
+INFO     : Running Placement and Routing for Family "Trion", Device "T20Q144" ...
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully read in VDB netlist file D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.vdb [DBMsg::VdbFileRead]
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(7): Input/inout port a_modulatingSignal[15] is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(8): Input/inout port PLL_BR0_LOCKED is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(12): Input/inout port PLL_TR0_CLKOUT0 is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : D:\C\WD\0Sync2\Diplomaterv_FuggvenyGenerator\Efinity\DDS_v0_LQFP144\DDS_v0_Top.v(14): Input/inout port PLL_TR0_LOCKED is unconnected. Place and route may remove this unconnected port. [VDB-8003]
+WARNING  : Found 19 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0482176 seconds [FlowMsg::StageDuration]
+INFO     :     VDB Netlist Checker took 0.0625 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : VDB Netlist Checker virtual memory usage: begin = 93.228 MB, end = 93.7 MB, delta = 0.472 MB [FlowMsg::VMUsage]
+INFO     :     VDB Netlist Checker peak virtual memory usage = 93.708 MB [FlowMsg::VMUsage::Peak]
+INFO     : VDB Netlist Checker resident set memory usage: begin = 100.1 MB, end = 100.988 MB, delta = 0.888 MB [FlowMsg::RSSUsage]
+INFO     :     VDB Netlist Checker peak resident set memory usage = 100.992 MB [FlowMsg::RSSUsage::Peak]
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Found 0 constant generator nets [DBMsg::NetlistConstGeneratorCount]
+INFO     : Pass 0: Swept away 0 nets with no fanout [DBMsg::NetlistNetsSweptThisPass]
+WARNING  : logical_block 32 #a_modulatingSignal[15] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 33 #a_modulatingSignal[14] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 34 #a_modulatingSignal[13] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 35 #a_modulatingSignal[12] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 36 #a_modulatingSignal[11] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 37 #a_modulatingSignal[10] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 38 #a_modulatingSignal[9] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 39 #a_modulatingSignal[8] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 40 #a_modulatingSignal[7] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 41 #a_modulatingSignal[6] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 42 #a_modulatingSignal[5] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 43 #a_modulatingSignal[4] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 44 #a_modulatingSignal[3] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 45 #a_modulatingSignal[2] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 46 #a_modulatingSignal[1] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 47 #a_modulatingSignal[0] has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 48 #PLL_BR0_LOCKED has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 52 #PLL_TR0_CLKOUT0 has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+WARNING  : logical_block 54 #PLL_TR0_LOCKED has no fanout [DBMsg::NetlistLogicalBlockNoFanout]
+INFO     : Removing input [DBMsg::NetlistRemovingInput]
+INFO     : Pass 0: Swept away 19 blocks with no fanout [DBMsg::NetlistBlocksSweptThisPass]
+INFO     : Pass 1: Swept away 0 nets with no fanout [DBMsg::NetlistNetsSweptThisPass]
+INFO     : Pass 1: Swept away 0 blocks with no fanout [DBMsg::NetlistBlocksSweptThisPass]
+INFO     : Swept away 0 nets and 19 blocks in total [DBMsg::NetlistTotalSwept]
+INFO     : Removed 0 LUT buffers [DBMsg::NetlistRemovedLUTBuffers]
+INFO     : Sweept away 19 nodes [DBMsg::NetlistSweptNodes]
+INFO     : Successfully read in VDB netlist file D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.vdb [DBMsg::VdbFileRead]
+INFO     : Netlist pre-processing took 0.1954176 seconds [FlowMsg::StageDuration]
+INFO     :     Netlist pre-processing took 0.171875 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Netlist pre-processing virtual memory usage: begin = 93.228 MB, end = 93.7 MB, delta = 0.472 MB [FlowMsg::VMUsage]
+INFO     :     Netlist pre-processing peak virtual memory usage = 93.708 MB [FlowMsg::VMUsage::Peak]
+INFO     : Netlist pre-processing resident set memory usage: begin = 99.64 MB, end = 101.396 MB, delta = 1.756 MB [FlowMsg::RSSUsage]
+INFO     :     Netlist pre-processing peak resident set memory usage = 101.4 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage pre-packing ... *****
+           ***** Ending stage pre-packing *****
+           
+           ***** Beginning stage packing ... *****
+INFO     : Generate proto netlist for file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr\DDS_v0_LQFP144.net_proto" took 0.009 seconds
+INFO     : Creating IO constraints file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr\DDS_v0_LQFP144.io_place'
+INFO     : Packing took 0.0266733 seconds [FlowMsg::StageDuration]
+INFO     :     Packing took 0.03125 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packing virtual memory usage: begin = 93.7 MB, end = 93.7 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packing peak virtual memory usage = 93.708 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packing resident set memory usage: begin = 101.864 MB, end = 102.364 MB, delta = 0.5 MB [FlowMsg::RSSUsage]
+INFO     :     Packing peak resident set memory usage = 102.368 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packing *****
+           
+INFO     : Read proto netlist file D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr\DDS_v0_LQFP144.net_proto
+INFO     : Read proto netlist for file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr\DDS_v0_LQFP144.net_proto" took 0.017 seconds
+INFO     : Setup net and block data structure took 0.093 seconds
+WARNING  : Found 19 warnings in the post-synthesis netlist.
+INFO     : Reading core interface constraints file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Read proto netlist file D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr\DDS_v0_LQFP144.net_proto
+INFO     : Read proto netlist for file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr\DDS_v0_LQFP144.net_proto" took 0.006 seconds
+INFO     : Setup net and block data structure took 0.081 seconds
+INFO     : Packed netlist loading took 0.08969 seconds [FlowMsg::StageDuration]
+INFO     :     Packed netlist loading took 0.09375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Packed netlist loading virtual memory usage: begin = 93.712 MB, end = 93.712 MB, delta = 0 MB [FlowMsg::VMUsage]
+INFO     :     Packed netlist loading peak virtual memory usage = 93.72 MB [FlowMsg::VMUsage::Peak]
+INFO     : Packed netlist loading resident set memory usage: begin = 104.32 MB, end = 104.34 MB, delta = 0.02 MB [FlowMsg::RSSUsage]
+INFO     :     Packed netlist loading peak resident set memory usage = 104.344 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage packed netlist loading *****
+           
+           ***** Beginning stage pre-placement ... *****
+           
+           ***** Ending stage pre-placement *****
+           
+WARNING  : No ports matched 'PLL_TR0_CLKOUT0'
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:20] No valid pin(s) found for clock
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:20] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:24] Missing value for option -period, please type 'create_clock -help' for usage info
+WARNING  : [SDC D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+INFO     : SDC file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/DDS_v0.pt.sdc' parsed successfully.
+           ***** Beginning stage initial placement ... *****
+INFO     : Reading core interface constraints file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.interface.csv" [DBMsg::CoreInterfaceConstraintsFileReading]
+INFO     : Successfully read core interface constraints file "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.interface.csv" [DBMsg::CoreInterfaceConstraintsFileLoadSuccess]
+INFO     : Writing IO placement constraints to "D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow\DDS_v0_LQFP144.interface.io" [DBMsg::IOPlacementConstraintsFileWriting]
+INFO     : Reading placement constraints from 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow\DDS_v0_LQFP144.interface.io'.
+INFO     : Reading placement constraints from 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/work_pnr\DDS_v0_LQFP144.io_place'.
+WARNING  : outPin2 has no assigned placement; it will be placed randomly.
+WARNING  : CLK_AB has no assigned placement; it will be placed randomly.
+INFO     : 2 IOs will have random placement.
+WARNING  : Clock source SCLK does not use a dedicated clock pad, so extra clock insertion delay is added
+           ***** Ending stage initial placement *****
+           
+           ***** Beginning stage placement ... *****
+INFO     : Chip::LoadDelayLookupTable
+INFO     : Starting Global Placer with 6 threads ...
+            ----------     -------  --------------     -------
+             Iteration       WHPWL Worst Slack (ps) Convergence
+            ----------     -------  --------------     -------
+INFO     :           1      407415             924        10.1%
+INFO     :           2      425867             924        11.2%
+INFO     :           3      436496             924        11.7%
+INFO     :           4      342637             924        13.7%
+INFO     :           5      212112             924        16.4%
+INFO     :           6      134465             924        25.2%
+INFO     :           7      109261             632        35.0%
+INFO     :           8       90657             491        48.6%
+INFO     :           9       86919              19        52.7%
+INFO     :          10       84927              20        54.0%
+INFO     :          11       80777             241        57.0%
+INFO     :          12       82398             305        57.2%
+INFO     :          13       77605             303        59.2%
+INFO     :          14       76700             323        62.3%
+INFO     :          15       75266              34        64.0%
+INFO     :          16       74305              34        65.8%
+INFO     :          17       72702             191        67.6%
+INFO     :          18       73256             326        69.1%
+INFO     :          19       72219             326        69.8%
+INFO     :          20       70676             441        72.0%
+INFO     :          21       69644             259        73.1%
+INFO     :          22       68778             390        75.0%
+INFO     :          23       68699             291        75.0%
+INFO     :          24       68013             414        76.5%
+INFO     :          25       66749             226        78.4%
+INFO     :          26       66180             -39        79.6%
+INFO     :          27       65848            -401        80.1%
+INFO     :          28       65510             191        81.0%
+INFO     :          29       65420              51        82.2%
+INFO     :          30       65372             -53        82.9%
+INFO     :          31       65275               1        83.6%
+INFO     :          32       64826            -485        84.4%
+INFO     :          33       64165            -152        85.4%
+INFO     :          34       64319            -436        86.5%
+INFO     :          35       64431             -60        87.1%
+INFO     :          36       63754            -478        88.1%
+INFO     :          37       63479            -436        88.9%
+INFO     :          38       63379            -712        89.8%
+INFO     :          39       63270            -514        90.2%
+INFO     :          40       63128            -625        91.0%
+INFO     :          41       62954            -995        92.1%
+INFO     :          42       62862            -529        93.4%
+INFO     :          43       62815            -539        94.7%
+INFO     :          44       62679            -775        95.4%
+INFO     :          45       61867            -778        97.3%
+INFO     :          46       61776           -1086        97.8%
+INFO     :          47       61831            -875        98.2%
+INFO     :          48       61866           -1027        98.7%
+INFO     :          49       61912           -1090        99.2%
+INFO     :          50       62037           -1085        99.5%
+INFO     :          51       62056           -1144        99.8%
+INFO     : Starting Annealer
+            ----------     -------  --------------     -------
+             Iteration       WHPWL  Delay Max (ps)     R Limit
+            ----------     -------  --------------     -------
+INFO     :           0       14330            6310        30.0
+INFO     :           1       15348            6150        30.0
+INFO     :           2       16209            5396        29.8
+INFO     :           3       15526            5035        29.5
+INFO     :           4       15033            4879        29.1
+INFO     :           5       14898            4691        28.8
+INFO     :           6       14623            4688        28.4
+INFO     :           7       14336            4678        28.0
+INFO     :           8       14346            4784        27.5
+INFO     :           9       14236            4565        27.1
+INFO     :          10       14108            4810        26.7
+INFO     :          11       13931            4473        26.3
+INFO     :          12       13897            4491        25.9
+INFO     :          13       13993            4415        25.4
+INFO     :          14       13962            4463        24.9
+INFO     :          15       13917            4489        24.6
+INFO     :          16       13758            4695        24.1
+INFO     :          17       13626            4610        23.7
+INFO     :          18       13544            4554        23.2
+INFO     :          19       13619            4373        22.8
+INFO     :          20       13577            4373        22.3
+INFO     :          21       13425            4373        22.0
+INFO     :          22       13322            4373        21.5
+INFO     :          23       13136            4360        21.1
+INFO     :          24       13127            4360        20.8
+INFO     :          25       13124            4360        20.4
+INFO     :          26       13112            4360        19.9
+INFO     :          27       13092            4360        19.6
+INFO     :          28       12871            4360        19.2
+INFO     :          29       12746            4360        18.9
+INFO     :          30       12696            4360        18.6
+INFO     :          31       12621            4360        18.4
+INFO     :          32       12708            4360        18.0
+INFO     :          33       12595            4360        17.8
+INFO     :          34       12492            4526        17.4
+INFO     :          35       12460            4526        17.2
+INFO     :          36       12472            4607        16.9
+INFO     :          37       12493            4526        16.7
+INFO     :          38       12462            4741        16.5
+INFO     :          39       12482            4741        16.3
+INFO     :          40       12383            4678        16.1
+INFO     :          41       12347            4403        15.8
+INFO     :          42       12235            4360        15.6
+INFO     :          43       12176            4425        15.3
+INFO     :          44       12160            4371        15.0
+INFO     :          45       12169            4360        14.9
+INFO     :          46       12072            4360        14.6
+INFO     :          47       11946            4382        14.4
+INFO     :          48       11871            4360        14.1
+INFO     :          49       11792            4360        13.8
+INFO     :          50       11855            4422        13.5
+INFO     :          51       11929            4360        13.3
+INFO     :          52       11868            4360        13.1
+INFO     :          53       11845            4633        12.9
+INFO     :          54       11834            4360        12.7
+INFO     :          55       11830            4360        12.6
+INFO     :          56       11815            4360        12.3
+INFO     :          57       11801            4360        12.2
+INFO     :          58       11835            4506        12.0
+INFO     :          59       11768            4505        11.9
+INFO     :          60       11729            4505        11.7
+INFO     :          61       11708            4505        11.5
+INFO     :          62       11678            4377        11.4
+INFO     :          63       11644            4377        11.2
+INFO     :          64       11577            4529        11.0
+INFO     :          65       11658            4529        10.9
+INFO     :          66       11596            4360        10.8
+INFO     :          67       11538            4410        10.7
+INFO     :          68       11517            4360        10.5
+INFO     :          69       11475            4360        10.3
+INFO     :          70       11420            4360        10.2
+INFO     :          71       11527            4360        10.0
+INFO     :          72       11496            4511         9.9
+INFO     :          73       11360            4511         9.7
+INFO     :          74       11293            4511         9.5
+INFO     :          75       11236            4511         9.3
+INFO     :          76       11249            4413         9.2
+INFO     :          77       11255            4360         9.0
+INFO     :          78       11241            4360         8.9
+INFO     :          79       11206            4360         8.7
+INFO     :          80       11227            4487         8.6
+INFO     :          81       11224            4484         8.5
+INFO     :          82       11230            4423         8.3
+INFO     :          83       11212            4360         8.2
+INFO     :          84       11260            4360         8.0
+INFO     :          85       11201            4360         7.9
+INFO     :          86       11236            4360         7.7
+INFO     :          87       11213            4360         7.6
+INFO     :          88       11171            4451         7.4
+INFO     :          89       11121            4418         7.4
+INFO     :          90       11043            4360         7.2
+INFO     :          91       11014            4381         7.2
+INFO     :          92       11051            4360         7.1
+INFO     :          93       11066            4499         7.0
+INFO     :          94       11027            4360         6.9
+INFO     :          95       11037            4360         6.8
+INFO     :          96       10991            4360         6.7
+INFO     :          97       11002            4542         6.6
+INFO     :          98       10993            4424         6.4
+INFO     :          99       11028            4360         6.3
+INFO     :         100       10987            4612         6.2
+INFO     :         101       11036            4426         6.1
+INFO     :         102       10956            4360         5.9
+INFO     :         103       10967            4371         5.8
+INFO     :         104       10950            4360         5.7
+INFO     :         105       10951            4490         5.6
+INFO     :         106       10907            4598         5.4
+INFO     :         107       10910            4489         5.4
+INFO     :         108       10895            4383         5.3
+INFO     :         109       10920            4383         5.2
+INFO     :         110       10935            4373         5.1
+INFO     :         111       10949            4360         5.0
+INFO     :         112       10949            4360         5.0
+INFO     :         113       10975            4574         4.9
+INFO     :         114       11018            4360         4.8
+INFO     :         115       11067            4541         4.7
+INFO     :         116       10971            4835         4.6
+INFO     :         117       10972            4403         4.5
+INFO     :         118       10960            4403         4.4
+INFO     :         119       10926            4360         4.3
+INFO     :         120       10849            4360         4.3
+INFO     :         121       10846            4541         4.2
+INFO     :         122       10842            4360         4.1
+INFO     :         123       10816            4580         4.0
+INFO     :         124       10836            4432         4.0
+INFO     :         125       10830            4432         3.9
+INFO     :         126       10798            4432         3.8
+INFO     :         127       10751            4360         3.7
+INFO     :         128       10695            4550         3.6
+INFO     :         129       10674            4550         3.5
+INFO     :         130       10649            4360         3.4
+INFO     :         131       10681            4645         3.4
+INFO     :         132       10657            4360         3.4
+INFO     :         133       10625            4646         3.4
+INFO     :         134       10619            4360         3.3
+INFO     :         135       10572            4360         3.3
+INFO     :         136       10579            4360         3.3
+INFO     :         137       10656            4360         3.2
+INFO     :         138       10643            4400         3.2
+INFO     :         139       10629            4360         3.1
+INFO     :         140       10630            4360         3.1
+INFO     :         141       10635            4400         3.0
+INFO     :         142       10634            4360         3.0
+INFO     :         143       10632            4360         2.9
+INFO     :         144       10627            4360         2.9
+INFO     :         145       10602            4360         2.8
+INFO     :         146       10593            4412         2.8
+INFO     :         147       10574            4360         2.7
+INFO     :         148       10590            4360         2.6
+INFO     :         149       10624            4360         2.6
+INFO     :         150       10615            4402         2.5
+INFO     :         151       10605            4360         2.4
+INFO     :         152       10629            4721         2.4
+INFO     :         153       10626            4945         2.4
+INFO     :         154       10630            4391         2.4
+INFO     :         155       10629            5066         2.3
+INFO     :         156       10565            4568         2.3
+INFO     :         157       10549            4807         2.3
+INFO     :         158       10526            4734         2.2
+INFO     :         159       10542            4407         2.2
+INFO     :         160       10553            4360         2.1
+INFO     :         161       10517            4360         2.1
+INFO     :         162       10531            4360         2.0
+INFO     :         163       10528            4360         2.0
+INFO     :         164       10535            4360         2.0
+INFO     :         165       10530            4385         1.9
+INFO     :         166       10525            4360         1.9
+INFO     :         167       10506            4360         1.8
+INFO     :         168       10504            4468         1.8
+INFO     :         169       10473            4604         1.7
+INFO     :         170       10491            4519         1.7
+INFO     :         171       10490            4379         1.6
+INFO     :         172       10480            4360         1.6
+INFO     :         173       10487            4360         1.5
+INFO     :         174       10438            4360         1.5
+INFO     :         175       10412            4360         1.5
+INFO     :         176       10406            4360         1.5
+INFO     :         177       10387            4360         1.4
+INFO     :         178       10373            4360         1.3
+INFO     : Placement successful: 2982 cells are placed
+INFO     : Peak congestion smeared over 4x4 of the chip is 0.37433 at 129,141
+INFO     : Peak congestion smeared over 1/16 of the chip is 0.265288 at 121,142
+INFO     : Peak congestion smeared over 1/4 of the chip is 0.143588 at 143,135
+INFO     : Congestion-weighted HPWL per net: 15.4052
+INFO     : Reading placement constraints from 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.qplace'.
+INFO     : Finished Realigning Types (131 blocks needed type change)
+INFO     : Completed placement consistency check successfully.
+INFO     : Successfully created FPGA place file 'D:/C/WD/0Sync2/Diplomaterv_FuggvenyGenerator/Efinity/DDS_v0_LQFP144/outflow/DDS_v0_LQFP144.place'
+INFO     : Placement took 70.1491834 seconds [FlowMsg::StageDuration]
+INFO     :     Placement took 91.4375 seconds (approximately) in total CPU time [FlowMsg::StageDuration::CPUTime]
+INFO     : Placement virtual memory usage: begin = 93.712 MB, end = 101.036 MB, delta = 7.324 MB [FlowMsg::VMUsage]
+INFO     :     Placement peak virtual memory usage = 133.128 MB [FlowMsg::VMUsage::Peak]
+INFO     : Placement resident set memory usage: begin = 105.26 MB, end = 113.568 MB, delta = 8.308 MB [FlowMsg::RSSUsage]
+INFO     :     Placement peak resident set memory usage = 148.884 MB [FlowMsg::RSSUsage::Peak]
+           ***** Ending stage placement *****
+           
